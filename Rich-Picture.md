@@ -14,3 +14,10 @@
 
 ### Lucas Midlhey
 <a href="http://pt-br.tinypic.com?ref=d8e1y" target="_blank"><img src="http://i66.tinypic.com/d8e1y.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+### Rafael Bragança
+<a href="http://pt-br.tinypic.com?ref=vfbhpc" target="_blank"><img src="http://i63.tinypic.com/vfbhpc.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+
+# Rich Picture Conjunto
+<a href="http://pt-br.tinypic.com?ref=20gcuf5" target="_blank"><img src="http://i65.tinypic.com/20gcuf5.png" border="0" alt="Image and video hosting by TinyPic"></a>
