@@ -5,14 +5,14 @@ Cenário 001
 
 **Objetivo:** 	Descrever as várias formas de usar o WhatsApp
 
-**Contexto:** 	Situação        - Necessidade de interação
-            	Pré-condição - possuir celular, a aplicação e internet
+**Contexto:** 	<p>Situação        - Necessidade de interação</p>
+            	<p>Pré-condição - possuir celular, a aplicação e internet</p>
 
 **Atores:** 	Usuários
 
-**Recursos:**	Internet
-                Smartphone
-                Aplicação instalada
+**Recursos:**	<p>Internet</p>
+                <p>Smartphone</p>
+                <p>Aplicação instalada</p>
 
 **Episódios:**	Usuário abre o WhatsApp no seu Smartphone
                 Usuário escolhe ENVIAR MENSAGEM
