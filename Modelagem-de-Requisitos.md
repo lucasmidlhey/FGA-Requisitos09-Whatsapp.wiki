@@ -16,7 +16,8 @@ Cenário 001
 * Smartphone
 * Aplicação instalada
 
-**Episódios:**	
+**Episódios:**
+	
 **1**. Usuário abre o WhatsApp no seu Smartphone
 
 **2**. Usuário escolhe ENVIAR MENSAGEM
