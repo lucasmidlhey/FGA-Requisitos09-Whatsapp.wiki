@@ -321,31 +321,31 @@ Exceção:
 
 **1**. Usuário1 abre o WhatsApp no seu Smartphone
 
-**1**. Usuário1 deseja enviar anexos para o Usuario 2
+**2**. Usuário1 deseja enviar anexos para o Usuario 2
 
-**1**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
 
-**1**. Se não, ABRIR CONTATOS
+**4**. Se não, ABRIR CONTATOS
 
-**1**. Usuário1 abre conversa com Usuário2
+**5**. Usuário1 abre conversa com Usuário2
 
-**1**. Usuário1 faz uso da funcionalidade anexo
+**6**. Usuário1 faz uso da funcionalidade anexo
 
-**1**. Usuário1 escolhe ADICIONAR DOCUMENTO
+**7**. Usuário1 escolhe ADICIONAR DOCUMENTO
 
-**1**. Usuário1 escolhe INSERIR LOCALIZAÇÃO
+**8**. Usuário1 escolhe INSERIR LOCALIZAÇÃO
 
-**1**. Usuário1 escolhe INSERIR ÁUDIO
+**9**. Usuário1 escolhe INSERIR ÁUDIO
 
-**1**. Usuário1 escolhe INSERIR CONTATO AGENDA
+**10**. Usuário1 escolhe INSERIR CONTATO AGENDA
 
-**1**. Usuário1 escolhe ADICIONAR ARQUIVOS DA GALERIA
+**11**. Usuário1 escolhe ADICIONAR ARQUIVOS DA GALERIA
 
-**1**. Usuário1 escolhe ABRIR CAMERA
+**12**. Usuário1 escolhe ABRIR CAMERA
 
-**1**. Usuário1 envia o anexo
+**13**. Usuário1 envia o anexo
 
-**1**. Usuário1 faz a ação desejada
+**14**. Usuário1 faz a ação desejada
 		
 **Restrição:**	
 * Possuir internet.
@@ -378,21 +378,21 @@ Exceção:
 
 **1**. Usuário1 abre o WhatsApp no seu Smartphone
 
-**1**. Usuário1 deseja enviar anexos para o Usuario 2
+**2**. Usuário1 deseja enviar anexos para o Usuario 2
 
-**1**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
 
-**1**. Se não, ABRIR CONTATOS
+**4**. Se não, ABRIR CONTATOS
 
-**1**. Usuário1 abre conversa com Usuário2
+**5**. Usuário1 abre conversa com Usuário2
 
-**1**. Usuário1 faz uso da funcionalidade anexo, opção documento
+**6**. Usuário1 faz uso da funcionalidade anexo, opção documento
 
-**1**. Usuário1 acessa o acervo de documentos em seu celular
+**7**. Usuário1 acessa o acervo de documentos em seu celular
 
-**1**. Usuário1 escolhe e envia o anexo
+**8**. Usuário1 escolhe e envia o anexo
 
-**1**. Usuário1 fez sua parte!
+**9**. Usuário1 fez sua parte!
 
 		
 **Restrição:**	
