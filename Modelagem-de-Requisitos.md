@@ -216,14 +216,14 @@ Exceção:
 **Objetivo:** 	Descrever a forma de se enviar uma mensagem de áudio
 
 **Contexto:**
-* 	**Situação**        - Necessidade de interação
-*      	**Pré-condição** - aparelho possuir microfone funcionando
+* **Situação** - Necessidade de interação
+* **Pré-condição** - aparelho possuir microfone funcionando
 
-**Atores:** 	Usuários
+**Atores:**  Usuários
 
 **Recursos:**
-*	Internet
-*		Smartphone
+* Internet
+* Smartphone
 * Aplicação instalada
 * Microfone funcionando
 
