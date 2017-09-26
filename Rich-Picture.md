@@ -1,0 +1,16 @@
+# Rich Pictures Individuais
+
+### Anna Thais
+![](<a href="http://pt-br.tinypic.com?ref=20ion6" target="_blank"><img src="http://i63.tinypic.com/20ion6.png" border="0" alt="Image and video hosting by TinyPic"></a>)
+
+### Clinton Hudson
+![](<a href="http://pt-br.tinypic.com?ref=a5yqe" target="_blank"><img src="http://i68.tinypic.com/a5yqe.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+
+### Daniel Boroni
+![](<a href="http://pt-br.tinypic.com?ref=igez2s" target="_blank"><img src="http://i65.tinypic.com/igez2s.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+
+### João Saliba
+![](<a href="http://pt-br.tinypic.com?ref=2kftrk" target="_blank"><img src="http://i63.tinypic.com/2kftrk.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+
+### Lucas Midlhey
+![](<a href="http://pt-br.tinypic.com?ref=d8e1y" target="_blank"><img src="http://i66.tinypic.com/d8e1y.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
