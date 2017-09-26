@@ -125,4 +125,4 @@ Você já se sentiu desconfortável por alguma mensagem enviada acidentalmente?
 
 Você acha necessário haver uma funcionalidade que auxilie na prevenção destes acidentes?
 
-
+** O formulário Referente a pesquisa desenvolvida nesta etapa, encontra-se no Link (https://docs.google.com/forms/d/1aeyQsHT8Ow_9TAryR4cqzNTpDwSAJpwo8m4QZVV0z4o/edit)
