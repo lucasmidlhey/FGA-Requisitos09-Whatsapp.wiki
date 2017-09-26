@@ -59,6 +59,7 @@
 * Número do Usuário2 na lista de contato
  
 **Episódios:**  
+
 **1**. Usuário1 deseja comunicar-se com o Usuário2.
 
 **2**. Usuário1 pega o celular e abre a aplicação
@@ -79,6 +80,132 @@
 Exceção:        
 * Queda no servidor de internet
 * Usuário1 decidir não enviar mais a mensagem
+
+## Cenário 003
+
+**Título:** Abrir Conversas
+
+**Objetivo:** Descrever como funciona o histórico de conversas do usuário
+
+**Contexto:** 
+* **Situação** - retornar à uma conversa já efetuada anteriormente
+* **Pré-condição** - possuir o outro usuário em CONTATOS da aplicação já ter tido uma conversa com o mesmo pela aplicação
+
+**Atores:** Usuários
+
+**Recursos:**	
+* Internet
+* Smartphone
+* Aplicação instalada
+
+**Episódios:**	
+
+**1**. Usuário1 está na área de conversas e entra na conversa com o Usuário2
+
+**2**. Usuário1 escolhe ENVIAR MENSAGEM
+
+**3**. Usuário1 escolhe ADICIONAR ANEXO
+
+**4**. Usuário1 escolhe GRAVAR E ENVIAR ÁUDIO
+
+**5**. Usuário1 escolhe FAZER VÍDEO-CHAMADA
+
+**6**. Usuário1 escolhe FAZER LIGAÇÃO
+
+**7**. Usuário1 faz a ação desejada e espera resposta do usuário2
+
+
+**Restrições:**	
+* Possuir internet.
+* Possuir aplicação instalada.
+
+**Exceção:**	Não possuir conversas com o outro usuário
+
+##Cenário 004
+
+**Título:** Abrir Contatos
+
+**Objetivo:** Descrever os aspectos que rodeiam os Contatos
+
+**Contexto:** 
+* **Situação** - Comunicar-se com alguém da agenda
+* **Pré-condição** - possuir contatos salvos na agenda celular
+
+**Atores:** Usuários
+
+**Recursos:** 
+* Internet
+* Smartphone
+* Aplicação instalada
+
+**Episódios:**
+
+**1**. Usuário está na área de contatos
+**2**. Usuário buscar contato
+**3**. Usuário seleciona e entra no contato
+**4**. Usuário escolhe ENVIAR MENSAGEM
+**5**. Usuário escolhe ADICIONAR ANEXO
+**6**. Usuário escolhe GRAVAR E ENVIAR ÁUDIO
+**7**. Usuário escolhe FAZER VÍDEO-CHAMADA
+**8**. Usuário escolhe FAZER LIGAÇÃO
+**9**. Usuário faz a ação desejada
+		
+
+**Restrições:**
+* Possuir internet.
+* Possuir aplicação instalada.
+* Possuir contatos na aplicação
+
+**Exceção:**
+* Não possuir contatos na agenda do celular
+* Os contatos da agenda, não possuírem WhatsApp
+
+
+## Cenário 005
+**Título:** Fazer Vídeo-Chamada
+ 
+**Objetivo:** Descrever o uso da vídeo-chamada pela aplicação
+ 
+**Contexto:** 
+* **Situação** - ver e estar visível com outro usuário durante uma ligação
+* **Pré-condição** - aparelho deve possuir câmera
+
+**Atores:** Usuários
+ 
+**Recursos:**	
+* Internet
+* Smartphone
+* Aplicação instalada
+* Aparelho com câmera
+ 
+**Episódios:**	
+
+**1**. Usuário1 quer conversar visualmente com Usuário2
+
+**2**. Usuário1 não tem como ir até onde Usuário2 está
+
+**3**. Usuário1 pega o celular e entra na aplicação
+
+**4**. Usuário1 entra no contato do Usuário2 e efetua ligação
+
+**5**. Usuário2 aceita chamada em vídeo
+
+**6**. Usuários podem conversar visualmente
+
+ 
+**Restrição:**	
+* Usuário2 deve aceitar chamada em vídeo do Usuário1
+* Usuários devem possuir câmera em seus aparelhos
+* Usuários devem estar conectados à internet
+ 
+**Exceção:**
+* Sinal de internet ruim
+* Usuário2 nega chamada em video de Usuário1
+
+
+
+
+
  
 
 
