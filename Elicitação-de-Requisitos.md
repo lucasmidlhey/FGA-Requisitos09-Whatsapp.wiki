@@ -91,40 +91,38 @@ Funcionalidades Priorizadas pelo grupo (Observação + Introspecção + Brainsto
 
 ### Exemplos de perguntas
 
-**Você acha o Whatsapp seguro?**
+Você acha o Whatsapp seguro?
 
-**Você faria transferências bancárias pelo Whatsapp?**
-
+Você faria transferências bancárias pelo Whatsapp?
 
 ### Bloquear somente um usuário em um grupo
 
-**Você já teve alguma pessoa que quis bloquear de vez na sua vida ?**
+Você já teve alguma pessoa que quis bloquear de vez na sua vida ?
 
-**Ele continuou a falar com vc através de grupos no app?**
+Ele continuou a falar com vc através de grupos no app?
 
-**O que você acha  da possibilidade de bloqueá-lo no grupo, e ele nao ver suas mensagens e nem você ver a deles?**
+O que você acha  da possibilidade de bloqueá-lo no grupo, e ele nao ver suas mensagens e nem você ver a deles?
 
 ### Filtrar mensagens de um usuário específico dentro de um grupo
 
-**Você faz parte de algum grupo no wpp?**
+Você faz parte de algum grupo no wpp?
 
-**Já lhe foi passado alguma mensagem dentro do grupo que depois você perdeu de vista?**
+Já lhe foi passado alguma mensagem dentro do grupo que depois você perdeu de vista?
 
-**o que você acharia filtrar mensagens de um usuário, e assim as mensagens dele ficarem marcadas?**
+o que você acharia filtrar mensagens de um usuário, e assim as mensagens dele ficarem marcadas?
 
 ### Controle parental
 
-**Você já fez uso de palavras de baixo calão com algum amigo ou conhecido dentro do app?**
+Você já fez uso de palavras de baixo calão com algum amigo ou conhecido dentro do app?
 
-**Você conhece ou já viu alguma criança usando wpp?**
+Você conhece ou já viu alguma criança usando wpp?
 
-**Se houvesse um filtro no qual restringe palavras para aparecer no app?**
+Se houvesse um filtro no qual restringe palavras para aparecer no app?
 
 ### Apagar mensagens já enviadas _(nova funcionalidade)_
 
-**Você já se sentiu desconfortável por alguma mensagem enviada acidentalmente?**
+Você já se sentiu desconfortável por alguma mensagem enviada acidentalmente?
 
-**Você acha necessário haver uma funcionalidade que auxilie na prevenção destes acidentes?**
-
+Você acha necessário haver uma funcionalidade que auxilie na prevenção destes acidentes?
 
 
