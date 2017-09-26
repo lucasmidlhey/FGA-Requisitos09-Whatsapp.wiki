@@ -243,6 +243,7 @@ Exceção:
 
 **7**. Usuário1 fez sua parte!
 
+
 		
 **Restrição:**	Possuir internet.
                         Possuir aplicação instalada
@@ -250,6 +251,207 @@ Exceção:
 **Exceção:**	
 * Interrupção do fornecimento de Internet
 * Microfone com defeito (levando baixa qualidade do áudio)
+
+
+
+## Cenário 007
+**Título:** 	Fazer Ligação
+
+**Objetivo:**	Descrever a forma de se fazer ligações pelo aplicativo
+
+**Contexto:**
+* **Situação** - Necessidade de interação
+* **Pré-condição** - aparelho possuir microfone funcionando
+
+**Atores:** Usuários
+
+**Recursos:**	
+
+* Internet
+* Smartphone
+* Aplicação instalada
+* Microfone funcionando
+
+**Episódios:**
+
+**1**. Usuário1 abre o WhatsApp no seu Smartphone
+
+**2**. Usuário1 deseja comunicar-se por meio de ligação
+
+**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+
+**4**. Se não, ABRIR CONTATOS
+
+**5**. Usuário1 abre conversa com Usuário2
+
+**6**. Usuário1 faz uso da funcionalidade ligação
+
+**7**. Usuário1 fez sua parte!
+
+		
+**Restrição:**	
+* Possuir internet.
+* Possuir aplicação instalada
+
+**Exceção:**	
+* Interrupção do fornecimento de Internet
+* Sinal ruim da internet
+* Microfone com defeito (levando baixa qualidade do áudio)
+
+
+
+
+## Cenário 008
+**Título:** 	Adicionar Anexo
+
+**Objetivo:** 	Descrever a forma de se enviar anexos na conversa
+
+**Contexto:**
+* **Situação** - Necessidade de enviar arquivos para outro usuário
+* **Pré-condição** - saber o documento a ser anexado
+
+**Atores:** 	Usuários
+
+**Recursos:**
+* Internet
+* Smartphone
+* Aplicação instalada
+
+**Episódios:**
+
+**1**. Usuário1 abre o WhatsApp no seu Smartphone
+
+**1**. Usuário1 deseja enviar anexos para o Usuario 2
+
+**1**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+
+**1**. Se não, ABRIR CONTATOS
+
+**1**. Usuário1 abre conversa com Usuário2
+
+**1**. Usuário1 faz uso da funcionalidade anexo
+
+**1**. Usuário1 escolhe ADICIONAR DOCUMENTO
+
+**1**. Usuário1 escolhe INSERIR LOCALIZAÇÃO
+
+**1**. Usuário1 escolhe INSERIR ÁUDIO
+
+**1**. Usuário1 escolhe INSERIR CONTATO AGENDA
+
+**1**. Usuário1 escolhe ADICIONAR ARQUIVOS DA GALERIA
+
+**1**. Usuário1 escolhe ABRIR CAMERA
+
+**1**. Usuário1 envia o anexo
+
+**1**. Usuário1 faz a ação desejada
+		
+**Restrição:**	
+* Possuir internet.
+* Possuir aplicação instalada
+.
+
+**Exceção:**	
+* Interrupção do fornecimento de Internet
+* Não possuir arquivos para anexar
+
+
+## Cenário 009
+**Título:** Adicionar Documento
+
+**Objetivo:** 	Descrever como funcionará o envio de documentos
+
+**Contexto:**
+* **Situação** - envio de documentação em formato doc, txt, pdf, xls e ppt.
+* **Pré-condição** - saber o documento a ser enviado em anexo
+
+**Atores:** Usuários
+
+**Recursos:**
+* Internet
+* Smartphone
+* Aplicação instalada
+* Documentos
+
+**Episódios:**
+
+**1**. Usuário1 abre o WhatsApp no seu Smartphone
+
+**1**. Usuário1 deseja enviar anexos para o Usuario 2
+
+**1**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+
+**1**. Se não, ABRIR CONTATOS
+
+**1**. Usuário1 abre conversa com Usuário2
+
+**1**. Usuário1 faz uso da funcionalidade anexo, opção documento
+
+**1**. Usuário1 acessa o acervo de documentos em seu celular
+
+**1**. Usuário1 escolhe e envia o anexo
+
+**1**. Usuário1 fez sua parte!
+
+		
+**Restrição:**	
+* Possuir internet.
+* Possuir documentos no celular
+* Possuir aplicação instalada
+.
+
+**Exceção:**	
+* Interrupção do fornecimento de Internet
+* Não possuir arquivos para anexar
+
+
+## Cenário 010
+**Título:** 	Adicionar Arquivos da Galeria
+
+**Objetivo:** 	Descrever a forma de se enviar imagens e vídeos
+
+**Contexto:** 	
+* **Situação** - Necessidade de envio de imagens e vídeos para outro usuário
+* **Pré-condição** - Saber a imagem ou vídeo que será anexado
+
+**Atores:** 	Usuários
+
+**Recursos:**
+* Internet
+* Smartphone
+* Arquivos da Galeria
+* Aplicação instalada
+
+**Episódios:**	
+
+**1**.Usuário1 abre o WhatsApp no seu Smartphone
+
+**2**. Usuário1 deseja enviar imagens ou vídeos para o Usuario2
+
+**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+
+**4**. Se não, ABRIR CONTATOS
+
+**5**. Usuário1 abre conversa com Usuário2
+
+**6**. Usuário1 faz uso da funcionalidade anexo, opção galeria
+
+**7**. Usuário1 deve acessar o acervo de imagens e vídeos do seu celular
+
+**8**. Usuário1 escolhe um ou mais arquivos e envia
+
+**9**. Usuário1 fez sua parte!
+
+
+**Restrição:**	
+* Possuir internet.
+* Possuir aplicação instalada
+* Possuir imagens e vídeos no seu celular
+
+**Exceção:** 
+* Interrupção do fornecimento de Internet
+* Não possuir as imagens ou vídeos para anexar na mensagem
 
 
 
