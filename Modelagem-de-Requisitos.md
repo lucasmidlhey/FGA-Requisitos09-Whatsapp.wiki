@@ -10,9 +10,10 @@ Cenário 001
 
 **Atores:** 	Usuários
 
-**Recursos:**	* Internet
-*                 Smartphone
-*                 Aplicação instalada
+**Recursos:**
+* Internet              
+* Smartphone
+* Aplicação instalada
 
 **Episódios:**	Usuário abre o WhatsApp no seu Smartphone
                 Usuário escolhe ENVIAR MENSAGEM
