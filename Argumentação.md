@@ -1,5 +1,7 @@
 # Argumentação criação funcionalidade Payment
 
+![](<a href="http://pt-br.tinypic.com?ref=ev564z" target="_blank"><img src="http://i68.tinypic.com/ev564z.png" border="0" alt="Image and video hosting by TinyPic"></a>)
+
 * **I(p1)** A criação de uma funcionalidade que possa ser utilizada como uma forma de pagamento a fim de trazer uma diferença em relação aos seus concorrentes.
 * **I(p2)** Transações financeiras pela internet é um risco para o usuário, por isso é inviável o pagamento pelo Whatsapp.
 |C1(i(p2),i(p1)) **Conflito**
