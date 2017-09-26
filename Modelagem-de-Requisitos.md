@@ -210,6 +210,47 @@ Exceção:
 * Sinal de internet ruim
 * Usuário2 nega chamada em video de Usuário1
 
+## Cenário 006
+**Título:** 	Gravar e enviar áudio
+
+**Objetivo:** 	Descrever a forma de se enviar uma mensagem de áudio
+
+**Contexto:**
+* 	**Situação**        - Necessidade de interação
+*      	**Pré-condição** - aparelho possuir microfone funcionando
+
+**Atores:** 	Usuários
+
+**Recursos:**
+*	Internet
+*		Smartphone
+* Aplicação instalada
+* Microfone funcionando
+
+**Episódios:**	
+
+**1**. Usuário1 abre o WhatsApp no seu Smartphone
+
+**2**. Usuário1 deseja comunicar-se enviando MENSAGEM de ÁUDIO
+
+**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+
+**4**. Se não, ABRIR CONTATOS
+
+**5**. Usuário1 abre conversa com Usuário2
+
+**6**. Usuário1 faz uso da funcionalidade GRAVAR E ENVIAR ÁUDIO
+
+**7**. Usuário1 fez sua parte!
+
+		
+**Restrição:**	Possuir internet.
+                        Possuir aplicação instalada
+
+**Exceção:**	
+* Interrupção do fornecimento de Internet
+* Microfone com defeito (levando baixa qualidade do áudio)
+
 
 
 
