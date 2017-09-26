@@ -121,7 +121,7 @@ Exceção:
 
 **Exceção:**	Não possuir conversas com o outro usuário
 
-##Cenário 004
+## Cenário 004
 
 **Título:** Abrir Contatos
 
@@ -141,16 +141,24 @@ Exceção:
 **Episódios:**
 
 **1**. Usuário está na área de contatos
-**2**. Usuário buscar contato
-**3**. Usuário seleciona e entra no contato
-**4**. Usuário escolhe ENVIAR MENSAGEM
-**5**. Usuário escolhe ADICIONAR ANEXO
-**6**. Usuário escolhe GRAVAR E ENVIAR ÁUDIO
-**7**. Usuário escolhe FAZER VÍDEO-CHAMADA
-**8**. Usuário escolhe FAZER LIGAÇÃO
-**9**. Usuário faz a ação desejada
-		
 
+**2**. Usuário buscar contato
+
+**3**. Usuário seleciona e entra no contato
+
+**4**. Usuário escolhe ENVIAR MENSAGEM
+
+**5**. Usuário escolhe ADICIONAR ANEXO
+
+**6**. Usuário escolhe GRAVAR E ENVIAR ÁUDIO
+
+**7**. Usuário escolhe FAZER VÍDEO-CHAMADA
+
+**8**. Usuário escolhe FAZER LIGAÇÃO
+
+**9**. Usuário faz a ação desejada
+
+		
 **Restrições:**
 * Possuir internet.
 * Possuir aplicação instalada.
