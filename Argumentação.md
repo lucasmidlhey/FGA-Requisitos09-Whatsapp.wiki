@@ -1,4 +1,4 @@
-#Argumentação criação funcionalidade Payment
+# Argumentação criação funcionalidade Payment
 
 **I(p1)** A criação de uma funcionalidade que possa ser utilizada como uma forma de pagamento a fim de trazer uma diferença em relação aos seus concorrentes.
 **I(p2)** Transações financeiras pela internet é um risco para o usuário, por isso é inviável o pagamento pelo Whatsapp.
@@ -34,7 +34,7 @@ Px priorização
 
 -----------------------------------------------------------------------------------------------------------------------
 
-**I(p5)**  O desenvolvimento nossas formas de segurança afim de garantir uma maior preservação do usuário em relação ao perigo virtual.
+**I(p5)**  O desenvolvimento novas formas de segurança afim de garantir uma maior preservação do usuário em relação ao perigo virtual.
 |C5(i(p5),i(p4)) contra argumentação
 |C6(i(p5),i(p2)) contra argumentação
 |T2(i(p5),i(p1)) argumentação
