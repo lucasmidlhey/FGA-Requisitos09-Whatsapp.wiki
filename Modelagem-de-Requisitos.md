@@ -425,7 +425,7 @@ Exceção:
 
 **Episódios:**	
 
-**1**.Usuário1 abre o WhatsApp no seu Smartphone
+**1**. Usuário1 abre o WhatsApp no seu Smartphone
 
 **2**. Usuário1 deseja enviar imagens ou vídeos para o Usuario2
 
@@ -452,6 +452,240 @@ Exceção:
 **Exceção:** 
 * Interrupção do fornecimento de Internet
 * Não possuir as imagens ou vídeos para anexar na mensagem
+
+
+## Cenário 011
+**Título:**	Inserir Localização
+
+**Objetivo:** 	Descrever a forma de se enviar a localização em uma conversa
+
+**Contexto:** 	
+* **Situação** - Usuário2 necessita saber onde está Usuário1.
+* **Pré-condição** - Ter celular com GPS e estar com GPS ligado
+
+**Atores:** 	Usuários
+
+**Recursos:**
+* Internet
+* Smartphone
+* GPS
+* Aplicação instalada
+
+**Episódios:**	
+
+**1**. Usuário1 abre o WhatsApp no seu Smartphone
+**2**. Usuário1 deseja enviar sua localização para o Usuário2
+**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+**4**. Se não, ABRIR CONTATOS
+**5**. Usuário1 abre conversa com Usuário2
+**6**. Usuário1 faz uso da funcionalidade anexo, opção localização
+**7**. A aplicação o direciona para o Google Maps
+**8**. Usuário1 escolhe e enviar sua localização para o usuário2
+**9**. Usuário1 fez sua parte!
+
+**Restrição:**	
+* Possuir internet.
+* Possuir aplicação instalada
+* Possuir GPS
+
+**Exceção:**
+* Interrupção do fornecimento de Internet
+* O GPS está desativado
+* O GPS não conseguir uma localização precisa
+
+
+
+## Cenário 012
+**Título:** 	Inserir Áudio
+
+**Objetivo:**	Descrever a forma de se enviar áudio na conversa
+
+**Contexto:**
+* **Situação** - Necessidade de  enviar áudio por mensagem via a galeria do próprio aparelho
+* **Pré-condição** - possuir o áudio a ser anexado para envio
+
+**Atores:** 	Usuários
+
+**Recursos:**
+* Internet
+* Smartphone
+* Aplicação instalada
+
+**Episódios:** 
+
+**1**. Usuário1 abre o WhatsApp no seu Smartphone
+
+**2**. Usuário1 deseja enviar anexos para o Usuario 2
+
+**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+
+**4**. Se não, ABRIR CONTATOS
+
+**5**. Usuário1 abre conversa com Usuário2
+
+**6**. Usuário1 faz uso da funcionalidade anexo, opção áudio
+
+**7**. Usuário1 acessa o acervo de áudios no celular
+
+**8**. Usuário1 escolhe e envia o áudio
+
+**9**. Usuário1 fez sua parte!
+
+		
+**Restrição:**
+* Possuir internet.
+* Possuir aplicação instalada
+* Possuir arquivos de áudios
+
+**Exceção:**
+* Interrupção do fornecimento de Internet
+* Não possuir arquivos para anexar
+
+
+
+## Cenário 013
+**Título:** 	Enviar Contato Agenda
+
+**Objetivo:** 	Descrever a forma de se enviar um contato pelo WhatsApp
+
+**Contexto:** 
+* **Situação** - Usuário2 precisa de número da agenda do Usuário1
+* **Pré-condição** - Ter contatos na agenda do celular
+
+**Atores:** 	Usuários
+
+**Recursos:**
+* Internet
+* Smartphone
+* Aplicação instalada
+
+**Episódios:**
+**1**. Usuário1 abre o WhatsApp no seu Smartphone
+
+**1**. Usuário1 deseja enviar anexos para o Usuario 2
+
+**1**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+
+**1**. Se não, ABRIR CONTATOS
+
+**1**. Usuário1 abre conversa com Usuário2
+
+**1**. Usuário1 faz uso da funcionalidade anexo, opção contato agenda
+
+**1**. Usuário1 tem acesso a sua agenda
+
+**1**. Usuário1 escolhe e envia o contato
+
+**1**. Usuário1 fez sua parte!
+
+
+		
+**Restrição:**
+* Possuir internet.
+* Possuir aplicação instalada
+* Possuir contatos na agenda
+
+**Exceção:**
+* Interrupção do fornecimento de Internet
+* Não possuir contato na agenda
+
+
+## Cenário 014
+**Título:** 	Abrir Câmera
+
+**Objetivo:** 	Descrever a forma de tirar foto ou fazer vídeos
+
+**Contexto:**
+* **Situação**        - Necessidade de interação
+* **Pré-condição** - Aparelho celular possuir câmera
+
+**Atores:** 	Usuários
+
+**Recursos:**
+* Internet
+* Smartphone
+* Câmera
+* Aplicação instalada
+
+**Episódios:**
+**1**. Usuário1 abre o WhatsApp no seu Smartphone
+
+**2**. Usuário1 deseja enviar anexos para o Usuario2
+
+**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+
+**4**. Se não, ABRIR CONTATOS
+
+**5**. Usuário1 abre conversa com Usuário2
+
+**6**. Usuário1 faz uso da funcionalidade anexo, câmera
+
+**7**. Usuário1 abre a câmera
+
+**8**. Se usuário1 deseja tirar foto, então pressionar uma vez no círculo branco na tela
+
+**9**. Se usuário1 deseja fazer vídeo, então ficar pressionando o círculo branco na tela
+
+**10**. Usuário1 fez sua parte!
+
+
+		
+**Restrição:**	
+* Possuir internet.
+* Possuir aplicação instalada
+* Possuir câmera
+
+**Exceção:**	
+* Interrupção do fornecimento de Internet
+* Não possuir arquivos para anexar
+
+
+
+
+
+
+
+
+
+
+
+## Cenário 015
+**Título:** Abrir Câmera WhatsappWeb
+
+**Objetivo:** 	Utilizar Whatsapp pelo computador
+
+**Contexto:**
+* **Situação**        - Necessidade de interação da aplicação via computador
+* **Pré-condição** - Aparelho celular e computador possuir conexão com internet simultaneamente, aparelho possuir camera
+
+**Atores:** 	Usuários
+
+**Recursos:**
+* Internet
+* Smartphone
+* Computador
+* Camera
+* Aplicação instalada
+
+**Episódios:**
+
+**1**. Usuário1 abre o WhatsApp no seu Smartphone
+**2**. Usuário1 abre página referente ao WhatsApp no computador
+**3**. Usuario1 analisa conexões já utilizadas em outros computadores
+**4**. Usuario1 abre ferramenta WhatsappWeb pelo Smartphone
+**5**. Usuário1 tira uma foto pelo Smartphone do QRcode da tela do computador	
+**6**. Usuário1 fez sua parte!
+
+		
+**Restrição:**	
+* Possuir internet.
+* Possuir aplicação instalada
+* Possuir câmera
+
+**Exceção:**	
+* Interrupção do fornecimento de Internet
+* interrupção caso outro computador conectado
+
 
 
 
