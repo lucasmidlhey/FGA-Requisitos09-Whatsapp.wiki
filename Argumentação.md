@@ -23,17 +23,20 @@ C4(P1,C3(p3,p4))  **Contra argumento  contra o conflito C3**
 * **I(p6)** Integrar essa funcionalidade ao aplicativo seria um boa maneira de fazer com que o mesmo gere receita.
 |T3(i(p6),i(p1)) **Argumentação a favor**
 
-_I(px) argumento_
-
-_Cx cancelamento_
-
-_Tx favorecimento_
-
-_Px priorização_
+* **|T(i(p3),i(p2))** argumentação a favor da necessidade da conexão segura à internet
+	
+* **I(p4)** As transações necessitam de uma conexão à internet, nem todo usuário tem acesso a todo momento.
 
 
+* **C(i(p4),i(p3))** contra argumento em relação ao acesso a internet
+ 
+* **I(p5)** liberação do uso do aplicativo para fins comerciais
+* **|T(i(p5),i(p1))** argumentação a favor do uso do função para transações comerciais
+* **I(p6)** Temos a necessidade de definir a melhor forma de permitir a interação entre empresas e os usuários e implementar soluções para filtragem de spams, de forma a não afetar negativamente a experiência dos usuários.
+* **C2(i(p6),i(p5))** contra argumentação em relação a argumentação do uso comercial,pois poderia ser o caso de aumentar o número de spams enviados aos usuário.
 
 
+*  **I(px)** a plataforma do Whatsapp já possui uma aceitação do mercado muito grande contando com grande número de usuários (a favor da primeiro argumentação)
 
 -----------------------------------------------------------------------------------------------------------------------
 
@@ -49,17 +52,13 @@ C8(P1,C4(p3,p4)) Contra argumentação
 
 
 ---------------------------------------------------------------------------------------------------------------------------
-* **|T(i(p3),i(p2))** argumentação a favor da necessidade da conexão segura à internet
-	
-* **I(p4)** As transações necessitam de uma conexão à internet, nem todo usuário tem acesso a todo momento.
 
+## Glosário 
 
-* **C(i(p4),i(p3))** contra argumento em relação ao acesso a internet
- 
-* **I(p5)** liberação do uso do aplicativo para fins comerciais
-* **|T(i(p5),i(p1))** argumentação a favor do uso do função para transações comerciais
-* **I(p6)** Temos a necessidade de definir a melhor forma de permitir a interação entre empresas e os usuários e implementar soluções para filtragem de spams, de forma a não afetar negativamente a experiência dos usuários.
-* **C2(i(p6),i(p5))** contra argumentação em relação a argumentação do uso comercial,pois poderia ser o caso de aumentar o número de spams enviados aos usuário.
+_I(px) argumento_
 
+_Cx cancelamento_
 
-*  **I(px)** a plataforma do Whatsapp já possui uma aceitação do mercado muito grande contando com grande número de usuários		(a favor da primeiro argumentação)
+_Tx favorecimento_
+
+_Px priorização_
