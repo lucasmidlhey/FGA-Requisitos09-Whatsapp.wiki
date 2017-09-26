@@ -24,8 +24,11 @@ C4(P1,C3(p3,p4))  **Contra argumento  contra o conflito C3**
 |T3(i(p6),i(p1)) **Argumentação a favor**
 
 _I(px) argumento_
+
 _Cx cancelamento_
+
 _Tx favorecimento_
+
 _Px priorização_
 
 
