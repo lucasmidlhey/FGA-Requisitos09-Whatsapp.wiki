@@ -562,21 +562,21 @@ Exceção:
 **Episódios:**
 **1**. Usuário1 abre o WhatsApp no seu Smartphone
 
-**1**. Usuário1 deseja enviar anexos para o Usuario 2
+**2**. Usuário1 deseja enviar anexos para o Usuario 2
 
-**1**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
 
-**1**. Se não, ABRIR CONTATOS
+**4**. Se não, ABRIR CONTATOS
 
-**1**. Usuário1 abre conversa com Usuário2
+**5**. Usuário1 abre conversa com Usuário2
 
-**1**. Usuário1 faz uso da funcionalidade anexo, opção contato agenda
+**6**. Usuário1 faz uso da funcionalidade anexo, opção contato agenda
 
-**1**. Usuário1 tem acesso a sua agenda
+**7**. Usuário1 tem acesso a sua agenda
 
-**1**. Usuário1 escolhe e envia o contato
+**8**. Usuário1 escolhe e envia o contato
 
-**1**. Usuário1 fez sua parte!
+**9**. Usuário1 fez sua parte!
 
 
 		
@@ -670,11 +670,17 @@ Exceção:
 **Episódios:**
 
 **1**. Usuário1 abre o WhatsApp no seu Smartphone
+
 **2**. Usuário1 abre página referente ao WhatsApp no computador
+
 **3**. Usuario1 analisa conexões já utilizadas em outros computadores
+
 **4**. Usuario1 abre ferramenta WhatsappWeb pelo Smartphone
-**5**. Usuário1 tira uma foto pelo Smartphone do QRcode da tela do computador	
+
+**5**. Usuário1 tira uma foto pelo Smartphone do QRcode da tela do computador
+	
 **6**. Usuário1 fez sua parte!
+
 
 		
 **Restrição:**	
