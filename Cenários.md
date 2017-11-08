@@ -15,11 +15,11 @@
 | [C03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-003) | Abrir conversas |
 | [C04](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-004) | Abrir contatos |
 | [C05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005) | Fazer video-chamada |
-| [C06] | Novos Cenários |
-| [C07] | Uso do Whatsapp |
-| [C08] | Complemento e ajustes |
-| [C09] | Novos Cenários |
-| [C10] | Uso do Whatsapp |
+| [C06](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-006) | Gravar e enviar áudio |
+| [C07](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007) | Fazer ligação |
+| [C08](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-008) | Adicionar anexo |
+| [C09](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-09) | Compartilhar áuido |
+| [C10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-010) | Compartilhar Contato Agenda |
 | [C11] | Complemento e ajustes |
 | [C12] | Novos Cenários |
 | [C13] | Uso do Whatsapp |
