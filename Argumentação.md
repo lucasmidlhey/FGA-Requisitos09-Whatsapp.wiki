@@ -54,7 +54,11 @@ C8(P1,C4(p3,p4)) Contra argumentação
 
 
 ---------------------------------------------------------------------------------------------------------------------------
+## Primeira Versão
 
+<a href="http://pt-br.tinypic.com?ref=ev564z" target="_blank"><img src="https://uploaddeimagens.com.br/imagens/untitled-png--1055"></a>
+
+---------------------------------------------------------------------------------------------------------------------------
 ## Glosário 
 
 _I(px) argumento_
