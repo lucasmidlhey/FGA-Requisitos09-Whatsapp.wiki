@@ -1,7 +1,5 @@
 
 # WhatsApp - Grupo 09
-![](http://mimpit.com.br/wp-content/uploads/2016/11/whatsapp-messenger.png)
-***
 
 | **Nome** | **Matrícula** | **Github** |
 | :------: | :-----------: | :--------: |
