@@ -14,7 +14,7 @@
 | [C02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-02) | Enviar mensagens |
 | [C03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-003) | Abrir conversas |
 | [C04](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-004) | Abrir contatos |
-| [C05] | Complemento e ajustes |
+| [C05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005) | Fazer video-chamada |
 | [C06] | Novos Cenários |
 | [C07] | Uso do Whatsapp |
 | [C08] | Complemento e ajustes |
@@ -227,33 +227,33 @@ Exceção:
 **Objetivo:** Descrever o uso da vídeo-chamada pela aplicação
  
 **Contexto:** 
-* **Situação** - ver e estar visível com outro usuário durante uma ligação
-* **Pré-condição** - aparelho deve possuir câmera
+* **Situação** - Usuário1 deseja falar e ver o Usuário2
+* **Pré-condição** - Possuir celular, aplicação, internet, contato do Usuário2 na aplicação, câmera funcionando
 
-**Atores:** Usuários
+**Atores:** Usuário1 (emissor) Usuário2 (recpetor)
  
 **Recursos:**	
 * Internet
 * Smartphone
 * Aplicação instalada
 * Aparelho com câmera
+* Contato com recpetor
  
 **Episódios:**	
 
-**1**. Usuário1 quer conversar visualmente com Usuário2
+**1**. Usuário1 acessa o contato do Usuário2 para fazer vídeo-chamada
 
-**2**. Usuário1 não tem como ir até onde Usuário2 está
+**2**. Usuário1 clica no ícone câmera de vídeo
 
-**3**. Usuário1 pega o celular e entra na aplicação
+**3**. Usuário1 entra no contato do Usuário2
 
-**4**. Usuário1 entra no contato do Usuário2 e efetua ligação
+**4**. Usuário2 aceita chamada em vídeo
 
-**5**. Usuário2 aceita chamada em vídeo
+**5**. Usuários conversam visualmente
 
-**6**. Usuários podem conversar visualmente
-
- 
 **Restrição:**	
+* Possuir internet
+* Possuir aplicação
 * Usuário2 deve aceitar chamada em vídeo do Usuário1
 * Usuários devem possuir câmera em seus aparelhos
 * Usuários devem estar conectados à internet
@@ -261,6 +261,7 @@ Exceção:
 **Exceção:**
 * Sinal de internet ruim
 * Usuário2 nega chamada em video de Usuário1
+* Usuário1 desistir de fazer a vídeo-chamada
 
 ## Cenário 006
 **Título:** 	Gravar e enviar áudio
@@ -268,42 +269,43 @@ Exceção:
 **Objetivo:** 	Descrever a forma de se enviar uma mensagem de áudio
 
 **Contexto:**
-* **Situação** - Necessidade de interação
-* **Pré-condição** - aparelho possuir microfone funcionando
+* **Situação** - Necessidade de interação de forma rápida
+* **Pré-condição** - Possuir celular, aplicação, internet, contato do Usuário2 na aplicação, microfone funcionando.
 
-**Atores:**  Usuários
+
+**Atores:**  Emissor (Usuário1) e Receptor (Usuário2)
 
 **Recursos:**
 * Internet
 * Smartphone
 * Aplicação instalada
 * Microfone funcionando
+* Contato do Receptor
 
 **Episódios:**	
 
-**1**. Usuário1 abre o WhatsApp no seu Smartphone
+**1**. Usuário1 está na área na conversa com o Usuário2
 
-**2**. Usuário1 deseja comunicar-se enviando MENSAGEM de ÁUDIO
+**2**. Usuário1 deseja comunicar-se enviando mensagem de áudio
 
-**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+**3**. Usuário1 faz uso da funcionalidade GRAVAR E ENVIAR ÁUDIO
 
-**4**. Se não, ABRIR CONTATOS
+**4**. Usuário1 pressiona o microfone na conversa e grava o áudio desejado
 
-**5**. Usuário1 abre conversa com Usuário2
+**5**. Usuário1 solta o microfone e o áudio é enviado para o Usuário2
 
-**6**. Usuário1 faz uso da funcionalidade GRAVAR E ENVIAR ÁUDIO
-
-**7**. Usuário1 fez sua parte!
-
-
+**6**. Usuário1 fez o que desejava e aguarda resposta do Usuário2
 		
-**Restrição:**	Possuir internet.
-                        Possuir aplicação instalada
+**Restrição:**	
+* Possuir internet.
+* Possuir aplicação instalada
+* Possui microfone funcionando
 
 **Exceção:**	
 * Interrupção do fornecimento de Internet
 * Microfone com defeito (levando baixa qualidade do áudio)
-
+* Usuário1 arrastar áudio para a lixeira e não enviar
+* Usuário2 não responder a mensagem de áudio
 
 
 ## Cenário 007
@@ -312,10 +314,10 @@ Exceção:
 **Objetivo:**	Descrever a forma de se fazer ligações pelo aplicativo
 
 **Contexto:**
-* **Situação** - Necessidade de interação
-* **Pré-condição** - aparelho possuir microfone funcionando
+* **Situação** - Usuário1 deseja falar com o Usuário2
+* **Pré-condição** - Possuir celular, aplicação, internet, contato do Usuário2 na aplicação, microfone funcionando
 
-**Atores:** Usuários
+**Atores:** Usuário1 (emissor), Usuario2 (receptor)
 
 **Recursos:**	
 
@@ -323,32 +325,33 @@ Exceção:
 * Smartphone
 * Aplicação instalada
 * Microfone funcionando
+* Contato do receptor
 
 **Episódios:**
 
-**1**. Usuário1 abre o WhatsApp no seu Smartphone
+**1**. Usuário1 acessa o contato do Usuário2 para fazer chamada
 
-**2**. Usuário1 deseja comunicar-se por meio de ligação
+**2**. Usuário1 clica no ícone do telefone
 
-**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+**3**. Usuário1 entra no contato do Usuário2
 
-**4**. Se não, ABRIR CONTATOS
+**4**. Usuário2 aceita a chamada
 
-**5**. Usuário1 abre conversa com Usuário2
-
-**6**. Usuário1 faz uso da funcionalidade ligação
-
-**7**. Usuário1 fez sua parte!
-
+**5**. Usuários conversam
 		
 **Restrição:**	
 * Possuir internet.
 * Possuir aplicação instalada
+* Usuário2 aceitar a ligação
+* Aparelhos celular possuir microfone em bom funcionamento
 
 **Exceção:**	
 * Interrupção do fornecimento de Internet
 * Sinal ruim da internet
 * Microfone com defeito (levando baixa qualidade do áudio)
+* Usuário1 desistir de fazer a ligação
+* Usuário2 não atender a ligação
+
 
 
 
@@ -360,228 +363,83 @@ Exceção:
 
 **Contexto:**
 * **Situação** - Necessidade de enviar arquivos para outro usuário
-* **Pré-condição** - saber o documento a ser anexado
+* **Pré-condição** - Possuir celular, aplicação, internet, contato do Usuário2 na aplicação, arquivo para ser anexado
 
-**Atores:** 	Usuários
+
+**Atores:** 	Usuário1 (emissor), Usuário2 (receptor)
 
 **Recursos:**
 * Internet
 * Smartphone
 * Aplicação instalada
+* Contato com receptor
+* Mídia
 
 **Episódios:**
 
-**1**. Usuário1 abre o WhatsApp no seu Smartphone
+**1**. Usuário1 está na área na conversa com o Usuário2
 
-**2**. Usuário1 deseja enviar anexos para o Usuario 2
+**2**. Usuário1 seleciona a funcionalidade anexo
 
-**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+**3**. Usuário1 escolhe COMPARTILHAR DOCUMENTO
 
-**4**. Se não, ABRIR CONTATOS
+**4**. Usuário1 escolhe COMPARTILHAR LOCALIZAÇÃO
 
-**5**. Usuário1 abre conversa com Usuário2
+**5**. Usuário1 escolhe COMPARTILHAR ÁUDIO
 
-**6**. Usuário1 faz uso da funcionalidade anexo
+**6**. Usuário1 escolhe COMPARTILHAR CONTATO AGENDA
 
-**7**. Usuário1 escolhe ADICIONAR DOCUMENTO
+**7**. Usuário1 escolhe COMPARTILHAR ARQUIVOS DA GALERIA
 
-**8**. Usuário1 escolhe INSERIR LOCALIZAÇÃO
+**8**. Usuário1 escolhe ABRIR CAMERA
 
-**9**. Usuário1 escolhe INSERIR ÁUDIO
+**9**. Usuário1 envia o anexo
 
-**10**. Usuário1 escolhe INSERIR CONTATO AGENDA
-
-**11**. Usuário1 escolhe ADICIONAR ARQUIVOS DA GALERIA
-
-**12**. Usuário1 escolhe ABRIR CAMERA
-
-**13**. Usuário1 envia o anexo
-
-**14**. Usuário1 faz a ação desejada
+**14**. Usuário1 aguarda resposta do Usuário2
 		
 **Restrição:**	
 * Possuir internet.
 * Possuir aplicação instalada
-.
+* Possuir arquivos
 
 **Exceção:**	
 * Interrupção do fornecimento de Internet
 * Não possuir arquivos para anexar
+* Usuário1 desiste de enviar anexo ao Usuário2
+* Usuário2 não responder a mensagem
 
 
-## Cenário 009
-**Título:** Adicionar Documento
-
-**Objetivo:** 	Descrever como funcionará o envio de documentos
-
-**Contexto:**
-* **Situação** - envio de documentação em formato doc, txt, pdf, xls e ppt.
-* **Pré-condição** - saber o documento a ser enviado em anexo
-
-**Atores:** Usuários
-
-**Recursos:**
-* Internet
-* Smartphone
-* Aplicação instalada
-* Documentos
-
-**Episódios:**
-
-**1**. Usuário1 abre o WhatsApp no seu Smartphone
-
-**2**. Usuário1 deseja enviar anexos para o Usuario 2
-
-**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
-
-**4**. Se não, ABRIR CONTATOS
-
-**5**. Usuário1 abre conversa com Usuário2
-
-**6**. Usuário1 faz uso da funcionalidade anexo, opção documento
-
-**7**. Usuário1 acessa o acervo de documentos em seu celular
-
-**8**. Usuário1 escolhe e envia o anexo
-
-**9**. Usuário1 fez sua parte!
-
-		
-**Restrição:**	
-* Possuir internet.
-* Possuir documentos no celular
-* Possuir aplicação instalada
-.
-
-**Exceção:**	
-* Interrupção do fornecimento de Internet
-* Não possuir arquivos para anexar
-
-
-## Cenário 010
-**Título:** 	Adicionar Arquivos da Galeria
-
-**Objetivo:** 	Descrever a forma de se enviar imagens e vídeos
-
-**Contexto:** 	
-* **Situação** - Necessidade de envio de imagens e vídeos para outro usuário
-* **Pré-condição** - Saber a imagem ou vídeo que será anexado
-
-**Atores:** 	Usuários
-
-**Recursos:**
-* Internet
-* Smartphone
-* Arquivos da Galeria
-* Aplicação instalada
-
-**Episódios:**	
-
-**1**. Usuário1 abre o WhatsApp no seu Smartphone
-
-**2**. Usuário1 deseja enviar imagens ou vídeos para o Usuario2
-
-**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
-
-**4**. Se não, ABRIR CONTATOS
-
-**5**. Usuário1 abre conversa com Usuário2
-
-**6**. Usuário1 faz uso da funcionalidade anexo, opção galeria
-
-**7**. Usuário1 deve acessar o acervo de imagens e vídeos do seu celular
-
-**8**. Usuário1 escolhe um ou mais arquivos e envia
-
-**9**. Usuário1 fez sua parte!
-
-
-**Restrição:**	
-* Possuir internet.
-* Possuir aplicação instalada
-* Possuir imagens e vídeos no seu celular
-
-**Exceção:** 
-* Interrupção do fornecimento de Internet
-* Não possuir as imagens ou vídeos para anexar na mensagem
-
-
-## Cenário 011
-**Título:**	Inserir Localização
-
-**Objetivo:** 	Descrever a forma de se enviar a localização em uma conversa
-
-**Contexto:** 	
-* **Situação** - Usuário2 necessita saber onde está Usuário1.
-* **Pré-condição** - Ter celular com GPS e estar com GPS ligado
-
-**Atores:** 	Usuários
-
-**Recursos:**
-* Internet
-* Smartphone
-* GPS
-* Aplicação instalada
-
-**Episódios:**	
-
-**1**. Usuário1 abre o WhatsApp no seu Smartphone
-**2**. Usuário1 deseja enviar sua localização para o Usuário2
-**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
-**4**. Se não, ABRIR CONTATOS
-**5**. Usuário1 abre conversa com Usuário2
-**6**. Usuário1 faz uso da funcionalidade anexo, opção localização
-**7**. A aplicação o direciona para o Google Maps
-**8**. Usuário1 escolhe e enviar sua localização para o usuário2
-**9**. Usuário1 fez sua parte!
-
-**Restrição:**	
-* Possuir internet.
-* Possuir aplicação instalada
-* Possuir GPS
-
-**Exceção:**
-* Interrupção do fornecimento de Internet
-* O GPS está desativado
-* O GPS não conseguir uma localização precisa
-
-
-
-## Cenário 012
-**Título:** 	Inserir Áudio
+## Cenário 09
+**Título:** 	Compartilhar Áudio
 
 **Objetivo:**	Descrever a forma de se enviar áudio na conversa
 
 **Contexto:**
-* **Situação** - Necessidade de  enviar áudio por mensagem via a galeria do próprio aparelho
-* **Pré-condição** - possuir o áudio a ser anexado para envio
+* **Situação** - Usuário1 deseja enviar áudio por mensagem via a galeria do próprio aparelho
+* **Pré-condição** - Possuir celular, aplicação, internet, contato do Usuário2 na aplicação, áudio para ser anexado
 
-**Atores:** 	Usuários
+
+**Atores:** 	Usuário1 (emissor) e Usuário2 (receptor)
 
 **Recursos:**
 * Internet
 * Smartphone
 * Aplicação instalada
+* Contato do Receptor
+* Mídias de áudio
+
 
 **Episódios:** 
 
-**1**. Usuário1 abre o WhatsApp no seu Smartphone
+**1**. Usuário1 está na área na conversa com o Usuário2
 
-**2**. Usuário1 deseja enviar anexos para o Usuario 2
+**2**. Usuário1 seleciona a funcionalidade anexo, opção áudio
 
-**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+**3**. Usuário1 acessa os arquivos de áudios no celular
 
-**4**. Se não, ABRIR CONTATOS
+**4**. Usuário1 escolhe e envia o áudio para o Usuário2
 
-**5**. Usuário1 abre conversa com Usuário2
-
-**6**. Usuário1 faz uso da funcionalidade anexo, opção áudio
-
-**7**. Usuário1 acessa o acervo de áudios no celular
-
-**8**. Usuário1 escolhe e envia o áudio
-
-**9**. Usuário1 fez sua parte!
+**5**. Usuário1 aguarda resposta do Usuário2
 
 		
 **Restrição:**
@@ -591,46 +449,41 @@ Exceção:
 
 **Exceção:**
 * Interrupção do fornecimento de Internet
-* Não possuir arquivos para anexar
+* Não possuir áudios para anexar na conversa
+* Usuário1 desistir de enviar áudio para o Usuário2
+* Usuário2 não responder mensagem
 
 
 
-## Cenário 013
-**Título:** 	Enviar Contato Agenda
+## Cenário 010
+**Título:** 	Compartilhar Contato Agenda
 
 **Objetivo:** 	Descrever a forma de se enviar um contato pelo WhatsApp
 
 **Contexto:** 
-* **Situação** - Usuário2 precisa de número da agenda do Usuário1
-* **Pré-condição** - Ter contatos na agenda do celular
+* **Situação** - Usuário1 deseja enviar contato da sua agenda para Usuário2
+* **Pré-condição** - Possuir celular, aplicação, internet, contato do Usuário2 na aplicação, contatos na agenda para ser anexado
 
-**Atores:** 	Usuários
+**Atores:** 	Usuário1 (emissor) e Usuário2 (receptor)
 
 **Recursos:**
 * Internet
 * Smartphone
 * Aplicação instalada
+* Contato do Receptor
+* Agenda de contatos
+
 
 **Episódios:**
-**1**. Usuário1 abre o WhatsApp no seu Smartphone
+**1**. Usuário1 está na área na conversa com o Usuário2
 
-**2**. Usuário1 deseja enviar anexos para o Usuario 2
+**2**. Usuário1 seleciona a funcionalidade anexo, opção contato agenda
 
-**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+**3**. Usuário1 tem acesso a sua agenda
 
-**4**. Se não, ABRIR CONTATOS
+**4**. Usuário1 escolhe e envia o contato para o Usuário2
 
-**5**. Usuário1 abre conversa com Usuário2
-
-**6**. Usuário1 faz uso da funcionalidade anexo, opção contato agenda
-
-**7**. Usuário1 tem acesso a sua agenda
-
-**8**. Usuário1 escolhe e envia o contato
-
-**9**. Usuário1 fez sua parte!
-
-
+**5**. Usuário1 aguarda resposta do Usuário2
 		
 **Restrição:**
 * Possuir internet.
@@ -640,6 +493,8 @@ Exceção:
 **Exceção:**
 * Interrupção do fornecimento de Internet
 * Não possuir contato na agenda
+* Usuário1 desistir de enviar contato para o Usuário2
+* Usuário2 não responder a mensagem
 
 
 ## Cenário 014
