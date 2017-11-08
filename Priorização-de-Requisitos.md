@@ -21,7 +21,7 @@ Obs: Escolher uma metodologia, técnicas e questões de priorização.
 * verificação de segurança para mudança de número
  
 
-### Possíveis Funcionalidades
+### Possíveis Funcionalidades (MOSCOW)
 * Must:
   * criar e editar grupo
   * enviar mensagens simultaneamente a várias pessoas ( transmissão)
