@@ -1,6 +1,6 @@
-# Técnicas de Elicitação de Requisitos
+# Planejamento da estratégia
 
-planejamento da estratégia: Brainstorming, introspecção e observação participativa
+Brainstorming, introspecção e observação participativa
 
 Coleta de fatos:
 
