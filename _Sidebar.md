@@ -5,7 +5,6 @@
 * :white_check_mark: [Rich Picture](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture)
 
 * :white_check_mark: [Argumentação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Argumenta%C3%A7%C3%A3o)
-  * :white_check_mark: [Argumentação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Argumenta%C3%A7%C3%A3o)
 
 ## Elicitação
 
