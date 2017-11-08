@@ -30,3 +30,11 @@
 * :white_check_mark: [iStar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar)
 
 * :white_check_mark: [NFR Framework](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/NFR-Framework)
+
+## Análise
+
+* :white_check_mark: [Verificação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Verifica%C3%A7%C3%A3o)
+
+## Pós-rastreabilidade
+
+* :white_check_mark: [Matriz de rastreabilidade](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Matriz-de-Rastreabilidade)
