@@ -11,7 +11,7 @@
 | **ID** | **Nome** |
 | :------: | :-----------: |
 | [C01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-001) | Uso do Whatsapp |
-| [C02] | Complemento e ajustes |
+| [C02] | Enviar mensagens |
 | [C03] | Novos Cenários |
 | [C04] | Uso do Whatsapp |
 | [C05] | Complemento e ajustes |
@@ -87,7 +87,7 @@
  
 **Contexto:**
 * **Situação** - usuário precisa interagir com outro usuário (conversa, propaganda, trabalho,...)
-* **Pré-condição** - usuário possuir celular, a aplicação instalada e internet
+* **Pré-condição** - usuário possuir celular, a aplicação instalada, internet, contato do Usuário2 na aplicação
  
 **Atores:** 	Emissor (usuário1) e Receptor (usuário2) da mensagem
  
@@ -113,7 +113,7 @@
 
 **5**. Usuário1 envia mensagem para o Usuário2
 
-**6**. Usuário1 fez sua parte!
+**6**. Usuário1 faz a ação desejada e aguarda resposta do Usuário2
  
 **Restrição:**      
 * Possuir internet.
@@ -121,8 +121,9 @@
 * Número do Usuário2 salvo na lista de contato do Usuario1.
  
 Exceção:        
-* Queda no servidor de internet
+* Interrupção do fornecimento de internet
 * Usuário1 decidir não enviar mais a mensagem
+* Usuário2 não responder a mensagem
 
 ## Cenário 003
 
@@ -132,7 +133,8 @@ Exceção:
 
 **Contexto:** 
 * **Situação** - retornar à uma conversa já efetuada anteriormente
-* **Pré-condição** - possuir o outro usuário em CONTATOS da aplicação já ter tido uma conversa com o mesmo pela aplicação
+* **Pré-condição** -Possuir celular, aplicação, internet, contato do Usuário2 na aplicação, Já ter tido uma conversa com o Usuário2 pela aplicação
+
 
 **Atores:** Usuários
 
@@ -140,6 +142,9 @@ Exceção:
 * Internet
 * Smartphone
 * Aplicação instalada
+* Contatos na aplicação
+* Conversa entre os usuários
+
 
 **Episódios:**	
 
@@ -162,7 +167,9 @@ Exceção:
 * Possuir internet.
 * Possuir aplicação instalada.
 
-**Exceção:**	Não possuir conversas com o outro usuário
+**Exceção:**	
+* Não possuir conversas com o outro usuário
+* Usuário2 não responder a conversa
 
 ## Cenário 004
 
@@ -172,7 +179,8 @@ Exceção:
 
 **Contexto:** 
 * **Situação** - Comunicar-se com alguém da agenda
-* **Pré-condição** - possuir contatos salvos na agenda celular
+* **Pré-condição** -Possuir celular, aplicação, internet, contatos na aplicação
+
 
 **Atores:** Usuários
 
@@ -180,10 +188,11 @@ Exceção:
 * Internet
 * Smartphone
 * Aplicação instalada
+* Contatos na aplicação
 
 **Episódios:**
 
-**1**. Usuário está na área de contatos
+**1**. Usuário acessa seus contatos
 
 **2**. Usuário buscar contato
 
