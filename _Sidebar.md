@@ -14,8 +14,6 @@
 
 ## Modelagem de Requisitos
 
-* :white_check_mark: [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-gerenciamento-de-configura%C3%A7%C3%A3o-de-software)
-
 * :white_check_mark: [Cenários](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios)
 
 * :white_check_mark: [Léxicos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos)
