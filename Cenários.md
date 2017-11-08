@@ -11,9 +11,9 @@
 | **ID** | **Nome** |
 | :------: | :-----------: |
 | [C01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-001) | Uso do Whatsapp |
-| [C02] | Enviar mensagens |
-| [C03] | Novos Cenários |
-| [C04] | Uso do Whatsapp |
+| [C02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-02) | Enviar mensagens |
+| [C03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-003) | Abrir conversas |
+| [C04](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-004) | Abrir contatos |
 | [C05] | Complemento e ajustes |
 | [C06] | Novos Cenários |
 | [C07] | Uso do Whatsapp |
