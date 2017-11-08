@@ -10,7 +10,7 @@
 ## Sumário
 | **ID** | **Nome** |
 | :------: | :-----------: |
-| [C01] | Uso do Whatsapp |
+| [C01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-001) | Uso do Whatsapp |
 | [C02] | Complemento e ajustes |
 | [C03] | Novos Cenários |
 | [C04] | Uso do Whatsapp |
