@@ -43,8 +43,8 @@
 **Objetivo:** 	Descrever as várias formas de usar o WhatsApp
 
 **Contexto:** 	
-* **Situação** - Necessidade de interação
-* **Pré-condição** - possuir celular, a aplicação e internet
+* **Situação** - interação entre pessoas
+* **Pré-condição** - possuir celular,  aplicação e internet
 
 **Atores:** 	Usuários
 
@@ -65,12 +65,19 @@
 
 **5**. Usuário escolhe INSERIR  STATUS TEMPORÁRIO
 
+**6**. Usuário escolhe CRIAR NOVO GRUPO
+
+**7**. Usuário escolhe FAZER TRANSMISSÃO
+
+**8**. Usuário escolhe FAZER CONFIGURAÇÕES
+
 
 **Restrição:**	
 * Possuir internet.
 * Possuir aplicação instalada.
 
 **Exceção:**	Interrupção do fornecimento de Internet
+
 
 ## Cenário 02
 
