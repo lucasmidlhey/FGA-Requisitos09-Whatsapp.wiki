@@ -1,3 +1,5 @@
+Trabalho da disciplina de Requisitos de Software referente ao ano de 2017 segundo semestre.
+
 
 # WhatsApp - Grupo 09
 
