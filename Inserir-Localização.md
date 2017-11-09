@@ -1,5 +1,5 @@
 ## 1. Breve Descrição
-Nesse caso de uso será demonstrado como fazer uso da função Abrir camera
+Nesse caso de uso será demonstrado como fazer uso da função Inserir Localização
 
 ## 2.  Breve descrição dos Atores
 ### Usuário1
