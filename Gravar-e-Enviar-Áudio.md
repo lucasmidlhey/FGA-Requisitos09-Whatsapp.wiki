@@ -29,7 +29,7 @@ Caso o Usuário queira enviar arquivos da galeria, o mesmo deve possuir smartpho
 Ao final desse caso de uso, o usuário deve ter feito vídeo-chamada com outro usuário.
 
 ## 7. Requisitos Especiais
-1. O usuário deve possuir o contato do outro usuário para poder ser efetuada a vídeo-chamada.
+1. O usuário deve possuir o contato do outro usuário para poder ser efetuada a gravação e envio do áudio.
 2. O outro usuário também deve possuir as precondições deste documento.
 
 
