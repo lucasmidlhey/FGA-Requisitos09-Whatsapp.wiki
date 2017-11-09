@@ -1,523 +1,648 @@
-**Léxicos do WhatsApp**
 
-**Administrador​ ​do​ ​grupo**
 
-**Noção:       ** Administrador do grupo  é aquele que controla quem entra no grupo
+## Administrador​ ​do​ ​grupo
 
-  Pode remover membro do grupo
+**Noção:** 
+
+* Administrador do grupo é aquele que controla quem entra no grupo
+
+* Pode remover membro do grupo
 
 **Classificação:** Objeto
 
-**Impacto:       ** Usuário que criou o grupo é o administrador do grupo
+**Impacto:**
+ 
+* Usuário que criou o grupo é o administrador do grupo
 
-  Usuário administrador do grupo, denomina outro usuário para administrador do grupo também
+* Usuário administrador do grupo, denomina outro usuário para administrador do grupo também
 
-Usuário administrador do grupo, adiciona usuário no grupo
+* Usuário administrador do grupo, adiciona usuário no grupo
 
-  Usuário administrador do grupo, remove usuário no grupo
+* Usuário administrador do grupo, remove usuário no grupo
 
-**Sinônimos:       ** adm
+**Sinônimos:** adm
 
-**Anexo**
+## Anexo
 
-**Noção:       ** Tudo aquilo que é enviado em uma conversa, que não seja texto ou emoji
+**Noção:** 
+
+Tudo aquilo que é enviado em uma conversa, que não seja texto ou emoji
 
 **Classificação:** Verbo
 
-**Impacto:       ** Usuário escolhe ADICIONAR ANEXO
+**Impacto:**
+ 
+* Usuário1 escolhe ADICIONAR ANEXO
 
-Usuário1 seleciona a funcionalidade anexo
+* Usuário1 seleciona a funcionalidade anexo
 
-Usuário1 seleciona a funcionalidade anexo, opção documento
+* Usuário1 seleciona a funcionalidade anexo, opção documento
 
-  Usuário1 envia o anexo
+* Usuário1 envia o anexo
 
 **Sinônimos:**  anexos
 
-**Aplicação**
+## Aplicação
 
-**Noção:       ** Notação utilizada para se referir ao utilitário em questão, o Whatsapp
+**Noção:** 
 
-  É por meio deste que haverá a troca de mensagens e estará disponível todos os demais recursos adicionais
+Notação utilizada para se referir ao utilitário em questão, o Whatsapp. É por meio deste que haverá a troca de mensagens e estará disponível todos os demais recursos adicionais.
 
 **Classificação:** Objeto
 
-**Impacto:       ** Usuário1 pega o celular e abre a aplicação
+**Impacto:** 
 
-  A aplicação abre o Google Maps
+* Usuário1 pega o celular e abre a aplicação
 
-  Usuário abre ferramenta WhatsApp Web pelo aplicação no Smartphone
+* A aplicação abre o Google Maps
 
-Pela aplicação pode-se enviar mensagem
+* Usuário abre ferramenta WhatsApp Web pelo aplicação no Smartphone
 
-  Pela aplicação pode-se fazer vídeo-chamada
+* Pela aplicação pode-se enviar mensagem
 
-  Pela aplicação pode-se fazer ligação
+* Pela aplicação pode-se fazer vídeo-chamada
 
-  Pela aplicação pode-se adicionar arquivos da galeria
+* Pela aplicação pode-se fazer ligação
 
-  Pela aplicação pode-se inserir localização
+* Pela aplicação pode-se adicionar arquivos da galeria
+
+* Pela aplicação pode-se inserir localização
 
 **Sinônimos:** app, aplicativo
 
-**Arquivo**
+## Arquivo
 
-**Noção:       ** Arquivos podem ser imagem, áudios ou vídeos
+**Noção:**
 
-**Classificação:** Objeto
-
-**Impacto:       ** Usuário1 escolhe COMPARTILHAR ARQUIVOS DA GALERIA
-
-  Usuário1 acessa os arquivos de áudios no celular
-
-  Usuário envia arquivos em anexo na conversa
-
-**Sinônimos:       ** arquivos, mídias, mídia
-
-**Áudio**
-
-**Noção:       ** Conteúdo digital em frequências audíveis pelos usuários
+ Arquivos podem ser imagem, áudios ou vídeos
 
 **Classificação:** Objeto
 
-**Impacto:       ** Usuário1 escolhe GRAVAR E ENVIAR ÁUDIO
+**Impacto:**
 
-  Usuário1 deseja comunicar-se enviando mensagem de áudio
+* Usuário1 escolhe COMPARTILHAR ARQUIVOS DA GALERIA
 
-  Usuário1 pressiona o microfone na conversa e grava o áudio desejado
+* Usuário1 acessa os arquivos de áudios no celular
 
-Usuário1 solta o microfone e o áudio é enviado para o Usuário2
+* Usuário envia arquivos em anexo na conversa
 
-  Usuário1 escolhe COMPARTILHAR ÁUDIO
+**Sinônimos:** arquivos, mídias, mídia
 
-  Usuário1 acessa o acervo de áudios no celular
+## Áudio
 
-**Sinônimos:       ** arquivo de voz, arquivo de música, som
+**Noção:**
 
-**Bloquear​ ​contato**
+Conteúdo digital em frequências audíveis pelos usuários
 
-**Noção:       ** Usuário pode bloquear outros usuários
+**Classificação:** Objeto
+
+**Impacto:**
+
+* Usuário1 escolhe GRAVAR E ENVIAR ÁUDIO
+
+* Usuário1 deseja comunicar-se enviando mensagem de áudio
+
+* Usuário1 pressiona o microfone na conversa e grava o áudio desejado
+
+* Usuário1 solta o microfone e o áudio é enviado para o Usuário2
+
+* Usuário1 escolhe COMPARTILHAR ÁUDIO
+
+* Usuário1 acessa o acervo de áudios no celular
+
+**Sinônimos:** arquivo de voz, arquivo de música, som
+
+## Bloquear​ ​contato
+
+**Noção:**
+
+ Usuário pode bloquear outros usuários
 
 **Classificação:** Verbo
 
-**Impacto:       ** Usuário clica em bloquear contato
+**Impacto:** 
 
-Contato bloqueado, não se comunica com usuário
+* Usuário clica em bloquear contato
 
-  Contato bloqueado, não visualiza perfil do usuário
+* Contato bloqueado, não se comunica com usuário
 
-**Sinônimos:**
+* Contato bloqueado, não visualiza perfil do usuário
 
-**Chamadas**
+**Sinônimos:** Block
 
-**Noção:       ** Comunicação sonora entre dois usuário por meio da aplicação
+## Chamadas
 
-  Área onde fica salva o histórico de chamadas
+**Noção:** 
 
-**Classificação:** Objeto
+* Comunicação sonora entre dois usuário por meio da aplicação
 
-**Impacto:       ** Usuário1 acessa o contato do Usuário2 para fazer chamada
-
-Usuário2 aceita a chamada
-
-**Sinônimos:       ** ligação, chamada
-
-**Contatos**
-
-**Noção:**  Método pelo qual será possível se comunicar com outro usuário
-
-  Ele poderá ser acrescentado tanto por meio da aplicação, quanto por meio da lista de contatos do próprio aparelho
+* Área onde fica salva o histórico de chamadas
 
 **Classificação:** Objeto
 
-**Impacto:**  Usuário acessa seus contatos
+**Impacto:**
+* Usuário1 acessa o contato do Usuário2 para fazer chamada
 
-  Usuário1 compartilha contato da agenda com o Usuário2
+* Usuário2 aceita a chamada
 
-Usuário seleciona os contatos que farão parte do novo grupo
+**Sinônimos:** ligação, chamada
 
-Usuário seleciona contatos para fazer a transmissão
+## Contatos
 
-A partir dos contatos pode-se abrir conversas
+**Noção:** 
 
-  A partir dos contatos pode-se fazer ligação
+* Método pelo qual será possível se comunicar com outro usuário
 
-  A partir da lista de contatos o usuário faz vídeo chamada
+* Ele poderá ser acrescentado tanto por meio da aplicação, quanto por meio da lista de contatos do próprio aparelho
+
+**Classificação:** Objeto
+
+**Impacto:**  
+
+* Usuário acessa seus contatos
+
+* Usuário1 compartilha contato da agenda com o Usuário2
+
+* Usuário seleciona os contatos que farão parte do novo grupo
+
+* Usuário seleciona contatos para fazer a transmissão
+
+* A partir dos contatos pode-se abrir conversas
+
+* A partir dos contatos pode-se fazer ligação
+
+* A partir da lista de contatos o usuário faz vídeo chamada
 
 **Sinónimos:** contato
 
-**Conversas**
+## Conversas
 
-**Noção:       ** Comunicação efetuada por dois usuários, por meio da aplicação
+**Noção:** 
 
-  Mensagens trocadas entre dois ou mais usuários
+* Comunicação efetuada por dois usuários, por meio da aplicação
 
-  Área onde fica registrado todo o histórico de comunicação dos usuários
+* Mensagens trocadas entre dois ou mais usuários
+
+* Área onde fica registrado todo o histórico de comunicação dos usuários
 
 **Classificação:** Objeto
 
-**Impacto:       ** Usuário1 está na área de conversas e entra na conversa com o Usuário2
+**Impacto:** 
 
-Usuário1 pressiona o microfone na conversa e grava o áudio desejado
+* Usuário1 está na área de conversas e entra na conversa com o Usuário2
 
-Usuário clica em conversas
+* Usuário1 pressiona o microfone na conversa e grava o áudio desejado
 
-Usuário escolhe CONFIGURAR CONVERSAS
+* Usuário clica em conversas
 
-Se houver conversa entre os usuários, então ABRIR CONVERSAS
+* Usuário escolhe CONFIGURAR CONVERSAS
 
-**Sinônimos:       ** Chat, conversa, conversam
+* Se houver conversa entre os usuários, então ABRIR CONVERSAS
 
-**Configurar​ ​perfil**
+**Sinônimos:** Chat, conversa, conversam
 
-**Noção:       ** Usuário altera as configurações do seu perfil
+## Configurar​ ​perfil
 
-  Configurar perfil, deixa com as preferências do usuário
+**Noção:** 
+
+* Usuário altera as configurações do seu perfil
+
+* Configurar perfil, deixa com as preferências do usuário
 
 **Classificação:** Verbo
 
-**Impacto:       ** Usuário escolhe CONFIGURAR PERFIL
+**Impacto:**
 
-**Sinônimos:       ** editar perfil
+* Usuário escolhe CONFIGURAR PERFIL
 
-**Emoji**
+**Sinônimos:** editar perfil
 
-**Noção:       ** Desenhos coloridos, que divertem os usuários
+## Emoji
 
-  Comunicação entre usuários
+**Noção:** 
+
+* Desenhos coloridos, que divertem os usuários
+
+* Comunicação entre usuários
 
 **Classificação:** Objeto
 
-**Impacto:       ** Usuário escolhe inserir emoji na imagem
+**Impacto:** 
 
- Usuário escolhe inserir emoji no vídeo
+* Usuário escolhe inserir emoji na imagem
 
-Usuário escolhe inserir emoji ao status
+* Usuário escolhe inserir emoji no vídeo
 
-**Sinônimos:       ** smileys, carinha, emoticon
+* Usuário escolhe inserir emoji ao status
 
-**Entregue**
+**Sinônimos:** smileys, carinha, emoticon
 
-**Noção:       ** Mensagem chegou no celular do receptor
+## Entregue
+
+**Noção:** 
+
+Mensagem chegou no celular do receptor
 
 **Classificação:** Estado
 
-**Impacto:**  Mensagem foi entregue ao Usuário2
+**Impacto:**  
+
+* Mensagem foi entregue ao Usuário2
 
 **Sinônimos:**  enviado
 
-**Enviar**
+## Enviar
 
-**Noção:       ** Dispara o encaminhamento da mensagem, seja texto, áudio, vídeo ou arquivos para outro usuário
+**Noção:** 
 
-**Classificação:** Objeto
-
-**Impacto:       ** Usuário1 escolhe e enviar sua localização para o Usuário2
-
-Usuário escolhe ENVIAR MENSAGEM
-
-Usuário escolhe GRAVAR E ENVIAR ÁUDIO
-
-**Sinônimos:       ** mandar, encaminhar
-
-**Gif**
-
-**Noção:       ** Animação curta, que repete continuamente
+Dispara o encaminhamento da mensagem, seja texto, áudio, vídeo ou arquivos para outro usuário
 
 **Classificação:** Objeto
 
-**Impacto:       ** Usuário escolhe transformar vídeo em gif
+**Impacto:** 
+
+* Usuário1 escolhe e enviar sua localização para o Usuário2
+
+* Usuário escolhe ENVIAR MENSAGEM
+
+* Usuário escolhe GRAVAR E ENVIAR ÁUDIO
+
+**Sinônimos:** mandar, encaminhar
+
+## Gif
+
+**Noção:** 
+
+Animação curta, que repete continuamente
+
+**Classificação:** Objeto
+
+**Impacto:** 
+
+* Usuário escolhe transformar vídeo em gif
 
 **Sinônimos:**
 
-**Gravar**
+## Gravar
 
-**Noção:       ** Usuário grava áudio ou vídeo
+**Noção:** 
 
-  Guardar momentos específicos
+* Usuário grava áudio ou vídeo
+
+* Guardar momentos específicos
 
 **Classificação:** Verbo
 
-**Impacto:       ** Usuário1 escolhe GRAVAR E ENVIAR ÁUDIO
+**Impacto:** 
+
+* Usuário1 escolhe GRAVAR E ENVIAR ÁUDIO
 
 **Sinônimos:**
 
-**Grupo**
+## Grupo
 
-**Noção:       ** Chat compartilhado com mais de um usuário
+**Noção:** 
+
+Chat compartilhado com mais de um usuário
 
 **Classificação:** Objeto
 
-**Impacto:       ** Usuário clica em NOVO GRUPO;
+**Impacto:** 
 
-                     Usuário cria grupo;
+* Usuário clica em NOVO GRUPO;
 
-Usuário clica em sair do grupo;
+* Usuário cria grupo;
 
-Administrador adiciona usuário no grupo;
+* Usuário clica em sair do grupo;
+
+* Administrador adiciona usuário no grupo;
 
 **Sinônimos:**
 
-**Imagem**
+## Imagem
 
-**Noção** : Captura de momento específico ou resultado de composições computacionais
+**Noção:**  
 
-Interação com usuário através do envio de imagens
+* Captura de momento específico ou resultado de composições computacionais
 
-Pode ser enviada instantaneamente pela aplicação ou buscar imagens pela galeria do próprio aparelho
+* Interação com usuário através do envio de imagens
 
-A imagem depois de enviada não poderá ser revertida
+* Pode ser enviada instantaneamente pela aplicação ou buscar imagens pela galeria do próprio aparelho
 
-  Apagar a imagem não afetará o chat do outro usuário
+* A imagem depois de enviada não poderá ser revertida
+
+* Apagar a imagem não afetará o chat do outro usuário
 
 **Classificação:** Objeto
 
-**Impacto** :         Usuário deseja compartilhar imagem ou vídeo
+**Impacto:**
 
-Usuário escolhe imagem ou vídeo
+* Usuário deseja compartilhar imagem ou vídeo
 
-Se Usuário desejar modificar imagem, então EDITAR IMAGEM
+* Usuário escolhe imagem ou vídeo
 
-  Usuário compartilha imagem ou vídeo
+* Se Usuário desejar modificar imagem, então EDITAR IMAGEM
 
-Usuário captura a imagem ou o vídeo
+* Usuário compartilha imagem ou vídeo
 
-Usuário escolhe inserir emoji na imagem
+* Usuário captura a imagem ou o vídeo
 
-Usuário escolhe adicionar texto na imagem
+* Usuário escolhe inserir emoji na imagem
+
+* Usuário escolhe adicionar texto na imagem
 
 **Sinônimos:** foto, imagens
 
-**Limpar​ ​conversa**
+## Limpar​ ​conversa
 
-**Noção:       ** Exclusão de todo o histórico de determinada conversa
+**Noção:** 
+
+Exclusão de todo o histórico de determinada conversa
 
 **Classificação:** Verbo
 
-**Impacto:       ** Usuário limpa a conversa
+**Impacto:** 
 
-  Conversa fica vazia, após ser limpa
+* Usuário limpa a conversa
+
+* Conversa fica vazia, após ser limpa
 
 **Sinônimos:**
 
-**Localização**
+## Localização
 
-**Noção:        ** Posição geográfica no planeta
+**Noção:** 
 
-Envio de local específico para um outro usuário
+* Posição geográfica no planeta
 
-  Precisa estar com o GPS ativado
+* Envio de local específico para um outro usuário
 
-  A aplicação irá direcionar o Google Maps e retornar sua posição geográfica
+* Precisa estar com o GPS ativado
+
+* A aplicação irá direcionar o Google Maps e retornar sua posição geográfica
 
 **Classificação:** Objeto
 
-**Impacto:**  Usuário escolhe COMPARTILHAR LOCALIZAÇÃO
+**Impacto:**  
 
-Usuário seleciona a funcionalidade anexo, opção localização
+* Usuário escolhe COMPARTILHAR LOCALIZAÇÃO
 
-  Usuário1 escolhe e enviar sua localização para o Usuário2
+* Usuário seleciona a funcionalidade anexo, opção localização
+
+* Usuário1 escolhe e enviar sua localização para o Usuário2
 
 **Sinônimos:**
 
-**Mensagem enviada**
+## Mensagem enviada
 
-**Noção:       ** Notificação de que a mensagem foi enviada com sucesso
+**Noção:** 
 
-  Ocorre quando o usuário deseja enviar mensagem para outro usuário
+* Notificação de que a mensagem foi enviada com sucesso
+
+* Ocorre quando o usuário deseja enviar mensagem para outro usuário
 
 **Classificação:** Estado
 
-**Impacto:       ** Usuário (receptor) recebe a mensagem do usuário (emissor)
+**Impacto:** 
+
+* Usuário (receptor) recebe a mensagem do usuário (emissor)
 
 **Sinônimos:**  mensagem encaminhada, mensagem entregue
 
-**Notificações**
+## Notificações
 
-**Noção:       ** Mecanismo que avisa a chegada de uma nova mensagem
+**Noção:** 
 
-  Emite som ao receber mensagem
+* Mecanismo que avisa a chegada de uma nova mensagem
+
+* Emite som ao receber mensagem
 
 **Classificação:** Objeto
 
-**Impacto:       ** Usuário escolhe CONFIGURAR NOTIFICAÇÕES
+**Impacto:** 
+
+* Usuário escolhe CONFIGURAR NOTIFICAÇÕES
 
 **Sinônimos:**
 
-**Papel​ ​de​ ​parede**
+## Papel​ ​de​ ​parede
 
-**Noção:       ** Plano de fundo da aplicação em conversas
+**Noção:** 
 
-**Classificação:** Objeto
-
-**Impacto:       ** Usuário deseja alterar papel de parede
-
-                Usuário escolhe imagens de [papel de parede](http://pes.inf.puc-rio.br/cel/aplicacao/main.php?t=l&amp;id=11948) já existentes no aplicativo
-
-Usuário seleciona alguma cor sólida para seu papel de parede
-
-Usuário seleciona imagens da galeria do seu dispositivo
-
-Usuário vê seu novo [papel de parede](http://pes.inf.puc-rio.br/cel/aplicacao/main.php?t=l&amp;id=11948) nos seus chats
-
-**Sinônimos:       ** plano de fundo, wallpaper
-
-**Perfil**
-
-**Noção:       ** Local onde ficam todas as informações referentes ao usuário, detentor da conta
+* Plano de fundo da aplicação em conversas
 
 **Classificação:** Objeto
 
-**Impacto:       ** Usuário escolhe CONFIGURAR PERFIL
+**Impacto:** 
 
-Usuário clica em perfil
+* Usuário deseja alterar papel de parede
 
-Usuário clica na imagem de perfil
+* Usuário escolhe imagens de papel de parede já existentes no aplicativo
 
-Se Usuário clicar em Recado, então ele poderá alterar o recado do seu perfil
+* Usuário seleciona alguma cor sólida para seu papel de parede
+
+* Usuário seleciona imagens da galeria do seu dispositivo
+
+* Usuário vê seu novo papel de parede nos seus chats
+
+**Sinônimos:** plano de fundo, wallpaper
+
+## Perfil
+
+**Noção:** 
+
+* Local onde ficam todas as informações referentes ao usuário, detentor da conta
+
+**Classificação:** Objeto
+
+**Impacto:** 
+
+* Usuário escolhe CONFIGURAR PERFIL
+
+* Usuário clica em perfil
+
+* Usuário clica na imagem de perfil
+
+* Se Usuário clicar em Recado, então ele poderá alterar o recado do seu perfil
 
 **Sinônimos:**
 
-**Sair​ ​do​ ​grupo**
+## Sair​ ​do​ ​grupo
 
-**Noção:       ** Usuário deseja sair de determinado grupo
+**Noção:** 
 
-  Quando o usuário não quiser mais fazer parte do grupo, ele pode sair do mesmo
+* Usuário deseja sair de determinado grupo
 
-  Usuário acessa opções e escolhe sair do grupo
+* Quando o usuário não quiser mais fazer parte do grupo, ele pode sair do mesmo
+
+* Usuário acessa opções e escolhe sair do grupo
 
 **Classificação:** Verbo
 
-**Impacto:       ** Usuário sai do grupo
+**Impacto:** 
 
-  Usuário deixa de fazer parte do grupo
+* Usuário sai do grupo
+
+* Usuário deixa de fazer parte do grupo
 
 **Sinônimos:**
 
-**​Silenciar​ ​notificações**
+## ​Silenciar​ ​notificações
 
-**Noção:       ** Usuário deseja silenciar notificações de um contato ou grupo.
+**Noção:** 
 
-                     Quando o usuário se sentir incomodado com o grande volume de mensagem de um grupo ou contato.
+* Usuário deseja silenciar notificações de um contato ou grupo.
 
-                     Usuário seleciona opções no contato ou grupo, e escolhe a função silenciar.
+* Quando o usuário se sentir incomodado com o grande volume de mensagem de um grupo ou contato.
+
+* Usuário seleciona opções no contato ou grupo, e escolhe a função silenciar.
 
 **Classificação:** Verbo
 
-**Impacto:       ** Usuário silencia notificações do grupo.
+**Impacto:** 
 
-Usuário silencia contato.
+* Usuário silencia notificações do grupo.
 
-Contato silenciado pelo usuário.
+* Usuário silencia contato.
+
+* Contato silenciado pelo usuário.
 
 **Sinônimos:**
 
-**Status temporário**
+## Status temporário
 
-**Noção:       ** Imagens ou texto compartilhados pelo usuário
+**Noção:** 
 
-  Após 24 horas o post é excluído automaticamente
+* Imagens ou texto compartilhados pelo usuário
+
+* Após 24 horas o post é excluído automaticamente
 
 **Classificação:** Objeto
 
-**Impacto:       ** Usuário escolhe INSERIR  STATUS TEMPORÁRIO
+**Impacto:** 
 
-Usuário está na área de status temporário escrito
+* Usuário escolhe INSERIR  STATUS TEMPORÁRIO
+
+* Usuário está na área de status temporário escrito
 
 **Sinônimos:** stores, status
 
-**Transmissão**
+## Transmissão
 
-**Noção:       ** Mensagem igual enviada à múltiplos usuários
+**Noção:** 
 
-**Classificação:** Objeto
-
-**Impacto:       ** Usuário deseja fazer uma transmissão
-
-Usuário clica nova transmissão
-
-Usuário seleciona contatos para fazer a transmissão
-
-Usuário confirma e a transmissão é criada
-
-Usuário envia uma mensagem pela lista de transmissão
-
-**Sinônimos:       ** mensagem coletiva
-
-**Usuário**
-
-**Noção:**  Ser possuidor da aplicação
-
-  Poderá utilizar todos os recursos disponíveis na aplicação
-
-Usuário que compõe a mensagem e encaminha a uma ou mais usuário (receptor)
-
-Usuário que recebe a mensagem encaminhada por outro usuário (emissor)
+* Mensagem igual enviada à múltiplos usuários
 
 **Classificação:** Objeto
 
-**Impacto:**  Usuário está  diretamente envolvido em vários recursos da aplicação
+**Impacto:** 
 
-  Usuário escolhe fazer uso do Whatsapp
+* Usuário deseja fazer uma transmissão
 
-Usuário escolhe enviar mensagem
+* Usuário clica nova transmissão
 
-Usuário escolhe fazer vídeo-chamada
+* Usuário seleciona contatos para fazer a transmissão
 
-Usuário escolhe adicionar anexo
+* Usuário confirma e a transmissão é criada
 
-Usuário escolhe gravar e enviar áudio
+* Usuário envia uma mensagem pela lista de transmissão
 
-Usuário escolhe fazer ligação
+**Sinônimos:** mensagem coletiva
+
+## Usuário
+
+**Noção:**  
+
+* Ser possuidor da aplicação
+
+* Poderá utilizar todos os recursos disponíveis na aplicação
+
+* Usuário que compõe a mensagem e encaminha a uma ou mais usuário (receptor)
+
+* Usuário que recebe a mensagem encaminhada por outro usuário (emissor)
+
+**Classificação:** Objeto
+
+**Impacto:**  
+
+* Usuário está  diretamente envolvido em vários recursos da aplicação
+
+* Usuário escolhe fazer uso do Whatsapp
+
+* Usuário escolhe enviar mensagem
+
+* Usuário escolhe fazer vídeo-chamada
+
+* Usuário escolhe adicionar anexo
+
+* Usuário escolhe gravar e enviar áudio
+
+* Usuário escolhe fazer ligação
 
 **Sinônimos:** usuários, usuário1, usuário2, emissor, receptor
 
-**​Vídeo**
+## ​Vídeo
 
-**Noção:       ** Conteúdo digital composto de imagens e frequências audíveis pelos usuários
+**Noção:** 
+
+Conteúdo digital composto de imagens e frequências audíveis pelos usuários
 
 **Classificação:** Objeto
 
-**Impacto:       ** Usuário acessa o acervo de imagens e vídeos do galeria do dispositivo
+**Impacto:** 
 
-Usuário escolhe imagem ou vídeo
+* Usuário acessa o acervo de imagens e vídeos do galeria do dispositivo
 
-Usuário desejar modificar vídeo, então EDITAR VÍDEO
+* Usuário escolhe imagem ou vídeo
 
-  Usuário compartilha imagem ou vídeo
+* Usuário desejar modificar vídeo, então EDITAR VÍDEO
 
-  Usuário deseja fazer vídeo, então ficar pressionando o círculo branco na tela
+* Usuário compartilha imagem ou vídeo
+
+* Usuário deseja fazer vídeo, então ficar pressionando o círculo branco na tela
 
 **Sinônimos:**
 
-**Vídeo-chamada**
+## Vídeo-chamada
 
-**Noção:       ** Estabelecimento de comunicação em tempo real, contendo imagem e áudio capturados nas duas partes da conversa (emissor e receptor)
+**Noção:** 
 
-**Classificação:** Objeto
-
-**Impacto:       ** Usuário escolhe FAZER VÍDEO-CHAMADA
-
-**Sinônimos:       ** chamada de vídeo, videoconferência
-
-**Visto por último**
-
-**Noção:       ** Última vez que o usuário acessou a aplicação
+* Estabelecimento de comunicação em tempo real, contendo imagem e áudio capturados nas duas partes da conversa (emissor e receptor)
 
 **Classificação:** Objeto
 
-**Impacto:       ** Usuário tem seu último visto horas atrás
+**Impacto:** 
 
-  Usuário está offline, o último visto é de ontem
+* Usuário escolhe FAZER VÍDEO-CHAMADA
 
-**Sinônimos:        ** última visualização
+**Sinônimos:** chamada de vídeo, videoconferência
 
-**Visualizado**
+## Visto por último
 
-**Noção:       ** Mensagem foi recebida e lida pelo receptor
+**Noção:** 
+
+* Última vez que o usuário acessou a aplicação
+
+**Classificação:** Objeto
+
+**Impacto:** 
+
+* Usuário tem seu último visto horas atrás
+
+* Usuário está offline, o último visto é de ontem
+
+**Sinônimos:** última visualização
+
+## Visualizado
+
+**Noção:** 
+
+* Mensagem foi recebida e lida pelo receptor
 
 **Classificação:** Estado
 
-**Impacto:       ** Usuário2 recebeu leu a mensagem do Usuário1
+**Impacto:** 
 
-**Sinônimos:        ** visualização, lida
+* Usuário2 recebeu leu a mensagem do Usuário1
+
+**Sinônimos:** visualização, lida
