@@ -11,4 +11,24 @@ SmartPhone
 Internet
 App instalado
 GPS no celula
+## 4. Fluxo básico dos eventos
+1. O caso de uso começa com usuário abrindo a aplicação
+2. Após isso o usuário abre uma conversa com outro usuário2
+3 .Clica na funcionalidade anexo depois em localização
+4. Seleciona localização a ser enviada 
+5. Fim do caso de uso
+
+## 5.Fluxo Alternativo
+--
+
+## 6. Pós-condições
+Queda no servidor de internet
+Usuário1 decidir não enviar mais a mensagem
+
+## 7. Requisitos Especiais
+1. Possuir internet.
+2. Possuir aplicação instalada.
+3. Número do Usuário1 salvo na lista de contato do Usuario2.
+
+
 
