@@ -21,19 +21,19 @@
 | [C09](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-09) | Compartilhar áuido |
 | [C10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-010) | Compartilhar Contato Agenda |
 | [C11](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cenários#cen%C3%A1rio-011) | Compartilhar Documento |
-| [C12]() | Novos Cenários |
-| [C13]() | Uso do Whatsapp |
-| [C14]() | Complemento e ajustes |
-| [C15]() | Novos Cenários |
-| [C16]() | Uso do Whatsapp |
-| [C17]() | Complemento e ajustes |
-| [C18]() | Novos Cenários |
-| [C19]() | Uso do Whatsapp |
-| [C20]() | Complemento e ajustes |
-| [C21]() | Novos Cenários |
-| [C22]() | Uso do Whatsapp |
-| [C23]() | Complemento e ajustes |
-| [C24]() | Novos Cenários |
+| [C12](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-012) | Compartilhar arquivo da galeria |
+| [C13](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-013) | Compartilhar localização |
+| [C14](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-014) | Compartilhar contato da agenda |
+| [C15](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-015) | Abrir Camera |
+| [C16](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-016) | Editar Imagem |
+| [C17](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-017) | Editar Video |
+| [C18](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-018) | Ativar WhatsApp Web |
+| [C19](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-019) | Compartilhar Status Temporário |
+| [C20](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-020) | Digitar status |
+| [C21](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-021) | Criar novo grupo |
+| [C22](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-022) | Alterar papel de parede |
+| [C23](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-023) | Fazer nova transmissão |
+| [C24](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024) | Fazer configurações |
 
 
 ## Cenário 001
