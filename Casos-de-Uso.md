@@ -1,4 +1,4 @@
-# [Caso de Uso do WhatsApp em Geral]()
+# Caso de Uso do WhatsApp em Geral
 ![](https://i.imgur.com/SdUn2LW.jpg)
 
 # Casos de Uso Individuais
@@ -19,7 +19,7 @@
 ### Abrir Câmera
 ![Abrir Câmera](https://i.imgur.com/bCVKHr1.jpg)
 
-### Inserir Localização
+### [Inserir Localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Inserir-Localiza%C3%A7%C3%A3o)
 ![Inserir Localização](https://i.imgur.com/o8FFZGp.jpg)
 
 ## Clinton Hudson
