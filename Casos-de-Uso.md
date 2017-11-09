@@ -30,13 +30,13 @@
 ![Inserir Contato da Agenda](https://i.imgur.com/7XDt79b.jpg)
 
 ## Lucas Midlhey
-### Abrir WhatsApp Web
+### [Abrir WhatsApp Web](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Abrir-WhatsApp-Web)
 ![Abrir WhatsApp Web](https://i.imgur.com/gK4FrdJ.jpg)
 
-### Enviar Mensagem
+### [Enviar Mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Enviar-Mensagem)
 ![Enviar Mensagem](https://i.imgur.com/rTgsCun.jpg)
 
-### Inserir Áudio
+### [Inserir Áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Inserir-%C3%81udio)
 ![Inserir Áudio](https://i.imgur.com/uleY1GG.jpg)
 
 ## Rafael Bragança
