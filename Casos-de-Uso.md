@@ -4,13 +4,13 @@
 # Casos de Uso Individuais
 
 ## Anna Thais
-### Adicionar Arquivo da Galeria
+### [Adicionar Arquivo da Galeria](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Adicionar-Arquivos-da-Galeria)
 ![Adicionar arquivo da Galeria](https://i.imgur.com/hCMzzuy.jpg)
 
-### Fazer Vídeo Chamada
+### [Fazer Vídeo Chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Fazer-V%C3%ADdeo-Chamada)
 ![Fazer Vídeo Chamada](https://i.imgur.com/GCMNFIA.jpg)
 
-### Gravar e Enviar Áudio
+### [Gravar e Enviar Áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Gravar-e-Enviar-%C3%81udio)
 ![Gravar e Enviar Áudio](https://i.imgur.com/rTVCYRC.jpg)
 
 ## Daniel Boroni
