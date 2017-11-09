@@ -20,20 +20,20 @@
 | [C08](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-008) | Adicionar anexo |
 | [C09](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-09) | Compartilhar áuido |
 | [C10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-010) | Compartilhar Contato Agenda |
-| [C11] | Complemento e ajustes |
-| [C12] | Novos Cenários |
-| [C13] | Uso do Whatsapp |
-| [C14] | Complemento e ajustes |
-| [C15] | Novos Cenários |
-| [C16] | Uso do Whatsapp |
-| [C17] | Complemento e ajustes |
-| [C18] | Novos Cenários |
-| [C19] | Uso do Whatsapp |
-| [C20] | Complemento e ajustes |
-| [C21] | Novos Cenários |
-| [C22] | Uso do Whatsapp |
-| [C23] | Complemento e ajustes |
-| [C24] | Novos Cenários |
+| [C11](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cenários#cen%C3%A1rio-011) | Compartilhar Documento |
+| [C12]() | Novos Cenários |
+| [C13]() | Uso do Whatsapp |
+| [C14]() | Complemento e ajustes |
+| [C15]() | Novos Cenários |
+| [C16]() | Uso do Whatsapp |
+| [C17]() | Complemento e ajustes |
+| [C18]() | Novos Cenários |
+| [C19]() | Uso do Whatsapp |
+| [C20]() | Complemento e ajustes |
+| [C21]() | Novos Cenários |
+| [C22]() | Uso do Whatsapp |
+| [C23]() | Complemento e ajustes |
+| [C24]() | Novos Cenários |
 
 
 ## Cenário 001
@@ -500,7 +500,6 @@ Exceção:
 
 
 ## Cenário 011
-
 **Título:** Compartilhar Documento	
 
 **Objetivo:** Descrever como funcionará o envio de documentos	
@@ -542,7 +541,6 @@ Exceção:
 * Usuário2 não responder a mensagem
 
 ## Cenário 012
-
 **Título:** Compartilhar Arquivos da Galeria
 
 **Objetivo:** Descrever a forma de compartilhar imagens e vídeos da galeria do dispositivo	
@@ -591,7 +589,6 @@ Exceção:
 * Usuário desistir de enviar imagens ou vídeos para o Usuário2
 
 ## Cenário 013
-
 **Título:** Compartilhar Localização
 
 **Objetivo:** Descrever a forma de se enviar a localização em uma conversa
