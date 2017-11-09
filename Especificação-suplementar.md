@@ -74,3 +74,16 @@ Como dito anteriormente, haverá a comunicação do dispositivo eletrônico do u
 ## 5. Regras de Negócios
 As regras de negócios são declarações que definem ou restringem algum aspecto do negócio. As regras de negócios são muitas vezes representadas como regras de produção quando elas devem ser executadas diretamente por um sistema de TI: uma regra de produção é uma declaração independente de lógica de programação que especifica a execução de uma ou mais ações no caso de suas condições serem satisfeitas.
 Para cada regra de negócio associa-se uma tabela que define seus parâmetros, seus campos de especificação estão descritos logo abaixo:
+
+| **Campo** | **Descrição** |
+| :-------: | :-----------: |
+| Identificador |Sufixo seguido de um identificador único. O sufixo geralmente utilizado é RN (Regra de Negócio) e o identificador único geralmente é composto de quatro dígitos (podendo ser mais, conforme a o tamanho do sistema que está sendo especificado). |
+| Nome | Nome curto da RN, mas que possibilite entender bem o que RN faz apenas pelo nome. |
+| Módulo | Módulo ao qual o RF pertence. Se for um sistema pequeno que não possua nenhum módulo, somente o próprio sistema, deve ser preenchido com N/A (não se aplica). |
+| Data de Criação | Data da criação da RN, ou a data em que ela foi especificada. |
+| Autor | Profissional que especificou a RN pela primeira vez, quem a criou. |
+| Data da última alteração | Data em que houve a última alteração no RN. |
+| Autor | Profissional que alterou a especificação da RN pela última vez. |
+| Descrição | Descrição detalhada (a mais detalhada possível) da RN. |
+
+
