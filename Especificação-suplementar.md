@@ -101,16 +101,12 @@ Passados os detalhes da construção da tabela de regra de negócios, são elenc
     <td class="tg-yw4l"> Conexão com a internet </td>
 </tr>
 <tr>
-    <td class="tg-yw4l">Data de criação </td>
-    <td class="tg-yw4l"> 25-09-2017 </td>
-    <td class="tg-yw4l">Autor </td> 
-    <td class="tg-yw4l">Equipe </td>
+    <td class="tg-yw4l">Data de criação : 25-09-2017 </td>
+    <td class="tg-yw4l">Autor : Equipe </td> 
 </tr>
 <tr>
-    <td class="tg-yw4l">Data da última alteração </td>
-    <td class="tg-yw4l"> 25-09-2017 </td>
-    <td class="tg-yw4l">Autor </td> 
-    <td class="tg-yw4l">Equipe </td>
+    <td class="tg-yw4l">Data da última alteração : 25-09-2017 </td>
+    <td class="tg-yw4l">Autor : Equipe </td> 
 </tr>
 
 <tr>
