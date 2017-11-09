@@ -26,7 +26,7 @@
 
 **Noção:** 
 
-Tudo aquilo que é enviado em uma conversa, que não seja texto ou emoji
+* Tudo aquilo que é enviado em uma conversa, que não seja texto ou emoji
 
 **Classificação:** Verbo
 
@@ -46,7 +46,9 @@ Tudo aquilo que é enviado em uma conversa, que não seja texto ou emoji
 
 **Noção:** 
 
-Notação utilizada para se referir ao utilitário em questão, o Whatsapp. É por meio deste que haverá a troca de mensagens e estará disponível todos os demais recursos adicionais.
+* Notação utilizada para se referir ao utilitário em questão, o Whatsapp. 
+
+* É por meio deste que haverá a troca de mensagens e estará disponível todos os demais recursos adicionais.
 
 **Classificação:** Objeto
 
@@ -74,7 +76,7 @@ Notação utilizada para se referir ao utilitário em questão, o Whatsapp. É p
 
 **Noção:**
 
- Arquivos podem ser imagem, áudios ou vídeos
+* Arquivos podem ser imagem, áudios ou vídeos
 
 **Classificação:** Objeto
 
@@ -92,7 +94,7 @@ Notação utilizada para se referir ao utilitário em questão, o Whatsapp. É p
 
 **Noção:**
 
-Conteúdo digital em frequências audíveis pelos usuários
+* Conteúdo digital em frequências audíveis pelos usuários
 
 **Classificação:** Objeto
 
@@ -116,7 +118,7 @@ Conteúdo digital em frequências audíveis pelos usuários
 
 **Noção:**
 
- Usuário pode bloquear outros usuários
+* Usuário pode bloquear outros usuários
 
 **Classificação:** Verbo
 
@@ -241,7 +243,7 @@ Conteúdo digital em frequências audíveis pelos usuários
 
 **Noção:** 
 
-Mensagem chegou no celular do receptor
+* Mensagem chegou no celular do receptor
 
 **Classificação:** Estado
 
@@ -255,7 +257,7 @@ Mensagem chegou no celular do receptor
 
 **Noção:** 
 
-Dispara o encaminhamento da mensagem, seja texto, áudio, vídeo ou arquivos para outro usuário
+* Dispara o encaminhamento da mensagem, seja texto, áudio, vídeo ou arquivos para outro usuário
 
 **Classificação:** Objeto
 
@@ -273,7 +275,7 @@ Dispara o encaminhamento da mensagem, seja texto, áudio, vídeo ou arquivos par
 
 **Noção:** 
 
-Animação curta, que repete continuamente
+* Animação curta, que repete continuamente
 
 **Classificação:** Objeto
 
@@ -303,7 +305,7 @@ Animação curta, que repete continuamente
 
 **Noção:** 
 
-Chat compartilhado com mais de um usuário
+* Chat compartilhado com mais de um usuário
 
 **Classificação:** Objeto
 
@@ -357,7 +359,7 @@ Chat compartilhado com mais de um usuário
 
 **Noção:** 
 
-Exclusão de todo o histórico de determinada conversa
+* Exclusão de todo o histórico de determinada conversa
 
 **Classificação:** Verbo
 
@@ -585,7 +587,7 @@ Exclusão de todo o histórico de determinada conversa
 
 **Noção:** 
 
-Conteúdo digital composto de imagens e frequências audíveis pelos usuários
+* Conteúdo digital composto de imagens e frequências audíveis pelos usuários
 
 **Classificação:** Objeto
 
