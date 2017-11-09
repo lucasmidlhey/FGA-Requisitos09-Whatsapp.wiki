@@ -1,4 +1,47 @@
 
+## Versionamento
+| **Data** | **Descrição** | **Versao** |
+| :------: | :-----------: | :-----------: |
+| 18/09/17 | Inicio do Documento | 1.0 |
+| 26/09/17 | Complemento e ajustes | 1.1 |
+| 09/11/17 | Novos Léxicos | 1.2 |
+
+## Sumário
+| **ID** | **Nome** |
+| :------: | :-----------: |
+| [L01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#administrador-do-grupo) | Administrador do Grupo |
+| [L02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo) | Anexo |
+| [L03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) | Aplicação |
+| [L04](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) | Arquivo |
+| [L05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) | Áudio |
+| [L06](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#bloquear-contato) | Bloquear Contato |
+| [L07](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas) | Chamadas |
+| [L08](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) | Contatos |
+| [L09](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) | Conversas |
+| [L10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#configurar-perfil) | Configurar Perfil |
+| [L11](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#emoji) | Emoji |
+| [L12](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#entregue) | Mensagem Entregue |
+| [L13](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) | Enviar |
+| [L14](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#gif) | Gif |
+| [L15](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#gravar) | Gravar |
+| [L16](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo) | Grupo |
+| [L17](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) | Imagem |
+| [L18](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#limpar-conversa) | Limpar Conversa |
+| [L19](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) | Localização |
+| [L20](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem-enviada) | Mensagem Enviada |
+| [L21](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#notifica%C3%A7%C3%B5es) | Notificações |
+| [L22](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#papel-de-parede) | Papel de parede |
+| [L23](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#perfil) | Perfil |
+| [L24](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#sair-do-grupo) | Sair do grupo |
+| [L25](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#silenciar-notifica%C3%A7%C3%B5es) | Silenciar Notificações |
+| [L26](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#status-tempor%C3%A1rio) | Status Temporário |
+| [L27](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#transmiss%C3%A3o) | Transmissão |
+| [L28](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) | Usuário |
+| [L29](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#v%C3%ADdeo) | Vídeo |
+| [L30](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#v%C3%ADdeo-chamada) | Vídeo-Chamada |
+| [L31](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#visto-por-%C3%BAltimo) | Visto por Último |
+| [L32](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#visualizado) | Visualizado |
+
 
 ## Administrador​ ​do​ ​grupo
 
