@@ -26,11 +26,11 @@
 ![Inserir Localização](https://i.imgur.com/o8FFZGp.jpg)
 
 ## Clinton Hudson
-### Adicionar Anexo
+### [Adicionar Anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Adicionar-Anexo)
 ![Adicionar Anexo](https://i.imgur.com/Pi2FCQT.jpg)
 
-### Inserir Contato da Agenda
-![Inserir Contato da Agenda](https://i.imgur.com/7XDt79b.jpg)
+### [Enviar Contato da Agenda](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Enviar-Contato-Agenda)
+![Enviar Contato da Agenda](https://i.imgur.com/7XDt79b.jpg)
 
 ## Lucas Midlhey
 ### [Abrir WhatsApp Web](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Abrir-WhatsApp-Web)
