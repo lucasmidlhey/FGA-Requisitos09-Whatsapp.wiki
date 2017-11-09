@@ -79,7 +79,7 @@
 **Exceção:**	Interrupção do fornecimento de Internet
 
 
-## Cenário 02
+## Cenário 002
 
 **Título:** 	Enviar Mensagem
  
@@ -171,7 +171,7 @@ Exceção:
 * Não possuir conversas com o outro usuário
 * Usuário2 não responder a conversa
 
-## Cenário 04
+## Cenário 004
 
 **Título:** Abrir Contatos
 
@@ -221,7 +221,7 @@ Exceção:
 * Os contatos da agenda, não possuírem WhatsApp
 
 
-## Cenário 05
+## Cenário 005
 **Título:** Fazer Vídeo-Chamada
  
 **Objetivo:** Descrever o uso da vídeo-chamada pela aplicação
@@ -263,7 +263,7 @@ Exceção:
 * Usuário2 nega chamada em video de Usuário1
 * Usuário1 desistir de fazer a vídeo-chamada
 
-## Cenário 06
+## Cenário 006
 **Título:** 	Gravar e enviar áudio
 
 **Objetivo:** 	Descrever a forma de se enviar uma mensagem de áudio
@@ -308,7 +308,7 @@ Exceção:
 * Usuário2 não responder a mensagem de áudio
 
 
-## Cenário 07
+## Cenário 007
 **Título:** 	Fazer Ligação
 
 **Objetivo:**	Descrever a forma de se fazer ligações pelo aplicativo
@@ -356,7 +356,7 @@ Exceção:
 
 
 
-## Cenário 08
+## Cenário 008
 **Título:** 	Adicionar Anexo
 
 **Objetivo:** 	Descrever a forma de se enviar anexos na conversa
@@ -409,7 +409,7 @@ Exceção:
 * Usuário2 não responder a mensagem
 
 
-## Cenário 09
+## Cenário 009
 **Título:** 	Compartilhar Áudio
 
 **Objetivo:**	Descrever a forma de se enviar áudio na conversa
@@ -500,6 +500,7 @@ Exceção:
 ## Cenário 011
 **Título:** Compartilhar Documento	
 **Objetivo:** Descrever como funcionará o envio de documentos	
+
 **Contexto:** 
 * **Situação** - Envio de documentação em formato doc, txt, pdf, xls e ppt.
 * **Pré-condição** - Possuir celular, aplicação, internet, contato do Usuário2 na aplicação e documento para ser anexado
@@ -514,10 +515,15 @@ Exceção:
 
 
 **Episódios:**
+
 **1**. Usuário1 está na área na conversa com o Usuário2
+
 **2**. Usuário1 seleciona a funcionalidade anexo, opção documento
+
 **3**. Usuário1 acessa o acervo de documentos em seu celular
+
 **4**. Usuário1 escolhe e envia o anexo para o Usuário2
+
 **5**. Usuário1 aguarda resposta do Usuário2
 		
 **Restrição:**
@@ -951,4 +957,3 @@ Exceção:
 **Exceção:**
 * Interrupção do fornecimento de Internet
 * Usuário desistir de fazer alguma configuração
-
