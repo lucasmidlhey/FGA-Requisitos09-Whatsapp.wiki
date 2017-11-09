@@ -91,12 +91,35 @@ Para cada regra de negócio associa-se uma tabela que define seus parâmetros, s
 Passados os detalhes da construção da tabela de regra de negócios, são elencados abaixo as regras de negócio associadas a aplicação Whatsapp:
 
 ### 5.1 <Conexão com a Internet>
-| Identificador | RN001 |
-| Nome | Conexão com a internet |
-| Data de criação : 25-09-2017 | Autor : Equipe |
-| Data da última alteração : 25-09-2017 | Autor : Equipe |
-| Descrição | A aplicação só se tornará útil se o aparelho possuir alguma conexão com a internet, onde, dada tal circunstância todas as funcionalidades de envio de mensagens estarão restringidas.
-Algumas funcionalidades estarão dispostas apenas para visualização, sem qualquer meio de alterá-las, a não ser que se conecte à internet.
- |
+<table>
+<tr>
+    <td class="tg-yw4l">Identificador </td>
+    <td class="tg-yw4l"> RN001 </td>
+</tr>
+<tr>
+    <td class="tg-yw4l">Nome </td>
+    <td class="tg-yw4l"> Conexão com a internet </td>
+</tr>
+<tr>
+    <td class="tg-yw4l">Data de criação </td>
+    <td class="tg-yw4l"> 25-09-2017 </td>
+    <td class="tg-yw4l">Autor </td> 
+    <td class="tg-yw4l">Equipe </td>
+</tr>
+<tr>
+    <td class="tg-yw4l">Data da última alteração </td>
+    <td class="tg-yw4l"> 25-09-2017 </td>
+    <td class="tg-yw4l">Autor </td> 
+    <td class="tg-yw4l">Equipe </td>
+</tr>
+
+<tr>
+    <td class="tg-yw4l"> Descrição </td>
+    <td class="tg-yw4l"> A aplicação só se tornará útil se o aparelho possuir alguma conexão com a internet, onde, dada tal circunstância todas as funcionalidades de envio de mensagens estarão restringidas.
+Algumas funcionalidades estarão dispostas apenas para visualização, sem qualquer meio de alterá-las, a não ser que se conecte à internet. </td>
+</tr>
+</table>
+
+
 
 
