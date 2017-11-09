@@ -57,7 +57,7 @@ Para funcionalidades como lista de contatos, inserção de status temporário, e
 As interfaces serão claras, para evitar ambiguidades, de modo que mais de uma palavra ou comando representem a mesma coisa. Todas as interfaces serão padronizadas, para que não haja variações na estrutura visual da aplicação.
 
 #### 4.1.4 Personalização do Usuário & Consistência dos Requisitos de Personalização
-	O usuário poderá personalizar o fundo da interface de conversas (papel de parede), assim como modificar o perfil da sua conta à sua preferência.
+O usuário poderá personalizar o fundo da interface de conversas (papel de parede), assim como modificar o perfil da sua conta à sua preferência.
 
 ### 4.2 Interfaces para Sistemas ou Dispositivos Externos
 O WhatsApp deve possuir interfaces para outro sistemas e dispositivos, com os quais a aplicação interage.
@@ -70,3 +70,7 @@ O hardware deve ser capaz de atender as necessidades de um software de comunica�
 
 #### 4.2.3 Interfaces de Comunicação
 Como dito anteriormente, haverá a comunicação do dispositivo eletrônico do usuário com a rede de internet.
+
+## 5. Regras de Negócios
+As regras de negócios são declarações que definem ou restringem algum aspecto do negócio. As regras de negócios são muitas vezes representadas como regras de produção quando elas devem ser executadas diretamente por um sistema de TI: uma regra de produção é uma declaração independente de lógica de programação que especifica a execução de uma ou mais ações no caso de suas condições serem satisfeitas.
+Para cada regra de negócio associa-se uma tabela que define seus parâmetros, seus campos de especificação estão descritos logo abaixo:
