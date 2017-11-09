@@ -8,5 +8,5 @@
 | Daniel Barboni | 170170535 | @danielbarboni |
 | João Saliba | 150012934 | @joaosaliba |
 | Lucas Midley | 130122254 | @lucasmidlhey |
-| Rafael Bragança |        | @rafaelbrg |
+| Rafael Bragança | 100120181 | @rafaelbrg |
 
