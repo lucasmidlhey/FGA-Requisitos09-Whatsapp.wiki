@@ -20,23 +20,23 @@ App instalado
 
 ## 5.Fluxo Alternativo
 ### 5.1. Cancelar áudio pós envio
-1. Se  não tiver recebido a confirmação de envio o Usuário1 pode:
-2. Segurar o áudio enviado
-3. Cancelar envio do áudio
-4. Fim do caso de uso
+Se  não tiver recebido a confirmação de envio o Usuário1 pode:
+1. Segurar o áudio enviado
+2. Cancelar envio do áudio
+3. Fim do caso de uso
 
 ### 5.2. Cancelar áudio durante gravação
-1. Se  não tiver enviado audio o Usuário1 pode:
-2. Segurando o botão de gravar arrastar para esquerda
-3. Cancelado envio
-4. Fim do caso de uso
+Se  não tiver enviado audio o Usuário1 pode:
+1. Segurando o botão de gravar arrastar para esquerda
+2. Cancelado envio
+3. Fim do caso de uso
 
 ###5.3. Enviar áudio compartilhado
-1. Se quiser enviar áudio já gravado o Usuário pode:
-2. Ir no áudio existente em alguma conversa no Whatsapp
-3. clicar no botão referente ao compartilhar do lado do áudio
-4. escolher a conversa com quem quer compartilhar
-5. Fim do caso de uso
+Se quiser enviar áudio já gravado o Usuário pode:
+1. Ir no áudio existente em alguma conversa no Whatsapp
+2. clicar no botão referente ao compartilhar do lado do áudio
+3. escolher a conversa com quem quer compartilhar
+4. Fim do caso de uso
 
 
 ## 6. Pós-condições
