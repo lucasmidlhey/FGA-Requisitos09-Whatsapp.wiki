@@ -116,6 +116,45 @@ Algumas funcionalidades estarão dispostas apenas para visualização, sem qualq
 </tr>
 </table>
 
+### 5.2 <Possuir numero válido para a utilização da aplicação>
 
+<table>
+<tr>
+    <td class="tg-yw4l">Identificador </td>
+    <td class="tg-yw4l"> RN002 </td>
+</tr>
+<tr>
+    <td class="tg-yw4l">Nome </td>
+    <td class="tg-yw4l"> Possuir numero válido para a utilização da aplicação </td>
+</tr>
+<tr>
+    <td class="tg-yw4l">Data de criação : 25-09-2017 </td>
+    <td class="tg-yw4l">Autor : Equipe </td> 
+</tr>
+<tr>
+    <td class="tg-yw4l">Data da última alteração : 25-09-2017 </td>
+    <td class="tg-yw4l">Autor : Equipe </td> 
+</tr>
+
+<tr>
+    <td class="tg-yw4l"> Descrição </td>
+    <td class="tg-yw4l"> Para a utilização do serviço da aplicação, é necessário que o usuário inicialmente possua um número de telefone válido, para que seu número possa ser reconhecido pela aplicação, dando disponibilidade de acesso a todas as ferramentas que a aplicação dispõe. </td>
+</tr>
+</table>
+
+## 6. Conformidade do Sistema
+Esta seção, define todos os avisos legais necessários, garantias, observações sobre direitos autorais, observações sobre patente, logomarcas, marcas comerciais ou problemas de conformidade com logotipos referentes ao software.
+
+### 6.1 Requisitos de Licenciamento
+* Direitos do Usuário: O WhatsApp não reivindica direito da propriedade das informações enviadas por você à sua conta do WhatsApp ou usando os nossos Serviço.
+* Direitos do WhatsApp: Somos proprietários de todos os direitos autorais, marcas, domínios, logotipos, aparência do produto, segredos de empresa, patentes e outros direitos de propriedade intelectual associados aos nossos Serviço.
+* Licença do Usuário para o WhatsApp: A fim de operar e prestar os nossos Serviços, você concede ao WhatsApp uma licença mundial, não exclusiva, sem royalties, que pode ser sublicenciada e transferida, para usar, reproduzir, distribuir, criar trabalhos derivados, exibir e executar as informações (inclusive o conteúdo) que você carrega, envia, armazena ou recebe usando os nossos Serviços.
+* A licença do WhatsApp para o Usuário: Concedemos a você uma licença limitada, revogável, não exclusiva, que não pode ser sublicenciada ou transferida, para usar nossos Serviços, sujeito aos nossos Termos.
+
+### 6.2 Avisos Legais, Direitos Autorais e Outros
+* Avisos legais: o uso dos serviços do WhatsApp é por conta e risco do usuário e está sujeito às ressalvas a seguir: 
+3. O WhatsApp não garante que as informações fornecidas pelo mesmo sejam exatas, estejam completas ou sejam úteis;
+2. O WhatsApp não garante que os serviços estarão em funcionamento, livres de erros, protegidos ou seguros e que nossos serviços funcionarão sem interrupções, atrasos ou imperfeições;
+3. O WhatsApp não se responsabiliza e não se obriga a controlar as ações ou as informações (incluindo conteúdo) dos usuários ou de terceiros;
 
 
