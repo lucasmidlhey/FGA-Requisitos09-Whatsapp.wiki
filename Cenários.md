@@ -541,10 +541,15 @@ Exceção:
 **Título:** Compartilhar Arquivos da Galeria
 **Objetivo:** Descrever a forma de compartilhar imagens e vídeos da galeria do dispositivo	
 **Contexto:** 
+
 * **Situação** - Usuário1 deseja enviar de imagens e vídeos 
+
 * **Pré-condição** - Possuir celular, aplicação, internet, imagem ou vídeo para ser anexado
+
 **Atores:** Usuarios
+
 **Recursos:**
+
 * Internet
 * Smartphone
 * Arquivos da galeria
@@ -552,19 +557,28 @@ Exceção:
 
 
 **Episódios:**
+
 **1**. Usuário deseja compartilhar imagem ou vídeo
+
 **2**. Usuário acessa o acervo de imagens e vídeos do galeria do dispositivo
+
 **3**. Usuário escolhe imagem ou vídeo
+
 **4**. Se Usuário desejar modificar imagem, então EDITAR IMAGEM
+
 **5**. Se Usuário desejar modificar vídeo, então EDITAR VÍDEO 
+
 **6**. Usuário compartilha imagem ou vídeo
+
 		
 **Restrição:**
+
 * Possuir internet.
 * Possuir aplicação instalada
 * Possuir imagens e vídeos no dispositivo 
 
 **Exceção:**
+
 * Interrupção do fornecimento de Internet
 * Não possuir as imagens ou vídeos para anexar na mensagem
 * Usuário desistir de enviar imagens ou vídeos para o Usuário2
@@ -573,9 +587,13 @@ Exceção:
 **Título:** Compartilhar Localização
 **Objetivo:** Descrever a forma de se enviar a localização em uma conversa
 **Contexto:** 
+
 * **Situação** - Usuário1 deseja enviar sua localização para o Usuário2.
+
 * **Pré-condição** - Possuir celular, aplicação, internet, contato do Usuário2 na aplicação, Aparelho possuir com GPS e estar com GPS ligado
+
 **Atores:** Emissor (Usuário1) e Receptor (Usuário2) 	
+
 **Recursos:**
 * Internet
 * Smartphone
@@ -586,17 +604,24 @@ Exceção:
 
 **Episódios:**
 **1**. Usuário1 está na área na conversa com o Usuário2
+
 **2**. Usuário1 seleciona a funcionalidade anexo, opção localização
+
 **3**. A aplicação abre o Google Maps
+
 **4**. Usuário1 escolhe e enviar sua localização para o Usuário2
+
 **5**. Usuário1 aguarda resposta do Usuário2
+
 		
 **Restrição:**
+
 * Possuir internet.
 * Possuir aplicação instalada
 * Possuir GPS
 
 **Exceção:**
+
 * Interrupção do fornecimento de Internet
 * O GPS está desativado
 * O GPS não conseguir uma localização precisa
@@ -607,9 +632,13 @@ Exceção:
 **Título:** Compartilhar Contato Agenda
 **Objetivo:** Descrever a forma de se enviar um contato pelo WhatsApp
 **Contexto:** 
+
 * **Situação** - Usuário1 deseja enviar contato da sua agenda para Usuário2
+
 * **Pré-condição** - Possuir celular, aplicação, internet, contato do Usuário2 na aplicação, contatos na agenda para ser anexado
+
 **Atores:** Emissor (Usuário1) e Receptor (Usuário2)
+
 **Recursos:**
 * Internet
 * Smartphone
@@ -619,31 +648,45 @@ Exceção:
 
 
 **Episódios:**
+
 **1**. Usuário1 está na área na conversa com o Usuário2
+
 **2**. Usuário1 seleciona a funcionalidade anexo, opção contato agenda
+
 **3**. Usuário1 tem acesso a sua agenda
+
 **4**. Usuário1 escolhe e envia o contato para o Usuário2
+
 **5**. Usuário1 aguarda resposta do Usuário2
 
 		
 **Restrição:**
+
 * Possuir internet.
 * Possuir aplicação instalada
 * Possuir contatos na agenda
 
 **Exceção:**
+
 * Interrupção do fornecimento de Internet
 * Não possuir contato na agenda
 * Usuário1 desistir de enviar contato para o Usuário2
 * Usuário2 não responder mesagem
 
 ## Cenário 015
+
 **Título:** Abrir Câmera
+
 **Objetivo:** Descrever a forma de tirar foto ou fazer vídeos
+
 **Contexto:** 
+
 * **Situação** - Usuário deseja fazer foto ou vídeo instantâneos
+
 * **Pré-condição** - Possuir celular, aplicação, internet, câmera no aparelho
+
 **Atores:** Usários
+
 **Recursos:**
 * Internet
 * Smartphone
@@ -655,95 +698,144 @@ Exceção:
 **1**. Usuário abre câmera
 
 **2**. Se Usuário deseja tirar foto, então pressionar uma vez no círculo branco na tela
+
 **3**. Se Usuário deseja fazer vídeo, então ficar pressionando o círculo branco na tela
+
 **4**. Usuário captura a imagem ou o vídeo
+
 **5**. Se Usuário desejar alterar imagem antes de compartilhar, então EDITAR IMAGEM
+
 **6**. Se Usuário desejar alterar vídeo antes de compartilhar, então EDITAR VÍDEO
+
 **7**. Usuário compartilha imagem ou vídeo
 		
 **Restrição:**
+
 * Possuir internet.
 * Possuir aplicação instalada
 * Possuir câmera
 
 **Exceção:**
+
 * Interrupção do fornecimento de Internet
 * Câmera do dispositivo não estiver funcionando
 * Usuário desistir de capturar e enviar imagem ou vídeos para compartilhar
 
 ## Cenário 016
+
 **Título:** Editar imagem	
+
 **Objetivo:** Descrever como é feita a edição de imagens no WhatsApp	
+
 **Contexto:** 
+
 * **Situação** - Usuário deseja editar imagem antes de compartilhar
+
 * **Pré-condição** - Possuir celular, aplicação, internet e imagem
+
 **Atores:** Usuários	
 **Recursos:**
-* Internet
 
+* Internet
 * Smartphone
 * Aplicação instalada
 * Imagem
 
 **Episódios:**
+
 **1**. Usuário escolhe a imagem
+
 **2**. Usuário escolhe cortar imagem
+
 **3**. Usuário escolhe inserir emoji na imagem
+
 **4**. Usuário escolhe adicionar texto na imagem
+
 **5**. Usuário escolhe escrever com o lápis na imagem
+
 **6**. Usuário escolhe a cor do texto ou do lápis
+
 **7**. Usuário escolhe adicionar filtros a imagem
+
 **8**. Com as alterações feitas, Usuário compartilha a imagem
 		
 **Restrição:**
+
 * Possuir internet
 * Possuir aplicação instalada
 * Possuir imagem
 
 **Exceção:**
+
 * Interrupção do fornecimento de Internet
 * Usuário desistir de editar a imagem
 
 ## Cenário 017
+
 **Título:** Editar vídeo
+
 **Objetivo:** Descrever como pode é feita a edição de um vídeo no WhastApp
+
 **Contexto:** 
+
 * **Situação** - Usuário deseja editar um vídeo, antes de compartilhar
+
 * **Pré-condição** - Possuir celular, aplicação, internet e vídeo
+
 **Atores:** Usuários	
+
 **Recursos:**
+
 * Internet
 * Aplicação Instalada
 * Smartphone
 
 
 **Episódios:**
+
 **1**. Vídeo já foi selecionado pelo usuário
+
 **2**. Usuário escolhe cortar o vídeo
+
 **3**. Usuário escolhe inserir emoji no vídeo
+
 **4**. Usuário escolhe adicionar texto ao vídeo
+
 **5**. Usuário escolhe escrever com o lápis no vídeo
+
 **6**. Usuário escolhe a cor do texto ou do lápis
+
 **7**. Usuário escolhe adicionar filtros no vídeo
+
 **8**. Usuário escolhe transformar vídeo em gif
+
 **9**. Com as alterações feitas, Usuário compartilha o vídeo
 		
 **Restrição:**
+
 * Possuir internet em ambos os dispositivos
 * Possuir aplicação instalada
 * Possuir vídeo
 
 **Exceção:**
+
 * Interrupção do fornecimento de Internet
 * Usuário desistir de editar vídeo
 
 ## Cenário 018
+
 **Título:** Ativar WhatsApp Web
+
 **Objetivo:** Descrever a ativação do WhatsApp para utilização no computador
+
 **Contexto:** 
+
 * **Situação** - Usuário deseja utilizar WhatsApp pelo computador
+
 * **Pré-condição** - Possuir celular, aplicação, internet, computador e celular possuir câmera funcionando
+
 **Atores:** Usuários
+
 **Recursos:**
 * Internet
 * Smartphone
@@ -752,30 +844,45 @@ Exceção:
 * Camera
 
 **Episódios:**
+
 **1**. Usuário acessa o site do WhastApp Web pelo computador
+
 **2**. Usuário abre o WhatsApp no seu Smartphone
+
 **3**. Usuário analisa conexões já utilizadas em outros computadores
+
 **4**. Usuário abre ferramenta WhatsApp Web pelo aplicação no Smartphone
+
 **5**. Usuário tira uma foto pelo Smartphone do QRcode da tela do computador
+
 **6**. WhatsApp Web está liberado para ser usado
 		
 **Restrição:**
+
 * Possuir internet em ambos os dispositivos
 * Possuir aplicação instalada
 * Possuir câmera
 
 **Exceção:**
+
 * Interrupção do fornecimento de Internet
 * Interrupção caso outro computador conectado
 * Usuário desistir de ativar o WhatsApp
 
 ## Cenário 019
+
 **Título:** Compartilhar Status Temporário
+
 **Objetivo:** Descrever como é feito o compartilhamento de Status Temporário
+
 **Contexto:** 
+
 * **Situação** - Usuário deseja compartilhar status temporário
+
 * **Pré-condição** - Possuir celular, aplicação e internet
+
 **Atores:** Usuários
+
 **Recursos:**
 * Internet
 * Smartphone
@@ -783,27 +890,39 @@ Exceção:
 
 
 **Episódios:**
+
 **1**. Usuário está na área de status
+
 **2**. Se Usuário clicar no ícone da câmera, então ABRIR C MERA ou COMPARTILHAR ARQUIVOS DA GALERIA
+
 **3**. Se Usuário clicar no ícone do lápis, então DIGITAR STATUS**4**. 
 
 		
 **Restrição:**
+
 * Possuir internet em ambos os dispositivos 
 * Possuir aplicação instalada
 
 **Exceção:**
+
 * Interrupção do fornecimento de Internet
 * Usuário desistir de compartilhar status temporário
 
 ## Cenário 020
+
 **Título:** Digitar Status
+
 **Objetivo:** Descrever como é feito o compartilhamento de Status Temporário escrito
+
 **Contexto:** 
+
 * **Situação** - Usuário deseja compartilhar status temporário escrito
 * **Pré-condição** - Possuir celular, aplicação e internet
+
 **Atores:** Usuários
+
 **Recursos:**
+
 * Internet
 * Smartphone
 * Aplicação Instalada
@@ -813,27 +932,39 @@ Exceção:
 **1**. Usuário está na área de status temporário escrito
 
 **2**. Usuário digita o que deseja
+
 **3**. Usuário escolhe a fonte da letra
+
 **4**. Usuário escolhe a cor do fundo do status
+
 **5**. Usuário escolhe inserir emoji ao status
+
 **6**. Usuário compartilha o status temporário escrito
 		
 **Restrição:**
+
 * Possuir internet
 * Possuir aplicação instalada
 
 **Exceção:**
+
 * Interrupção do fornecimento de Internet
 * Usuário desistir de compartilhar status temporário escrito
 
 ## Cenário 021
+
 **Título:** Criar novo grupo
+
 **Objetivo:** Descrever como é feito a criação de um grupo
+
 **Contexto:** 
+
 * **Situação** - Usuário deseja compartilhar status temporário escrito
 * **Pré-condição** - Possuir celular, aplicação, internet e contatos
+
 **Atores:** Usuários	
 **Recursos:**
+
 * Internet
 * Smartphone
 * Aplicação Instalada
@@ -841,31 +972,45 @@ Exceção:
 
 
 **Episódios:**
+
 **1**. Usuário deseja criar um novo grupo
 
 **2**. Usuário clica em ajustes
+
 **3**. Usuário escolhe a opção novo grupo
+
 **4**. Usuário seleciona os contatos que farão parte do novo grupo
+
 **5**. Usuário digita o nome do grupo
+
 **6**. Usuário adiciona imagem para ícone do grupo
+
 **7**. Usuário confirma e o grupo é criado.
 		
 **Restrição:**
+
 * Possuir internet
 * Possuir aplicação instalada
 * Possuir contatos
 
 **Exceção:**
+
 * Interrupção do fornecimento de Internet
 * Usuário desistir da criação do grupo
 
 ## Cenário 022
+
 **Título:** Alterar papel de parede
+
 **Objetivo:** Descrever a forma de mudar alterar o papel de parede do app
+
 **Contexto:** 
+
 * **Situação** - Usuário deseja alterar papel de parede do aplicativo
 * **Pré-condição** - Possuir celular, aplicação, internet e imagem na galeria
+
 **Atores:** Usuários
+
 **Recursos:**
 * Internet
 * Smartphone
@@ -874,33 +1019,51 @@ Exceção:
 
 
 **Episódios:**
+
 **1**. Usuário abre o WhatsApp no seu Smartphone
+
 **2**. Usuário deseja alterar papel de parede
+
 **3**. Usuário clica em ajustes
+
 **4**. Usuário clica em conversas
+
 **5**. Usuário clica em imagem de fundo
+
 **6**. Se Usuário clicar em biblioteca, então escolhe imagens de papel de parede já existentes no aplicativo
+
 **7**. Se Usuário clicar em cores sólidas, então seleciona alguma cor sólida para seu papel de parede
+
 **8**. Se Usuário clicar em fotos, então Usuário seleciona imagens da galeria do seu dispositivo
+
 **9**. Se Usuário clicar em redefinir imagem de fundo, então o papel de parede volta a ser o padrão
+
 **10**. Após, escolher uma opção, Usuário vê seu novo papel de parede nos seus chats
 		
 **Restrição:**
+
 * Possuir internet
 * Possuir aplicação instalada
 
 **Exceção:**
+
 * Interrupção do fornecimento de Internet
 * Usuário desistir de alterar papel de parede
 
 
 ## Cenário 023
+
 **Título:** Fazer nova transmissão
+
 **Objetivo:** Descrever a forma de se fazer uma transmissão	
+
 **Contexto:** 
+
 * **Situação** - Usuário deseja fazer uma transmissão 
 * **Pré-condição** - Possuir celular, aplicação, internet e contatos
+
 **Atores:** Usuários
+
 **Recursos:**
 * Internet
 * Smartphone
@@ -908,32 +1071,49 @@ Exceção:
 * Contatos
 
 **Episódios:**
+
 **1**. Usuário abre o WhatsApp no seu Smartphone
+
 **2**. Usuário deseja fazer uma transmissão
+
 **3**. Usuário clica nova transmissão
+
 **4**. Usuário seleciona contatos para fazer a transmissão
+
 **5**. Usuário confirma e a transmissão é criada
+
 **6**. Usuário escolhe ENVIAR MENSAGEM
+
 **7**. Usuário escolhe ADICIONAR ANEXO
+
 **8**. Usuário escolhe GRAVAR E ENVIAR ÁUDIO
+
 **9**. Usuário envia o que desejava
 		
 **Restrição:**
+
 * Possuir internet
 * Possuir aplicação instalada
 * Possuir contatos
 
 **Exceção:**
+
 * Interrupção do fornecimento de Internet
 * Usuário desistir de fazer a transmissão
 
 ## Cenário 024
+
 **Título:** Fazer configurações
+
 **Objetivo:** Descrever a forma de configurar a conta do WhatsApp
+
 **Contexto:** 
+
 * **Situação** - Usuário deseja fazer configurações na sua aplicação
 * **Pré-condição** - Possuir celular, aplicação e internet
+
 **Atores:** Usuários
+
 **Recursos:** 
 * Internet
 * Smartphone
@@ -941,19 +1121,29 @@ Exceção:
 
 
 **Episódios:**
+
 **1**. Usuário abre o WhatsApp no seu Smartphone
+
 **2**. Usuário clica em configurações
+
 **3**. Usuário escolhe CONFIGURAR PERFIL
+
 **4**. Usuário escolhe CONFIGURAR CONTA
+
 **5**. Usuário escolhe CONFIGURAR CONVERSAS
+
 **6**. Usuário escolhe CONFIGURAR NOTIFICAÇÕES
+
 **7**. Usuário escolhe CONFIGURAR USO DE DADOS
+
 **8**. Usuário configura o que deseja
 		
 **Restrição:**
+
 * Possuir internet
 * Possuir aplicação instalada
 
 **Exceção:**
+
 * Interrupção do fornecimento de Internet
 * Usuário desistir de fazer alguma configuração
