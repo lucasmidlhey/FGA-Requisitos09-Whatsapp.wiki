@@ -43,6 +43,7 @@
 **Objetivo:** 	Descrever as várias formas de usar o WhatsApp
 
 **Contexto:** 	
+
 * **Situação** - interação entre pessoas
 * **Pré-condição** - possuir celular,  aplicação e internet
 
@@ -475,6 +476,7 @@ Exceção:
 
 
 **Episódios:**
+
 **1**. Usuário1 está na área na conversa com o Usuário2
 
 **2**. Usuário1 seleciona a funcionalidade anexo, opção contato agenda
@@ -498,7 +500,9 @@ Exceção:
 
 
 ## Cenário 011
+
 **Título:** Compartilhar Documento	
+
 **Objetivo:** Descrever como funcionará o envio de documentos	
 
 **Contexto:** 
@@ -538,8 +542,11 @@ Exceção:
 * Usuário2 não responder a mensagem
 
 ## Cenário 012
+
 **Título:** Compartilhar Arquivos da Galeria
+
 **Objetivo:** Descrever a forma de compartilhar imagens e vídeos da galeria do dispositivo	
+
 **Contexto:** 
 
 * **Situação** - Usuário1 deseja enviar de imagens e vídeos 
@@ -584,8 +591,11 @@ Exceção:
 * Usuário desistir de enviar imagens ou vídeos para o Usuário2
 
 ## Cenário 013
+
 **Título:** Compartilhar Localização
+
 **Objetivo:** Descrever a forma de se enviar a localização em uma conversa
+
 **Contexto:** 
 
 * **Situação** - Usuário1 deseja enviar sua localização para o Usuário2.
@@ -603,6 +613,7 @@ Exceção:
 
 
 **Episódios:**
+
 **1**. Usuário1 está na área na conversa com o Usuário2
 
 **2**. Usuário1 seleciona a funcionalidade anexo, opção localização
@@ -629,8 +640,11 @@ Exceção:
 * Usuário2 não responder a mensagem
 
 ## Cenário 014
+
 **Título:** Compartilhar Contato Agenda
+
 **Objetivo:** Descrever a forma de se enviar um contato pelo WhatsApp
+
 **Contexto:** 
 
 * **Situação** - Usuário1 deseja enviar contato da sua agenda para Usuário2
@@ -695,6 +709,7 @@ Exceção:
 
 
 **Episódios:**
+
 **1**. Usuário abre câmera
 
 **2**. Se Usuário deseja tirar foto, então pressionar uma vez no círculo branco na tela
@@ -929,6 +944,7 @@ Exceção:
 
 
 **Episódios:**
+
 **1**. Usuário está na área de status temporário escrito
 
 **2**. Usuário digita o que deseja
@@ -1147,3 +1163,4 @@ Exceção:
 
 * Interrupção do fornecimento de Internet
 * Usuário desistir de fazer alguma configuração
+
