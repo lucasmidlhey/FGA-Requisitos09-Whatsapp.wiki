@@ -12,3 +12,36 @@
 
 ### Gravar e Enviar Áudio
 ![Gravar e Enviar Áudio](https://i.imgur.com/rTVCYRC.jpg)
+
+## Daniel Boroni
+
+## João Saliba
+### Abrir Câmera
+![Abrir Câmera](https://i.imgur.com/bCVKHr1.jpg)
+
+### Inserir Localização
+![Inserir Localização](https://i.imgur.com/o8FFZGp.jpg)
+
+## Clinton Hudson
+### Adicionar Anexo
+![Adicionar Anexo](https://i.imgur.com/Pi2FCQT.jpg)
+
+### Inserir Contato da Agenda
+![Inserir Contato da Agenda](https://i.imgur.com/7XDt79b.jpg)
+
+## Lucas Midlhey
+### Abrir WhatsApp Web
+![Abrir WhatsApp Web](https://i.imgur.com/gK4FrdJ.jpg)
+
+### Enviar Mensagem
+![Enviar Mensagem](https://i.imgur.com/rTgsCun.jpg)
+
+### Inserir Áudio
+![Inserir Áudio](https://i.imgur.com/uleY1GG.jpg)
+
+## Rafael Bragança
+### Alterar Papel de Parede
+![Alterar Papel de Parede](https://i.imgur.com/2RHGIw9.jpg)
+
+### Criar Novo Grupo
+![ Criar Novo Grupo](https://i.imgur.com/8BxAtR1.jpg)
