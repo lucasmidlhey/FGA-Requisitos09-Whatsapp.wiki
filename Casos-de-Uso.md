@@ -14,6 +14,7 @@
 ![Gravar e Enviar Áudio](https://i.imgur.com/rTVCYRC.jpg)
 
 ## Daniel Boroni
+### [Abrir Contatos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Abrir-Contatos)
 
 ## João Saliba
 ### [Abrir Câmera](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Abrir-Camera)
