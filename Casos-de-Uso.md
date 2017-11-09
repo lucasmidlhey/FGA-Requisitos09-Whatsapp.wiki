@@ -3,5 +3,12 @@
 
 # Casos de Uso Individuais
 
-### Anna Thais
+## Anna Thais
+### Adicionar Arquivo da Galeria
 ![Adicionar arquivo da Galeria](https://i.imgur.com/hCMzzuy.jpg)
+
+### Fazer Vídeo Chamada
+![Fazer Vídeo Chamada](https://i.imgur.com/GCMNFIA.jpg)
+
+### Gravar e Enviar Áudio
+![Gravar e Enviar Áudio](https://i.imgur.com/rTVCYRC.jpg)
