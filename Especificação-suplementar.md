@@ -5,38 +5,38 @@ Este documento visa especificar os requisitos que não puderam ser identificados
 Este documento tem por finalidade definir os requisitos não funcionais do WhatsApp Messenger. Esta especificação suplementar tem como alvo todos os requisitos que não constam nos casos de uso e que são importantes para padronizar a qualidade do software em termos de funcionalidade, usabilidade, confiabilidade, desempenho, suportabilidade, escalabilidade, privacidade, performace e robustez.
 
 ### 1.2 Escopo
-	O WhatsApp tem como objetivo, manter as pessoas conectadas, traçando as mais diversas  formas de comunicação.
+O WhatsApp tem como objetivo, manter as pessoas conectadas, traçando as mais diversas  formas de comunicação.
 
 ## 2. Requisitos Não Funcionais
-	Neste documento serão definidos os requisitos que não foram descritos nos casos de uso, mas são de extrema relevância para o correto funcionamento da aplicação.
+Neste documento serão definidos os requisitos que não foram descritos nos casos de uso, mas são de extrema relevância para o correto funcionamento da aplicação.
 
 ## 3. Qualidade do Sistema
-	Nos itens abaixo serão apresentados aspectos relacionados a funcionalidade, usabilidade, confiabilidade, desempenho e suportabilidade da aplicação
+Nos itens abaixo serão apresentados aspectos relacionados a funcionalidade, usabilidade, confiabilidade, desempenho e suportabilidade da aplicação
 
 ### 3.1 Usabilidade
-	A usabilidade do aplicativo deverá ser bem intuitiva, casos de uso como o de enviar mensagens de texto, enviar mensagens de áudio ou até mesmo criar grupos, assim entre outros casos de uso relacionados à aplicação, são bem claros. O uso de textos explícitos ou também  imagens diretas, como por exemplo, para mandar uma mensagem de áudio, a presença de um microfone a ser pressionado para tal caso de uso ser acessado, torna tudo muito fácil.
+A usabilidade do aplicativo deverá ser bem intuitiva, casos de uso como o de enviar mensagens de texto, enviar mensagens de áudio ou até mesmo criar grupos, assim entre outros casos de uso relacionados à aplicação, são bem claros. O uso de textos explícitos ou também  imagens diretas, como por exemplo, para mandar uma mensagem de áudio, a presença de um microfone a ser pressionado para tal caso de uso ser acessado, torna tudo muito fácil.
 
 ### 3.2 Confiabilidade
-	O sistema deverá estar disponível 7 dias por semana 24 horas por dia, havendo apenas uma necessidade de acesso à internet. Únicos motivos para o desligamento dos servidores  são decisões judiciais referentes a cada país em que a aplicação está em uso.
+O sistema deverá estar disponível 7 dias por semana 24 horas por dia, havendo apenas uma necessidade de acesso à internet. Únicos motivos para o desligamento dos servidores  são decisões judiciais referentes a cada país em que a aplicação está em uso.
 
 ### 3.3 Desempenho
-	O tamanho do WhatsApp não deverá chegar a ser 40MB para dispositivos android e  o desempenho está bastante relacionado com o desempenho do celular, um agravante seria o grande nível de conversas e mídias que são enviadas nas conversas dentro do aplicativo. Fazendo com que um maior nível de dados sejam requeridos para o processo, contudo para voltar ao desempenho original seria apenas apagar as conversas e mídias do dispositivo.
+O tamanho do WhatsApp não deverá chegar a ser 40MB para dispositivos android e  o desempenho está bastante relacionado com o desempenho do celular, um agravante seria o grande nível de conversas e mídias que são enviadas nas conversas dentro do aplicativo. Fazendo com que um maior nível de dados sejam requeridos para o processo, contudo para voltar ao desempenho original seria apenas apagar as conversas e mídias do dispositivo.
 
 ### 3.4 Suportabilidade
-	Para a utilização da aplicação o usuário precisará primeiramente de um smartphone com acesso às lojas referentes a cada SO, e acesso a internet. Não sendo oferecido suporte a aparelhos Apple que possuam jailbreak (desbloqueamento de software), fazendo com que a aplicação não possa funcionar de forma apropriada. 
+Para a utilização da aplicação o usuário precisará primeiramente de um smartphone com acesso às lojas referentes a cada SO, e acesso a internet. Não sendo oferecido suporte a aparelhos Apple que possuam jailbreak (desbloqueamento de software), fazendo com que a aplicação não possa funcionar de forma apropriada. 
 Já a manutenção do sistema será dada através de atualizações onde possam ser corrigidas os erros ou a adição de novas funcionalidades para  o WhatsApp.Sendo que as versões da aplicação depende da capacidade de hardware de cada aparelho.
 
 ### 3.5 Escalabilidade
-	O WhatsApp deverá permitir a escalabilidade de seu uso, de forma segura e automatizada, visando cobrir necessidades de rápido crescimento da capacidade de armazenamento, processamento das informações no backend, baixa latência da comunicação e com isto propiciar os serviços da plataforma para pelo menos 1 bilhão de usuários ativos por dia.
+O WhatsApp deverá permitir a escalabilidade de seu uso, de forma segura e automatizada, visando cobrir necessidades de rápido crescimento da capacidade de armazenamento, processamento das informações no backend, baixa latência da comunicação e com isto propiciar os serviços da plataforma para pelo menos 1 bilhão de usuários ativos por dia.
 
 ### 3.6 Privacidade
-	A solução deverá implementar mecanismos que visem garantir a privacidade dos usuários e de sua comunicação. Para isto, protocolos de criptografia ponta a ponta deverão ser implementados, permitindo que as mensagens enviadas entre dois usuários seja sempre criptografada na origem e descriptografada somente no destino.
+A solução deverá implementar mecanismos que visem garantir a privacidade dos usuários e de sua comunicação. Para isto, protocolos de criptografia ponta a ponta deverão ser implementados, permitindo que as mensagens enviadas entre dois usuários seja sempre criptografada na origem e descriptografada somente no destino.
 
 ### 3.7 Performance
-	O WhatsApp deve possuir uma arquitetura voltada a garantir leveza da aplicação, tanto em termos de espaço de memória utilizado para a instalação, quanto para a usabilidade e rapidez na navegação do usuário pelas telas e opções do aplicativo. O processo de anexar ou baixar um arquivo, compor ou enviar uma mensagem, criar ou editar grupos, adicionar ou excluir contatos, etc, devem ser rápidos e intuitivos.
+O WhatsApp deve possuir uma arquitetura voltada a garantir leveza da aplicação, tanto em termos de espaço de memória utilizado para a instalação, quanto para a usabilidade e rapidez na navegação do usuário pelas telas e opções do aplicativo. O processo de anexar ou baixar um arquivo, compor ou enviar uma mensagem, criar ou editar grupos, adicionar ou excluir contatos, etc, devem ser rápidos e intuitivos.
 
 ### 3.8 Robustez
-	O WhatsApp deve possuir mecanismos para backup automatizado das mensagens, arquivamento de conversas a critério dos usuários e facilidade para recuperação destas informações sempre que necessário, por parte dos usuários. Desta forma previne-se que em casos de perda ou roubo de aparelhos celulares, ou mesmo quaisquer acidentes com os mesmos que os tornem inoperantes, os usuários estarão seguros em poder recuperar seu histórico de conversas, garantindo robustez à aplicação.
+O WhatsApp deve possuir mecanismos para backup automatizado das mensagens, arquivamento de conversas a critério dos usuários e facilidade para recuperação destas informações sempre que necessário, por parte dos usuários. Desta forma previne-se que em casos de perda ou roubo de aparelhos celulares, ou mesmo quaisquer acidentes com os mesmos que os tornem inoperantes, os usuários estarão seguros em poder recuperar seu histórico de conversas, garantindo robustez à aplicação.
 
 ## 4. Interfaces do Sistema
 Esta seção define as interfaces tanto do usuário quanto para outros sistemas, que a aplicação deve suportar.
@@ -45,28 +45,28 @@ Esta seção define as interfaces tanto do usuário quanto para outros sistemas,
 O WhatsApp deve possuir interfaces gráficas, que serão usadas diretamente pelo usuário que obtiverem a aplicação.
 
 #### 4.1.1 Look & Feel  - (VER & SENTIR)
-	O software terá uma interface simples e prática, tornando tais aspectos relevantes para usuários leigos, com uma tonalidade de cor leve e que se adeque a logo da aplicação. 
+O software terá uma interface simples e prática, tornando tais aspectos relevantes para usuários leigos, com uma tonalidade de cor leve e que se adeque a logo da aplicação. 
 
 ####  4.1.2 Requisitos de Layout e Navegação
-Na parte inicial do software estarão dispostos o histórico de conversas do usuário, com o nome da aplicação disposta no canto superior com destaque simbólico.
+ Na parte inicial do software estarão dispostos o histórico de conversas do usuário, com o nome da aplicação disposta no canto superior com destaque simbólico.
 Para funcionalidades do tipo, stores dos usuários, chamada, e o próprio histórico de conversas, haverá abas lineares, para facilitar a transição de uma para a outra
-Grande parte das funcionalidades estarão dispostas em um menu suspenso no canto superior da aplicação
+ Grande parte das funcionalidades estarão dispostas em um menu suspenso no canto superior da aplicação
 Para funcionalidades como lista de contatos, inserção de status temporário, e realização de chamada haverá um botão suspenso no canto inferior da aplicação, porém, não estarão agrupadas, e sim, dispostas em abas compatíveis com cada funcionalidade.
 
-4.1.3 Consistência
+#### 4.1.3 Consistência
 As interfaces serão claras, para evitar ambiguidades, de modo que mais de uma palavra ou comando representem a mesma coisa. Todas as interfaces serão padronizadas, para que não haja variações na estrutura visual da aplicação.
 
-4.1.4 Personalização do Usuário & Consistência dos Requisitos de Personalização
+#### 4.1.4 Personalização do Usuário & Consistência dos Requisitos de Personalização
 	O usuário poderá personalizar o fundo da interface de conversas (papel de parede), assim como modificar o perfil da sua conta à sua preferência.
 
-4.2 Interfaces para Sistemas ou Dispositivos Externos
+### 4.2 Interfaces para Sistemas ou Dispositivos Externos
 O WhatsApp deve possuir interfaces para outro sistemas e dispositivos, com os quais a aplicação interage.
 
-4.2.1 Interfaces do Software
+#### 4.2.1 Interfaces do Software
 Deverá ser compatível com um modelo de aplicação de interação social, sendo intuitivo, consistente e de fácil aprendizado.
 
-4.2.2 Interfaces do Hardware
+#### 4.2.2 Interfaces do Hardware
 O hardware deve ser capaz de atender as necessidades de um software de comunicação utilizando internet, além de possibilitar, portanto, acesso a rede.
 
-4.2.3 Interfaces de Comunicação
+#### 4.2.3 Interfaces de Comunicação
 Como dito anteriormente, haverá a comunicação do dispositivo eletrônico do usuário com a rede de internet.
