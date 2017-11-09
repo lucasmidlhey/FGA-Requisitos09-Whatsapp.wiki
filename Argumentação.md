@@ -1,4 +1,14 @@
-# Argumentação criação funcionalidade Payment
+## Versionamento
+
+
+| **Data** | **Descrição** | **Versao** |
+| :------: | :-----------: | :-----------: |
+| 15/08/17 | Inicio da Argumentação | 1.0 |
+| 22/08/17 | Argumentação final| 1.1 |
+
+
+
+## funcionalidade Payment
 
 <a href="http://pt-br.tinypic.com?ref=ev564z" target="_blank"><img src="http://i68.tinypic.com/ev564z.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
@@ -56,7 +66,7 @@ C8(P1,C4(p3,p4)) Contra argumentação
 ---------------------------------------------------------------------------------------------------------------------------
 ## Primeira Versão
 
-<a href="http://pt-br.tinypic.com?ref=ev564z" target="_blank"><img src="https://uploaddeimagens.com.br/imagens/untitled-png--1055"></a>
+![Argumentação v1.0](http://i65.tinypic.com/znw1t.png)
 
 ---------------------------------------------------------------------------------------------------------------------------
 ## Glosário 
