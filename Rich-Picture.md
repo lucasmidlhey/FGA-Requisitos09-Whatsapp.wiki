@@ -1,4 +1,4 @@
-# Rich Pictures Individuais
+# Rich Pictures Individuais v1
 
 ### Anna Thais
 <a href="http://pt-br.tinypic.com?ref=20ion6" target="_blank"><img src="http://i63.tinypic.com/20ion6.png" border="0" alt="Image and video hosting by TinyPic"></a>
@@ -19,5 +19,8 @@
 <a href="http://pt-br.tinypic.com?ref=vfbhpc" target="_blank"><img src="http://i63.tinypic.com/vfbhpc.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 
-# Rich Picture Conjunto
+# Rich Picture Conjunto v2
 <a href="http://pt-br.tinypic.com?ref=20gcuf5" target="_blank"><img src="http://i65.tinypic.com/20gcuf5.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+## Rich Picture Versão final
+![](https://i.imgur.com/27rdXJi.jpg)
