@@ -11,14 +11,14 @@
 | **ID** | **Nome** |
 | :------: | :-----------: |
 | [C01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-001) | Uso do Whatsapp |
-| [C02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-02) | Enviar mensagens |
+| [C02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002) | Enviar mensagens |
 | [C03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-003) | Abrir conversas |
 | [C04](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-004) | Abrir contatos |
 | [C05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005) | Fazer video-chamada |
 | [C06](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-006) | Gravar e enviar áudio |
 | [C07](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007) | Fazer ligação |
 | [C08](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-008) | Adicionar anexo |
-| [C09](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-09) | Compartilhar áuido |
+| [C09](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-009) | Compartilhar áuido |
 | [C10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-010) | Compartilhar Contato Agenda |
 | [C11](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cenários#cen%C3%A1rio-011) | Compartilhar Documento |
 | [C12](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-012) | Compartilhar arquivo da galeria |
@@ -34,7 +34,7 @@
 | [C22](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-022) | Alterar papel de parede |
 | [C23](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-023) | Fazer nova transmissão |
 | [C24](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024) | Modificar configuração |
-
+| [C25](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-025) | Configurar perfil |
 
 ## Cenário 001
 
@@ -1161,3 +1161,50 @@ Exceção:
 * Interrupção do fornecimento de Internet
 * Usuário desistir de fazer alguma configuração
 
+## Cenário 025
+
+**Título:** 	Configurar perfil
+
+**Objetivo:** 	Descrever a forma de configurar o perfil do Usuário
+
+**Contexto:** 	
+
+* **Situação** - Usuário deseja fazer configurar o seu perfil
+* **Pré-condição** - Possuir celular, aplicação e internet
+
+**Atores:** 	Usuários
+
+**Recursos:**
+* Internet              
+* Smartphone
+* Aplicação instalada
+
+**Episódios:**
+	
+**1**. Usuário abre as configurações do WhatsApp
+
+**2**. Usuário clica em perfil
+
+**3**. Usuário clica na imagem de perfil
+
+**4**. Se Usuário desejar alterar imagem, então clicar ABRIR CÂMERA ou COMPARTILHAR ARQUIVOS DA GALERIA
+
+**5**. Se Usuário clicar em remover foto, então a foto será removida
+
+**6**. Se Usuário clicar em nome, então o mesmo pode ser alterado
+
+**7**. Se Usuário clicar em Recado, então ele poderá alterar o recado do seu perfil
+
+**8**. Se Usuário clicar em número de telefone, então poderá mudar o número da sua conta
+
+**9**. Usuário faz as configurações desejadas
+
+
+**Restrição:**	
+* Possuir internet.
+* Possuir aplicação instalada.
+
+**Exceção:**	
+
+* Interrupção do fornecimento de Internet
+* Usuário desistir de fazer alguma configuração
