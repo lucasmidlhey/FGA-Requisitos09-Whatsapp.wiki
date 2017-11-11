@@ -33,7 +33,7 @@
 | [C21](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-021) | Criar novo grupo |
 | [C22](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-022) | Alterar papel de parede |
 | [C23](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-023) | Fazer nova transmissão |
-| [C24](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024) | Fazer configurações |
+| [C24](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024) | Modificar configuração |
 
 
 ## Cenário 001
@@ -1116,7 +1116,7 @@ Exceção:
 
 ## Cenário 024
 
-**Título:** Fazer configurações
+**Título:** Modificar configuração
 
 **Objetivo:** Descrever a forma de configurar a conta do WhatsApp
 
