@@ -35,6 +35,7 @@
 | [C23](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-023) | Fazer nova transmissão |
 | [C24](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024) | Modificar configuração |
 | [C25](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-025) | Configurar perfil |
+| [C26](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-026) | Configurar conta |
 
 ## Cenário 001
 
@@ -1198,6 +1199,54 @@ Exceção:
 **8**. Se Usuário clicar em número de telefone, então poderá mudar o número da sua conta
 
 **9**. Usuário faz as configurações desejadas
+
+
+**Restrição:**	
+* Possuir internet.
+* Possuir aplicação instalada.
+
+**Exceção:**	
+
+* Interrupção do fornecimento de Internet
+* Usuário desistir de fazer alguma configuração
+
+## Cenário 026
+
+**Título:** 	Configurar conta
+
+**Objetivo:** 	Descrever a forma de configurar a conta do Usuário
+
+**Contexto:** 	
+
+* **Situação** - Usuário deseja fazer configurar na sua conta
+* **Pré-condição** - Possuir celular, aplicação e internet
+
+**Atores:** 	Usuários
+
+**Recursos:**
+* Internet              
+* Smartphone
+* Aplicação instalada
+
+**Episódios:**
+	
+**1**. Usuário abre as configurações do WhatsApp
+
+**2**. Usuário clica em conta
+
+**3**. Usuário clica em privacidade
+
+**4**. Se Usuário clicar em visto por último, então escolherá quem pode ver o seu último visto
+
+**5**. Se Usuário clicar em foto de perfil, então escolher quem pode ver a sua foto de perfil
+
+**6**. Se Usuário clicar em recado, então escolher quem pode ver o seu recado
+
+**7**. Se Usuário clicar em status, então escolher quem pode ver os seus status
+
+**8**. Se Usuário clicar em bloqueados, verá quem está bloqueado
+
+**9**. Se usuário clicar em confirmação de leitura, então poderá escolher se deixa ou não visível a sua leitura
 
 
 **Restrição:**	
