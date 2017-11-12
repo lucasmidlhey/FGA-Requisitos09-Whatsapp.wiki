@@ -11,11 +11,16 @@
 ![](https://i.imgur.com/8R3Nz03.jpg)
 
 ## [Alterar Papel de Parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Alterar-Papel-de-Parede-v2)
+![]()
 
 ## [Enviar Contato da Agenda](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Enviar-Contato-da-Agenda-v2)
+![](https://i.imgur.com/GpbxBAB.jpg)
 
 ## [Abrir WhatsApp WEB](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Abrir-Whatsapp-Web-v2)
+![](https://i.imgur.com/kJSQYnm.jpg)
 
 ## [Enviar Mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Enviar-Mensagem-v2)
+![](https://i.imgur.com/QvK2CLT.jpg)
 
 ## [Inserir Áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Inserir-%C3%81udio-v2)
+![](https://i.imgur.com/8HKrgSQ.jpg)
