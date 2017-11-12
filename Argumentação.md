@@ -8,7 +8,7 @@
 
 
 
-## funcionalidade Payment
+## Funcionalidade Payment
 
 <a href="http://pt-br.tinypic.com?ref=ev564z" target="_blank"><img src="http://i68.tinypic.com/ev564z.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
