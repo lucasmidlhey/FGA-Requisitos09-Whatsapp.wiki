@@ -1,7 +1,22 @@
-# Matriz de rastreabilidade - v1
+## Versionamento
+| **Data** | **Descrição** | **Versao** |
+| :------: | :-----------: | :-----------: |
+| 15/09/17 | Inicio da Matriz | 1.0 |
+| 16/09/17 | Forward-From adicionado | 2.0 |
+| 16/09/17 |  Backward-From adicionado | 1.1 |
+
+## Sumário 
+| **ID** | **Nome** |
+| :------: | :-----------: |
+| [1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Matriz-de-Rastreabilidade#matriz-de-rastreabilidade) | Matriz Rastreabilidade |
+| [2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Matriz-de-Rastreabilidade#matriz-forward-from) | Matriz Forward-From |
+| [3](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Matriz-de-Rastreabilidade#matriz-backward-from) | Matriz Backward-From |
+
+
+# Matriz de rastreabilidade
 ![](https://i.imgur.com/5ADXhWS.png)
 
-# Matriz Forward-From - v2
+# Matriz Forward-From
 
 | **Requisito** |  **Cenário** | **Lexico** | **Caso de Uso** | **Product Backlog** | **I*** | **NFR** |
 | :------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
@@ -37,7 +52,7 @@
 | Apagar mensagem enviada | x | x | - | x | x | x |  
 | Localização tempo real | x | x | x | x | x | x |   
 
-# Matriz Backward-From - v2
+# Matriz Backward-From
 
 | **Requisito** |  **Rich Picture** | **Argumentação** | **Elicitação** |
 | :------: | :-----------: | :-----------: | :-----------: | 
