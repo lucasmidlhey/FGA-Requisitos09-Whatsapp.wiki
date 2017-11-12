@@ -7,7 +7,7 @@
 ## Sumário 
 | **ID** | **Nome** |
 | :------: | :-----------: |
-| [1.0](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Backlogs#backlog-subatividades---v10) | Sprint Backlog |
+| [01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Backlogs#backlog-subatividades---v10) | Sprint Backlog |
 | [02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Backlogs#backlog-subatividades---v10) | Priorização |
 | [03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Backlogs#backlog-subatividades---v10) | Análise |
 
@@ -44,3 +44,15 @@
 | 07 | Definição de fórmula matemática para o cálculo da prioridade de cada feature, considerando-se os seguintes fatores: feedback dos usuários, estimativa de esforço de desenvolvimento, estimativa de risco de desenvolvimento | Verificar se a fórmula foi definida e aplicada para a priorização de todas as features Formula = 2 * Valor estimado ponderado de cada features - 1 * Esforço ponderado de desenvolvimento - 0.5 * Risco ponderado de desenvolvimento) | - | X |  | 
 | 08 | Aplicação da fórmula e priorização das features | Verificar se foi gerada tabela com a priorização de todas as features, segundo os critérios acima | - | X |  |
 
+
+## Análise
+
+| **Nº** | **Item de inspecao** | **Metodo de verificacao** | **Tolerância** | **Sim**| **Não** |
+| :------: | :-----------: | :-----------: | :----: | :---: | :----: |
+| 01 | titulos, objetivos e contextos de cenários significativos | os nomes denominados são auto explicativos, estão coerentes com o cenário | - | X |  |
+| 02 | cronologia dos episodios dos cenarios | cada episodio possui uma ordem de utilização pelos atores, esta inserido no objetivo e possui seus recursos | - | X |  |
+| 03 | Recursos de cada cenario | os recursos estão atrelados aos episodios e se possuem nexo aos episodios. | - | X |  |
+| 04 | Titulo de léxico coerente com seus impactos | analisar os impactos do léxico e determinar baseado na sua classificação se o titulo é signifcativo | - | X |  |
+| 05 | Noção do léxico é significativo aos cenarios | Determinar atraves do objetivo, impacto a noção do léxico e analisa se é coerente aos episodios dos cenários proximos | - |  | X | 
+| 06 | Sinonimos dos lexicos | Entender os sinonimos e analisar se compreende ao título ou impactos dos léxicos | - | X |
+| 07 | Estado do léxico e sua entrada | Analisar se cada entrada está com apenas um tipo e as açoes que levaram a este estado | - |  | X | 
