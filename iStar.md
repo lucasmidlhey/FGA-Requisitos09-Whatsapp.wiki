@@ -54,8 +54,8 @@
 
 ### 5. Gerenciar Conta
 
-![](http://i68.tinypic.com/xlwe8n.png)
+![](http://i65.tinypic.com/2mmemj6.png)
 
 ### 6. Administrador
 
-![](http://i64.tinypic.com/axmdjd.jpg)
+![](http://i63.tinypic.com/2wmezpe.png)
