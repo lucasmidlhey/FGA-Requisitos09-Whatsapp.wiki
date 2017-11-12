@@ -39,45 +39,45 @@
 
 * Operationalizing Softgoal
 
-* * Operationalization Decomposition
+  * Operationalization Decomposition
 
 * Claim Softgoal
 
-* * Argumentation Decomposition
+  * Argumentation Decomposition
 
 * Contributions or Impacts
 
-* * Make
+  * Make
 
 
-* * Help
+  * Help
 
-* * Unknown
+  * Unknown
 
-* * Hurt
+  * Hurt
 
-* * Break
+  * Break
 
-* * Some +
+  * Some +
 
-* * Some –
+  * Some –
 
-* * And
+  * And
 
-* * Or
+  * Or
 
-* * Equal
+  * Equal
 
 * Labels
 
-* * Satisficed
+  * Satisficed
 
-* * Weakly Satisficed
+  * Weakly Satisficed
 
-* * Undecided
+  * Undecided
+ 
+  * Weakly Denied
 
-* * Weakly Denied
-
-* * Conflict
+  * Conflict
 
 
