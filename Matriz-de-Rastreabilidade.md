@@ -3,7 +3,7 @@
 
 # Matriz Forward-From - v2
 
-| **Data** | **Descrição** | **Versao** |  **Cenário** | **Lexico** | **Caso de Uso** | **Product Backlog** | **I*** | **NFR** |
+| **Data** |  **Cenário** | **Lexico** | **Caso de Uso** | **Product Backlog** | **I*** | **NFR** |
 | :------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
 | Conversar com outros contatos | x | - | x | x | x | x |
 | Configurar perfil | x | x | x | x | - | x |
