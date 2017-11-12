@@ -42,6 +42,7 @@
 | [L31](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#visto-por-%C3%BAltimo) | Visto por Último |
 | [L32](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#visualizado) | Visualizado |
 | [L33](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#inserir-recado) | Inserir Recado |
+| [L34](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#controle-parental) | Controle Parental |
 
 
 ## Administrador​ ​do​ ​grupo
@@ -711,5 +712,22 @@
 
 * Na configuração privacidade poderá ser alterado a visão de contatos do recado.
 
-
 **Sinônimos:** Recado
+
+## Controle Parental
+
+**Noção:** 
+
+* Meio pelo qual será possível evitar o transtorno de se deparar com palavras de baixo calão nas conversas
+
+* Pode ser acessada pelos pais para que tenham um controle um pouco maior sobre o que chega na caixa de mensagem de seus filhos
+
+**Classificação:** Objeto
+
+**Impacto:**
+ 
+* Usuário que o ativou é o único com acesso para desativá-lo
+
+* Se desativado para a não possuir mais o método de filtragem de palavras
+
+**Sinônimos:**
