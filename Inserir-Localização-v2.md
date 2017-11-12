@@ -10,7 +10,7 @@ Usuário que utiliza a funcionalidade, como receptor.
 SmartPhone
 Internet
 App instalado
-GPS no celula
+GPS no celular
 ## 4. Fluxo básico dos eventos
 1. O caso de uso começa com usuário abrindo a aplicação
 2. Após isso o usuário abre uma conversa com outro usuário2
