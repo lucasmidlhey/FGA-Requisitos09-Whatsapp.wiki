@@ -5,6 +5,23 @@
 | 26/10/17 | Adicionado Modelos de lógica de Estratégia | 1.1 |
 | 12/11/17 | Correções nos modelos | 1.2 |
 
+## Sumário Versão 1.0
+| **ID** | **Nome** |
+| :------: | :-----------: |
+| [SD01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#modelo-de-depend%C3%AAncia-estrat%C3%A9gia-v10) | Modelo de Dependência Estratégia |
+| [SR01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#modelo-de-l%C3%B3gica-de-estrat%C3%A9gia-v10) | Completo |
+
+## Sumário Versão 1.1
+| **ID** | **Nome** |
+| :------: | :-----------: |
+| [SD01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#modelo-de-depend%C3%AAncia-estrat%C3%A9gia-v11) | Modelo de Dependência Estratégia |
+| [SR01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#1-enviar-mensagem) | Enviar Mensagem |
+| [SR02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#2-chamada) | Chamada |
+| [SR03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#3-criar-grupo) | Criar Grupo |
+| [SR04](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#4-status-tempor%C3%A1rio) | Status Temporário |
+| [SR05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#5-gerenciar-conta) | Gerenciar Conta |
+| [SR06](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#6-administrador) | Administrador |
+
 ## Modelo de Dependência Estratégia v.1.0
 
 ![](http://i66.tinypic.com/4if0ue.png)
