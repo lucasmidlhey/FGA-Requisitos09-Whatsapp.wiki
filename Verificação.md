@@ -30,3 +30,17 @@
 | 12 | Requisitos/usuarios [Descricao] | Checar se os requisitos descrevem todos os usuarios do sistema. | - |  | X | Os requisitos descritos nao contemplam em totalidade o papel de administrador que o usuario pode assumir. |
 | 13 | Requisitos/sistema [Descricao] | Checar se os requisitos descrevem as principais funcionalidades do sistema. | - | X |  |  |
 | 14 | Taskboard Default | Checar se a taskboard foi definida de acordo com o modelo proposto pelo scrum | - | X |  | Por nao haver necessidade, a taskboard ficou menos "completa" para atender as necessidades do grupo. |
+
+## Priorização
+
+| **Nº** | **Item de inspecao** | **Metodo de verificacao** | **Tolerância** | **Sim**| **Não** |
+| :------: | :-----------: | :-----------: | :----: | :---: | :----: |
+| 01 | Elaboração de tabela geral com todas as features a serem priorizadas | Verificar se a tabela com a lista de features foi criada | - | X |  |
+| 02 | Elaboração de questionário para coletar feedback dos potenciais usuários acerca da visão dos mesmos sobre a importância de cada feature | Verificar se o questionário foi feito e disponibilizado para respostas pelo google forms | - | X |  |
+| 03 | Tratamento dos dados relativos às respostas ao questionário | Verificar se os gráficos foram gerados | - | X |  |
+| 04 | Definição de critério para categorizar as features usando a técnica MoSCoW e levando em conta não apenas a opnião dos engenheiros de SW, mas também dos clientes | Verificar se o critério foi definido:                                                **(Critério adotado: Must: acima de 80% dos respondentes; Should: entre 60% e 79% dos respondentes; Could: entre 40% e 59% dos respondentes; Want: até 39% dos respondentes.)** | - | X |  |
+| 05 | Estimativa do esforço de desenvolvimento de cada feature, feito pela equipe | Verificar se todas as features tiveram seu esforço de desenvolvimento relativo estimado e categorizado (variando entre 1 e 5) | - | X |  | 
+| 06 | Estimativa do risco relativo envolvido no desenvolvimento de cada feature | Verificar se todas as features tiveram seu risco de desenvolvimento relativo estimado e categorizado (variando entre 1 e 5) | - | X |
+| 07 | Definição de fórmula matemática para o cálculo da prioridade de cada feature, considerando-se os seguintes fatores: feedback dos usuários, estimativa de esforço de desenvolvimento, estimativa de risco de desenvolvimento | Verificar se a fórmula foi definida e aplicada para a priorização de todas as features Formula = 2 * Valor estimado ponderado de cada features - 1 * Esforço ponderado de desenvolvimento - 0.5 * Risco ponderado de desenvolvimento) | - | X |  | 
+| 08 | Aplicação da fórmula e priorização das features | Verificar se foi gerada tabela com a priorização de todas as features, segundo os critérios acima | - | X |  |
+
