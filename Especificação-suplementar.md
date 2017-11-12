@@ -1,3 +1,37 @@
+## Sumário 
+| **ID** | **Nome** |
+| :------: | :-----------: |
+| [1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#1-introdu%C3%A7%C3%A3o) | Introdução |
+| [1.1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#11-finalidade) | Finalidade |
+| [1.2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#12-escopo) | Escopo |
+| [2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#2-requisitos-n%C3%A3o-funcionais) | Requisitos não Funcionais |
+| [3](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#3-qualidade-do-sistema) | Qualidade do Sistema |
+| [3.1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#31-usabilidade) | Usuabilidade |
+| [3.2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#32-confiabilidade) | Qualidade |
+| [3.3](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#33-desempenho) | Desempenho |
+| [3.4](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#34-suportabilidade) | Suportabilidade |
+| [3.5](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#35-escalabilidade) | Escabilidade |
+| [3.6](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#36-privacidade) | Privacidade |
+| [3.7](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#37-performance) | Performace |
+| [3.8](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#38-robustez) | Robustez |
+| [4](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#4-interfaces-do-sistema) | Interfaces do Sistema |
+| [4.1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#41-interfaces-do-usu%C3%A1rio) | 4.1 Interfaces do Usuário |
+| [4.1.1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#411-look--feel----ver--sentir) | Look & Feel - (VER & SENTIR) |
+| [4.1.2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#412-requisitos-de-layout-e-navega%C3%A7%C3%A3o) | Requisitos de Layout e Navegação |
+| [4.1.3](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#413-consist%C3%AAncia) | Consistência |
+| [4.1.4](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#414-personaliza%C3%A7%C3%A3o-do-usu%C3%A1rio--consist%C3%AAncia-dos-requisitos-de-personaliza%C3%A7%C3%A3o) | Personalização do Usuário & Consistência dos Requisitos de Personalização |
+| [4.2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#42-interfaces-para-sistemas-ou-dispositivos-externos) | Interfaces para Sistemas ou Dispositivos Externos |
+| [4.2.1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#421-interfaces-do-software) | Interfaces do Software |
+| [4.1.2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#422-interfaces-do-hardware) | Interfaces do Hardware |
+| [4.1.3](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#423-interfaces-de-comunica%C3%A7%C3%A3o) | Interfaces de Comunicação |
+| [5](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#5-regras-de-neg%C3%B3cios) | Regra de Negócio |
+| [5.1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#51-conex%C3%A3o-com-a-internet) | Conexão com a Internet |
+| [5.2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#52-possuir-numero-v%C3%A1lido-para-a-utiliza%C3%A7%C3%A3o-da-aplica%C3%A7%C3%A3o) | Possuir numero válido para a utilização da aplicação |
+| [6](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#6-conformidade-do-sistema) | Conformidade do Sistema |
+| [6.1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#61-requisitos-de-licenciamento) | Requisitos de Licenciamento |
+| [6.2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Especifica%C3%A7%C3%A3o-suplementar#62-avisos-legais-direitos-autorais-e-outros) | Avisos Legais, Direitos Autorais e Outros |
+
+
 ## 1. Introdução
 Este documento visa especificar os requisitos que não puderam ser identificados pelos Casos de Uso,  e suas especificações, descrevendo de forma sucinta cada parte do sistema classificada como não funcional, dada sua característica de requisitos que não interferem diretamente no funcionamento da aplicação, mas passam a ser importante para sua qualidade e desempenho.
 
