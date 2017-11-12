@@ -32,9 +32,9 @@
 
 * NFR softgoal
 
-* * NFR Decomposition
+  * NFR Decomposition
 
-* * Prioritization
+  * Prioritization
 
 
 * Operationalizing Softgoal
