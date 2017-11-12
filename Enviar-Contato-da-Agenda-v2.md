@@ -4,7 +4,7 @@ Este caso de uso está relacionado ao envio de número de outros contatos para o
 ## 2.  Breve descrição dos Atores
 ### Usuário1
 Usuário que utiliza a funcionalidade como emissor da mensagem.
-## Usuário2
+### Usuário2
 Usuário que utiliza a funcionalidade como receptor da mensagem
 
 
