@@ -1,5 +1,6 @@
-Trabalho da disciplina de Requisitos de Software referente ao ano de 2017 segundo semestre.
+# Requisitos de Software
 
+## Repositório destinado à disciplina de 'requisitos de software' da Universidade de Brasília. Os documentos contidos aqui foram desenvolvidos por alunos de graduação com o intuito de colocar em prática os conhecimentos obtidos em sala de aula. O aplicativo whatsapp foi o objeto de estudo.
 
 # WhatsApp - Grupo 09
 
