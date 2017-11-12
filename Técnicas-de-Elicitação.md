@@ -14,7 +14,7 @@ Coleta de fatos:
 * Storytelling - NOK
 * Análise de discurso - NOK
 * Etnografia - NOK
-*Priorização: MoSCoW
+* Priorização - MoSCoW
 
 ## Atores mais relevantes
 Introspecção, observação e brainstorming: equipe
