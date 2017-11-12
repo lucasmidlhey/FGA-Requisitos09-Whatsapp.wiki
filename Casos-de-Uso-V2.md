@@ -1,3 +1,9 @@
+## Versionamento
+| **Data** | **Descrição** | **Versao** |
+| :------: | :-----------: | :-----------: |
+| 19/09/17 | Inicio do Documento | [1.0](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso) |
+| 24/09/17 | Complemento e ajustes | [2.0](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso-V2) |
+
 ## [Adicionar Anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Adicionar-Anexo-v2)
 ![](https://i.imgur.com/vQTsHXU.jpg)
 
