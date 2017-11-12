@@ -36,3 +36,38 @@
 | Realizar vídeo-chamada | - | - | - | x | - | - |  
 | Apagar mensagem enviada | x | x | - | x | x | x |  
 | Localização tempo real | x | x | x | x | x | x |   
+
+# Matriz Backward-From - v2
+
+| **Requisito** |  **Rich Picture** | **Argumentação** | **Elicitação** |
+| :------: | :-----------: | :-----------: | :-----------: | 
+| Conversar com outros contatos | x | - | - |
+| Configurar perfil | - | - | - |
+| Enviar Mensagem Coletiva(lista de transmissão) | - | - | x |
+| Gerenciar conta | x | - | - |
+| Gerenciar grupo | - | - | x |
+| Inserir recado | x | - | - |
+| Inserir status temporário | x | - | - |  
+| Enviar mensagens de texto | x | - | - |  
+| Enviar imagem, vídeo, áudio | x | - | - | 
+| Enviar emojis | x | - | - |  
+| Enviar contato | x | - | - |
+| Enviar documento | x | - | - |  
+| Enviar localização | x | - | - | 
+| Controle parental | - | - | x |  
+| Silenciar grupos por períodos determinados | x | - | - |  
+| Editar foto do perfil | x | - | - |  
+| Editar status | - | - | - |  
+| Alterar papel de parede | - | - | x |  
+| Alterar número de telefone | - | - | - | 
+| Editar configurações de privacidade | - | - | - | 
+| Criar Grupo | x | - | - |
+| Alterar ícone do grupo | - | - | x |  
+| Remover usuário do grupo | - | - | x |  
+| Adicionar usuário ao grupo | - | - | x |  
+| Excluir grupo | - | - | - |
+| Gravar e enviar áudio | x | - | x |
+| Pesquisar por palavras-chave | - | - | x |  
+| Realizar chamada | x | - | x | 
+| Realizar vídeo-chamada | x | - | x |  
+| Apagar mensagem enviada |  |  |  | 
