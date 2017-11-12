@@ -15,13 +15,12 @@
 ## Sprint Backlog
 
 | **Nº** | **Item de inspecao** | **Metodo de verificacao** | **Tolerância** | **Sim**| **Não** | **Observações** |
-| :------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
+| :------: | :-----------: | :-----------: | :----: | :---: | :----: | :-----------: |
 | 01 | Epicos Definidos | Checar se os epicos foram definidos e descritos corretamente. | - | X |  |  |
 | 02 | Product backlog devidamente preenchido | Checar se os requisitos adicionados ao product backlog foram priorizados e sao facilmente relacionados aos respectivos epicos. | - | X |  |  |
 | 03 | User Stories | Checar se as User Stories estao devidamente descritas. | - | X |  |  | 
 | 04 | Sprints | Checar se as sprints foram preenchidas e atendem a priorizacao definida pelo grupo. | - | X |  |  |
-| 05 | Aceitação | Checar se para cada requisito os criterios de aceitacao estao devidamente descritos. | - |  | X | Alguns requisitos nao apresentam criterios de
-aceitacao em sua descricao. |
+| 05 | Aceitação | Checar se para cada requisito os criterios de aceitacao estao devidamente descritos. | - |  | X | Alguns requisitos nao apresentam criterios de aceitacao em sua descricao. |
 | 06 | Clareza e ambiguidade | Checar se cada requisito descrito esta descrito com clareza e nao ha ambiguidade. | - | X |  |  |
 | 07 | Tasks | Checar se tasks foram devidamente utilizados para facilitar a implementacao dos requisitos. | - |  | X | Alguns requisitos nao apresentam em sua descricao. |
 | 08 | Papeis | Checar a implementacao de papeis como: EX: ScrumMaster, Product Owner | - |  | X | Durante a execucao da tecnica, nenhum papel foi definido por nao haver necessidade. |
