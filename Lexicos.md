@@ -41,6 +41,7 @@
 | [L30](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#v%C3%ADdeo-chamada) | Vídeo-Chamada |
 | [L31](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#visto-por-%C3%BAltimo) | Visto por Último |
 | [L32](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#visualizado) | Visualizado |
+| [L33](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#inserir-recado) | Inserir Recado |
 
 
 ## Administrador​ ​do​ ​grupo
@@ -691,3 +692,24 @@
 * Usuário2 recebeu leu a mensagem do Usuário1
 
 **Sinônimos:** visualização, lida
+
+## Inserir Recado
+
+**Noção:** 
+
+* Usuário deseja escrever uma mensagem pessoal
+
+* Quando o usuário se sentir com vontade de expressar algo
+
+* Usuário seleciona opções de configuração e clica no seu perfil, logo abaixo estará disposto o campo para o recado
+
+**Classificação:** Verbo
+
+**Impacto:** 
+
+* O recado será visualizado por todos os contatos do usuário da aplicação.
+
+* Na configuração privacidade poderá ser alterado a visão de contatos do recado.
+
+
+**Sinônimos:** Recado
