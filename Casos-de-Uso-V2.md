@@ -46,5 +46,8 @@
 ## Criar Novo Grupo
 ![](https://i.imgur.com/0GKWtpF.jpg)
 
-### [Editar Imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Editar-Imagem-v2)
+## [Editar Imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Editar-Imagem-v2)
 ![](https://i.imgur.com/LbNit5V.jpg)
+
+## [Fazer Ligação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Fazer-Liga%C3%A7%C3%A3o-v2)
+![](https://i.imgur.com/GUAOHFt.jpg)
