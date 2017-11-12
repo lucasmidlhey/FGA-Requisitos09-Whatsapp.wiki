@@ -3,8 +3,8 @@
 
 # Matriz Forward-From - v2
 
-| **Data** |  **Cenário** | **Lexico** | **Caso de Uso** | **Product Backlog** | **I*** | **NFR** |
-| :------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
+| **Requisito** |  **Cenário** | **Lexico** | **Caso de Uso** | **Product Backlog** | **I*** | **NFR** |
+| :------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
 | Conversar com outros contatos | x | - | x | x | x | x |
 | Configurar perfil | x | x | x | x | - | x |
 | Enviar Mensagem Coletiva(lista de transmissão) | x | x | x | x | - | - |
