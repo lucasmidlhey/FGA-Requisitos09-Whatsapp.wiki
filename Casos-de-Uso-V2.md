@@ -24,3 +24,9 @@
 
 ## [Inserir Áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Inserir-%C3%81udio-v2)
 ![](https://i.imgur.com/8HKrgSQ.jpg)
+
+## [Inserir Localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Inserir-Localiza%C3%A7%C3%A3o-v2)
+![](https://i.imgur.com/2mA7BjK.jpg)
+
+## [Abrir Câmera](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Abrir-C%C3%A2mera-v2)
+![](https://i.imgur.com/Q7Uosvl.jpg)
