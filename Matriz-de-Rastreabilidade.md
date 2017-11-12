@@ -1,9 +1,9 @@
 ## Versionamento
 | **Data** | **Descrição** | **Versao** |
 | :------: | :-----------: | :-----------: |
-| 15/09/17 | Inicio da Matriz | 1.0 |
-| 16/09/17 | Forward-From adicionado | 2.0 |
-| 16/09/17 |  Backward-From adicionado | 1.1 |
+| 15/11/17 | Inicio da Matriz | 1.0 |
+| 16/11/17 | Forward-From adicionado | 2.0 |
+| 16/11/17 |  Backward-From adicionado | 1.1 |
 
 ## Sumário 
 | **ID** | **Nome** |
