@@ -37,7 +37,7 @@ Ao final desse caso de uso, o usuário deve ter enviado imagens ou vídeos da ga
 ### 5.2.[FA02] Fotos
 
 1. O usuário seleciona a opção ‘Photos’.
-2. O sistema abre as categorias de fotos pessoais do usuário.[FE01]
+2. O sistema abre as categorias de fotos pessoais do usuário.[FE01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Alterar-papel-de-parede#9-fluxo-de-exce%C3%A7%C3%A3o)
 3. O usuário seleciona uma categoria.
 4. O usuário seleciona o papel de parede desejado.
 5. O usuário seleciona a opção ‘Set’.
