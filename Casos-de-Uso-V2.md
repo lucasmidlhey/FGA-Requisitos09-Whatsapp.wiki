@@ -1,11 +1,21 @@
-## Adicionar Anexo
+## [Adicionar Anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Adicionar-Anexo-v2)
 ![](https://i.imgur.com/vQTsHXU.jpg)
 
-## Adicionar arquivo da Galeria
+## [Adicionar arquivo da Galeria](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Adicionar-Arquivos-da-Galeria-v2)
 ![](https://i.imgur.com/KaJCCwR.jpg)
 
 ## [Fazer Video Chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Fazer-V%C3%ADdeo-Chamanda-v2)
 ![](https://i.imgur.com/PXYgeiE.jpg)
 
-## Gravar e enviar audio
+## [Gravar e enviar Áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Gravar-e-Enviar-%C3%81udio-v2)
 ![](https://i.imgur.com/8R3Nz03.jpg)
+
+## [Alterar Papel de Parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Alterar-Papel-de-Parede-v2)
+
+## [Enviar Contato da Agenda](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Enviar-Contato-da-Agenda-v2)
+
+## [Abrir WhatsApp WEB](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Abrir-Whatsapp-Web-v2)
+
+## [Enviar Mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Enviar-Mensagem-v2)
+
+## [Inserir Áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Inserir-%C3%81udio-v2)
