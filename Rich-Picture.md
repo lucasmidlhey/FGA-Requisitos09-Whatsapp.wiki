@@ -2,9 +2,9 @@
 ## Versionamento
 | **Data** | **Descrição** | **Versao** |
 | :------: | :-----------: | :-----------: |
-| 19/10/17 | Inicio do Documento | 1.0 |
-| 26/10/17 | Adicionado Modelos de lógica de Estratégia | 1.1 |
-| 12/11/17 | Correções nos modelos | 1.2 |
+| 10/08/17 | Inicio do Documento | 1.0 |
+| 15/08/17 | Rich Picture Conjunto | 1.1 |
+| 17/08/17 | Correções no Rich Picture final | 1.2 |
 
 ## Sumário 
 | **ID** | **Nome** |
