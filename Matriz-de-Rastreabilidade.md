@@ -8,10 +8,9 @@
 ## Sumário 
 | **ID** | **Nome** |
 | :------: | :-----------: |
-| [1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Matriz-de-Rastreabilidade#matriz-de-rastreabilidade) | Matriz Rastreabilidade |
-| [2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Matriz-de-Rastreabilidade#matriz-forward-from) | Matriz Forward-From |
-| [3](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Matriz-de-Rastreabilidade#matriz-backward-from) | Matriz Backward-From |
-
+| [01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Matriz-de-Rastreabilidade#matriz-de-rastreabilidade) | Matriz Rastreabilidade |
+| [02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Matriz-de-Rastreabilidade#matriz-forward-from) | Matriz Forward-From |
+| [03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Matriz-de-Rastreabilidade#matriz-backward-from) | Matriz Backward-From |
 
 # Matriz de rastreabilidade
 ![](https://i.imgur.com/5ADXhWS.png)
