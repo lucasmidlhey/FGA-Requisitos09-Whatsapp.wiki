@@ -10,7 +10,7 @@
 | [01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Verifica%C3%A7%C3%A3o#sprint-backlog) | Sprint Backlog |
 | [02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Verifica%C3%A7%C3%A3o#prioriza%C3%A7%C3%A3o) | Priorização |
 | [03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Verifica%C3%A7%C3%A3o#an%C3%A1lise) | Análise |
-| [04](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Backlogs#backlog-subatividades---v10) | NFR Framework |
+| [04](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Verifica%C3%A7%C3%A3o#nfr-framework) | NFR Framework |
 
 
 ## Sprint Backlog
@@ -48,6 +48,7 @@
 
 ## Análise
 
+
 | **Nº** | **Item de inspecao** | **Metodo de verificacao** | **Tolerância** | **Sim**| **Não** |
 | :------: | :-----------: | :-----------: | :----: | :---: | :----: |
 | 01 | titulos, objetivos e contextos de cenários significativos | os nomes denominados são auto explicativos, estão coerentes com o cenário | - | X |  |
@@ -59,8 +60,6 @@
 | 07 | Estado do léxico e sua entrada | Analisar se cada entrada está com apenas um tipo e as açoes que levaram a este estado | - |  | X | 
 
 ## NFR Framework
-
-## Verificação
 
 | **Nº** | **Item de Verificação** | **Sim** | **Não** | **Observações** |
 | :------: | :-----------: | :-----------: | :-----------: | :-----------------------: |
