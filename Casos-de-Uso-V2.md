@@ -51,3 +51,6 @@
 
 ## [Fazer Ligação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Fazer-Liga%C3%A7%C3%A3o-v2)
 ![](https://i.imgur.com/GUAOHFt.jpg)
+
+## [Editar Vídeo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Editar-V%C3%ADdeo-v2)
+![](https://i.imgur.com/fPc46IQ.jpg)
