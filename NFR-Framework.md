@@ -5,7 +5,9 @@
 | 16/09/17 | Acréscimos qualidade do sistema | 1.1 |
 | 25/09/17 | Correções Interface do sistema | 1.2 |
 | 11/11/17 | Avisos legais e Direitos Autorais adicionado | 2.0 |
-## Sumário 
+
+## Verificação
+
 | **Nº** | **Item de Verificação** | **Sim** | **Não** | **Observações** |
 | :------: | :-----------: | :-----------: | :-----------: | :-----------------------: |
 | 01 | Possui o NFR Softgoal? | **X** |  | Há, mas poderia ter mais |
@@ -23,3 +25,59 @@
 | 13 | Descrições do NFR Softgoal (‘legenda’) | **X** |  |  |
 | 14 | Há descrição da parte em que o NFR softgoal, atinge o sistema? | **X** |  |  No entanto, tem 2 softgoal que não tem. |
 | 15 | Operacionalizações escritas de maneira adequada | **X** |  | Todas as operacionalizações seguem o mesmo padrão |
+
+## NFR Framework
+
+### O modelo exige que tenha:
+
+* NFR softgoal
+
+* * NFR Decomposition
+
+* * Prioritization
+
+
+* Operationalizing Softgoal
+
+* * Operationalization Decomposition
+
+* Claim Softgoal
+
+* * Argumentation Decomposition
+
+* Contributions or Impacts
+
+* * Make
+
+
+* * Help
+
+* * Unknown
+
+* * Hurt
+
+* * Break
+
+* * Some +
+
+* * Some –
+
+* * And
+
+* * Or
+
+* * Equal
+
+* Labels
+
+* * Satisficed
+
+* * Weakly Satisficed
+
+* * Undecided
+
+* * Weakly Denied
+
+* * Conflict
+
+
