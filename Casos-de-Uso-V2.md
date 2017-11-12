@@ -36,3 +36,12 @@
 
 ## [Abrir Câmera](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Abrir-C%C3%A2mera-v2)
 ![](https://i.imgur.com/Q7Uosvl.jpg)
+
+## Adicionar Arquivo da Galeria
+![](https://i.imgur.com/Ic3IKsq.jpg)
+
+## Criar Novo Grupo
+![](https://i.imgur.com/0GKWtpF.jpg)
+
+## Uso do WhatsAPP
+![](https://i.imgur.com/Jl4dzVH.jpg)
