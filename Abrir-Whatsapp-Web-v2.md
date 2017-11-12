@@ -2,7 +2,7 @@
 Neste caso de uso será relatado a função Abrir Whatsapp Web, suas trocas de informações e o que acontece dentro do sistema. 
 
 ## 2.  Breve descrição dos Atores
-###Usuário
+### Usuário
 Usuário que utiliza a funcionalidade
 
 ## 3. Precondições
