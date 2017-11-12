@@ -15,8 +15,8 @@
 | [RP04](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#jo%C3%A3o-saliba) | João Saliba |
 | [RP05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#lucas-midlhey) | Lucas Midlhey |
 | [RP06](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rafael-bragan%C3%A7a) | Rafael Bragança |
-| [RP07](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-conjunto-v2) | Rich Picture Conjunto |
-| [RP08](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rafael-bragan%C3%A7a) | Rich Picture Final |
+| [RP07](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-conjunto) | Rich Picture Conjunto |
+| [RP08](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | Rich Picture Final |
 
 
 ### Anna Thais
