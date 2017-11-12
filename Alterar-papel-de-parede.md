@@ -17,7 +17,7 @@ O fluxo principal inicia quando o usuário  seleciona a opção ‘Settings’ q
 1. O sistema lista as opções do menu Configuração.
 2. O usuário seleciona a opção 'Chats'.
 3. O usuário seleciona a opção ‘Chat Wallpaper’.
-4. O usuário seleciona a opção ‘Wallpaper Library’.[FA01][FA02]
+4. O usuário seleciona a opção ‘Wallpaper Library’.[FA01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Alterar-papel-de-parede#51fa01---cores-solidas)[FA02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Alterar-papel-de-parede#52fa02-fotos)
 5. O usuário seleciona o papel de parede desejado.
 6. O usuário seleciona a opção ‘Set’.
 7. O sistema realiza a alteração do papel de parede.
@@ -48,4 +48,4 @@ Ao final desse caso de uso, o usuário deve ter enviado imagens ou vídeos da ga
 1. O usuário deve possuir o contato do outro usuário para que o mesmo possa enviar os arquivos.
 
 ## 9. Fluxo de exceção
-No passo 2 do [FA02], caso o usuário não possua fotos em sua biblioteca de fotos, a aplicação não permitirá a continuidade do fluxo. Não apresenta mensagem de erro.
+No passo 2 do [FA02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Alterar-papel-de-parede#52fa02-fotos), caso o usuário não possua fotos em sua biblioteca de fotos, a aplicação não permitirá a continuidade do fluxo. Não apresenta mensagem de erro.
