@@ -46,5 +46,5 @@
 ### [Alterar Papel de Parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Alterar-papel-de-parede)
 ![Alterar Papel de Parede](https://i.imgur.com/2RHGIw9.jpg)
 
-### [Criar Novo Grupo]
+### [Criar Novo Grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Criar-novo-grupo)
 ![Criar Novo Grupo](https://i.imgur.com/8BxAtR1.jpg)
