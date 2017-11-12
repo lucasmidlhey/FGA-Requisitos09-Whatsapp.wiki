@@ -1,6 +1,5 @@
-## Requisitos de Software
 
-# Repositório destinado à disciplina de 'requisitos de software' da Universidade de Brasília. Os documentos contidos aqui foram desenvolvidos por alunos de graduação com o intuito de colocar em prática os conhecimentos obtidos em sala de aula. O aplicativo whatsapp foi o objeto de estudo.
+Repositório destinado à disciplina de 'requisitos de software' da Universidade de Brasília. Os documentos contidos aqui foram desenvolvidos por alunos de graduação com o intuito de colocar em prática os conhecimentos obtidos em sala de aula. O aplicativo whatsapp foi o objeto de estudo.
 
 # WhatsApp - Grupo 09
 
