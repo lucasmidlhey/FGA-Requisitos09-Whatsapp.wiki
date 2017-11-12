@@ -54,3 +54,6 @@
 
 ## [Editar Vídeo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Editar-V%C3%ADdeo-v2)
 ![](https://i.imgur.com/fPc46IQ.jpg)
+
+## [Status Temporário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Status-Tempor%C3%A1rio-v2)
+![](https://i.imgur.com/1LWJUgA.jpg)
