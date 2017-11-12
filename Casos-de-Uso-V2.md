@@ -4,7 +4,7 @@
 ## Adicionar arquivo da Galeria
 ![](https://i.imgur.com/KaJCCwR.jpg)
 
-## ![Fazer Video Chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Fazer-V%C3%ADdeo-Chamanda-v2)
+## [Fazer Video Chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Fazer-V%C3%ADdeo-Chamanda-v2)
 ![](https://i.imgur.com/PXYgeiE.jpg)
 
 ## Gravar e enviar audio
