@@ -1,3 +1,10 @@
+## Versionamento
+| **Data** | **Descrição** | **Versao** |
+| :------: | :-----------: | :-----------: |
+| 28/08/17 | Inicio do Documento | 1.0 |
+| 03/09/17 | Definição de priorização | 1.1 |
+| 04/09/17 | Coleta de dados | 1.2 |
+| 06/11/17 | Correção de pequenos erros referentes ao Moscow | 2.0 |
 
 ## Brainstorming para preparação das questões e Questionário
 * Será online
