@@ -10,7 +10,7 @@ Usuário que utiliza a funcionalidade como receptor da mensagem.
 ## 3. Precondições
 Possuir conexão à internet
 Possuir um aparelho SmartPhone
-Possuir a aplicação instalada no dispositiv
+Possuir a aplicação instalada no dispositivo
 
 ## 4. Fluxo básico dos eventos
 1. Usuário abre a aplicação
