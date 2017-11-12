@@ -1,8 +1,8 @@
 ## Versionamento
 | **Data** | **Descrição** | **Versao** |
 | :------: | :-----------: | :-----------: |
-| 19/09/17 | Inicio do Documento | 1.0 |
-| 24/09/17 | Complemento e ajustes | 1.1 |
+| 19/09/17 | Inicio do Documento | [1.0](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso) |
+| 24/09/17 | Complemento e ajustes | [2.0](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso-V2) |
 
 # Caso de Uso do WhatsApp em Geral
 ![](https://i.imgur.com/SdUn2LW.jpg)
