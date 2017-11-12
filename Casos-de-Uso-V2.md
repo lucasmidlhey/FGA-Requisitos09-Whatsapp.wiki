@@ -11,7 +11,7 @@
 ![](https://i.imgur.com/8R3Nz03.jpg)
 
 ## [Alterar Papel de Parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Alterar-Papel-de-Parede-v2)
-![]()
+![](https://i.imgur.com/RFko1DO.jpg)
 
 ## [Enviar Contato da Agenda](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Enviar-Contato-da-Agenda-v2)
 ![](https://i.imgur.com/GpbxBAB.jpg)
