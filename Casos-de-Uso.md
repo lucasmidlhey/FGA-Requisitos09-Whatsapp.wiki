@@ -43,7 +43,7 @@
 ![Inserir Áudio](https://i.imgur.com/uleY1GG.jpg)
 
 ## Rafael Bragança
-### [Alterar Papel de Parede]
+### [Alterar Papel de Parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Alterar-papel-de-parede)
 ![Alterar Papel de Parede](https://i.imgur.com/2RHGIw9.jpg)
 
 ### [Criar Novo Grupo]
