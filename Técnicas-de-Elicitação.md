@@ -1,3 +1,9 @@
+## Versionamento
+| **Data** | **Descrição** | **Versao** |
+| :------: | :-----------: | :-----------: |
+| 28/08/17 | Inicio do Documento | 1.0 |
+| 29/08/17 | Definição de atores | 1.1 |
+
 # Planejamento da estratégia
 
 Brainstorming, introspecção e observação participativa
