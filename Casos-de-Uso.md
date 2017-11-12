@@ -1,3 +1,9 @@
+## Versionamento
+| **Data** | **Descrição** | **Versao** |
+| :------: | :-----------: | :-----------: |
+| 18/09/17 | Inicio do Documento | 1.0 |
+| 24/09/17 | Complemento e ajustes | 1.1 |
+
 # Caso de Uso do WhatsApp em Geral
 ![](https://i.imgur.com/SdUn2LW.jpg)
 
