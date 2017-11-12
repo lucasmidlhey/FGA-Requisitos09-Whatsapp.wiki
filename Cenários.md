@@ -19,23 +19,22 @@
 | [C07](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007) | Fazer ligação |
 | [C08](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-008) | Adicionar anexo |
 | [C09](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-009) | Compartilhar áuido |
-| [C10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-010) | Compartilhar Contato Agenda |
-| [C11](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cenários#cen%C3%A1rio-011) | Compartilhar Documento |
-| [C12](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-012) | Compartilhar arquivo da galeria |
-| [C13](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-013) | Compartilhar localização |
-| [C14](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-014) | Compartilhar contato da agenda |
-| [C15](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-015) | Abrir Camera |
-| [C16](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-016) | Editar Imagem |
-| [C17](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-017) | Editar Video |
-| [C18](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-018) | Ativar WhatsApp Web |
-| [C19](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-019) | Compartilhar Status Temporário |
-| [C20](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-020) | Digitar status |
-| [C21](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-021) | Criar novo grupo |
-| [C22](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-022) | Alterar papel de parede |
-| [C23](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-023) | Fazer nova transmissão |
-| [C24](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024) | Modificar configuração |
-| [C25](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-025) | Configurar perfil |
-| [C26](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-026) | Configurar conta |
+| [C10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cenários#cen%C3%A1rio-011) | Compartilhar Documento |
+| [C11](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-012) | Compartilhar arquivo da galeria |
+| [C12](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-013) | Compartilhar localização |
+| [C13](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-014) | Compartilhar contato da agenda |
+| [C14](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-015) | Abrir Camera |
+| [C15](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-016) | Editar Imagem |
+| [C16](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-017) | Editar Video |
+| [C17](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-018) | Ativar WhatsApp Web |
+| [C18](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-019) | Compartilhar Status Temporário |
+| [C19](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-020) | Digitar status |
+| [C20](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-021) | Criar novo grupo |
+| [C21](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-022) | Alterar papel de parede |
+| [C22](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-023) | Fazer nova transmissão |
+| [C23](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024) | Modificar configuração |
+| [C24](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-025) | Configurar perfil |
+| [C25](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-026) | Configurar conta |
 
 ## Cenário 001
 
@@ -456,51 +455,7 @@ Exceção:
 * Usuário2 não responder mensagem
 
 
-
 ## Cenário 010
-**Título:** 	Compartilhar Contato Agenda
-
-**Objetivo:** 	Descrever a forma de se enviar um contato pelo WhatsApp
-
-**Contexto:** 
-* **Situação** - Usuário1 deseja enviar contato da sua agenda para Usuário2
-* **Pré-condição** - Possuir celular, aplicação, internet, contato do Usuário2 na aplicação, contatos na agenda para ser anexado
-
-**Atores:** 	Usuário1 (emissor) e Usuário2 (receptor)
-
-**Recursos:**
-* Internet
-* Smartphone
-* Aplicação instalada
-* Contato do Receptor
-* Agenda de contatos
-
-
-**Episódios:**
-
-**1**. Usuário1 está na área na conversa com o Usuário2
-
-**2**. Usuário1 seleciona a funcionalidade anexo, opção contato agenda
-
-**3**. Usuário1 tem acesso a sua agenda
-
-**4**. Usuário1 escolhe e envia o contato para o Usuário2
-
-**5**. Usuário1 aguarda resposta do Usuário2
-		
-**Restrição:**
-* Possuir internet.
-* Possuir aplicação instalada
-* Possuir contatos na agenda
-
-**Exceção:**
-* Interrupção do fornecimento de Internet
-* Não possuir contato na agenda
-* Usuário1 desistir de enviar contato para o Usuário2
-* Usuário2 não responder a mensagem
-
-
-## Cenário 011
 **Título:** Compartilhar Documento	
 
 **Objetivo:** Descrever como funcionará o envio de documentos	
@@ -515,7 +470,6 @@ Exceção:
 * Aplicação instalada
 * Documentos 
 * Contato do Receptor
-
 
 
 **Episódios:**
@@ -541,7 +495,7 @@ Exceção:
 * Usuário1 desistir de enviar documentos para o Usuário2
 * Usuário2 não responder a mensagem
 
-## Cenário 012
+## Cenário 011
 **Título:** Compartilhar Arquivos da Galeria
 
 **Objetivo:** Descrever a forma de compartilhar imagens e vídeos da galeria do dispositivo	
@@ -589,7 +543,7 @@ Exceção:
 * Não possuir as imagens ou vídeos para anexar na mensagem
 * Usuário desistir de enviar imagens ou vídeos para o Usuário2
 
-## Cenário 013
+## Cenário 012
 **Título:** Compartilhar Localização
 
 **Objetivo:** Descrever a forma de se enviar a localização em uma conversa
@@ -637,7 +591,7 @@ Exceção:
 * Usuário1 desistir de enviar sua localização para o Usuário2
 * Usuário2 não responder a mensagem
 
-## Cenário 014
+## Cenário 013
 
 **Título:** Compartilhar Contato Agenda
 
@@ -683,9 +637,9 @@ Exceção:
 * Interrupção do fornecimento de Internet
 * Não possuir contato na agenda
 * Usuário1 desistir de enviar contato para o Usuário2
-* Usuário2 não responder mesagem
+* Usuário2 não responder a mensagem
 
-## Cenário 015
+## Cenário 014
 
 **Título:** Abrir Câmera
 
@@ -734,7 +688,7 @@ Exceção:
 * Câmera do dispositivo não estiver funcionando
 * Usuário desistir de capturar e enviar imagem ou vídeos para compartilhar
 
-## Cenário 016
+## Cenário 015
 
 **Título:** Editar imagem	
 
@@ -783,7 +737,7 @@ Exceção:
 * Interrupção do fornecimento de Internet
 * Usuário desistir de editar a imagem
 
-## Cenário 017
+## Cenário 016
 
 **Título:** Editar vídeo
 
@@ -835,7 +789,7 @@ Exceção:
 * Interrupção do fornecimento de Internet
 * Usuário desistir de editar vídeo
 
-## Cenário 018
+## Cenário 017
 
 **Título:** Ativar WhatsApp Web
 
@@ -882,7 +836,7 @@ Exceção:
 * Interrupção caso outro computador conectado
 * Usuário desistir de ativar o WhatsApp
 
-## Cenário 019
+## Cenário 018
 
 **Título:** Compartilhar Status Temporário
 
@@ -921,7 +875,7 @@ Exceção:
 * Interrupção do fornecimento de Internet
 * Usuário desistir de compartilhar status temporário
 
-## Cenário 020
+## Cenário 019
 
 **Título:** Digitar Status
 
@@ -965,7 +919,7 @@ Exceção:
 * Interrupção do fornecimento de Internet
 * Usuário desistir de compartilhar status temporário escrito
 
-## Cenário 021
+## Cenário 020
 
 **Título:** Criar novo grupo
 
@@ -1012,7 +966,7 @@ Exceção:
 * Interrupção do fornecimento de Internet
 * Usuário desistir da criação do grupo
 
-## Cenário 022
+## Cenário 021
 
 **Título:** Alterar papel de parede
 
@@ -1065,7 +1019,7 @@ Exceção:
 * Usuário desistir de alterar papel de parede
 
 
-## Cenário 023
+## Cenário 022
 
 **Título:** Fazer nova transmissão
 
@@ -1115,7 +1069,7 @@ Exceção:
 * Interrupção do fornecimento de Internet
 * Usuário desistir de fazer a transmissão
 
-## Cenário 024
+## Cenário 023
 
 **Título:** Modificar configuração
 
@@ -1162,7 +1116,7 @@ Exceção:
 * Interrupção do fornecimento de Internet
 * Usuário desistir de fazer alguma configuração
 
-## Cenário 025
+## Cenário 024
 
 **Título:** 	Configurar perfil
 
@@ -1210,7 +1164,7 @@ Exceção:
 * Interrupção do fornecimento de Internet
 * Usuário desistir de fazer alguma configuração
 
-## Cenário 026
+## Cenário 025
 
 **Título:** 	Configurar conta
 
