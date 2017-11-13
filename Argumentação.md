@@ -50,6 +50,18 @@ C4(P1,C3(p3,p4))  **Contra argumento  contra o conflito C3**
 
 *  **I(px)** a plataforma do Whatsapp já possui uma aceitação do mercado muito grande contando com grande número de usuários (a favor da primeiro argumentação)
 
+-----------------------------------------------------------------------------------------------------------------------
+
+* **I(p5)**  O desenvolvimento novas formas de segurança afim de garantir uma maior preservação do usuário em relação ao perigo virtual.
+|C5(i(p5),i(p4)) contra argumentação
+|C6(i(p5),i(p2)) contra argumentação
+|T2(i(p5),i(p1)) argumentação
+
+* **P(i(p3),i(p5))**  priorização do i(p3) em relação ao i(p5)
+C7(P1,C2(p3,p2)) Contra argumentação
+C8(P1,C4(p3,p4)) Contra argumentação
+
+
 
 ## Argumentação Controle Parental
 
@@ -77,16 +89,6 @@ Contra argumento C2(i6,I1)
 
 
 
------------------------------------------------------------------------------------------------------------------------
-
-* **I(p5)**  O desenvolvimento novas formas de segurança afim de garantir uma maior preservação do usuário em relação ao perigo virtual.
-|C5(i(p5),i(p4)) contra argumentação
-|C6(i(p5),i(p2)) contra argumentação
-|T2(i(p5),i(p1)) argumentação
-
-* **P(i(p3),i(p5))**  priorização do i(p3) em relação ao i(p5)
-C7(P1,C2(p3,p2)) Contra argumentação
-C8(P1,C4(p3,p4)) Contra argumentação
 
 
 
