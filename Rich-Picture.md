@@ -11,7 +11,7 @@
 | :------: | :-----------: |
 | [RP01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#anna-thais) | Anna Thais |
 | [RP02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#clinton-hudson) | Clinton Hudson |
-| [RP03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#daniel-boroni) | Daniel Boroni |
+| [RP03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#daniel-barboni) | Daniel Barboni |
 | [RP04](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#jo%C3%A3o-saliba) | João Saliba |
 | [RP05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#lucas-midlhey) | Lucas Midlhey |
 | [RP06](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rafael-bragan%C3%A7a) | Rafael Bragança |
