@@ -10,6 +10,19 @@
 | [01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#caso-de-uso-do-whatsapp-em-geral) | Caso de Uso Geral |
 | [02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#adicionar-arquivo-da-galeria) | Adicionar Arquivo da Galeria |
 | [03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#fazer-video-chamada) | Fazer Vídeo Chamada |
+| [04](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#gravar-e-enviar-audio) | Gravar e Enviar Áudio |
+| [05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#abrir-contatos) | Abrir Contatos |
+| [06](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#abrir-conversa) | Abrir Conversa |
+| [07](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#abrir-camera) | Abrir Câmera |
+| [08](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#inserir-localizacao) | Inserir Localização |
+| [09](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#adicionar-anexo) | Adicionar Anexo |
+| [10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#enviar-contato-da-agenda) | Enviar Contato da Agenda |
+| [11](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#abrir-whatsapp-web) | Abrir Whatsapp Web |
+| [12](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#enviar-mensagem) | Enviar Mensagem |
+| [13](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#inserir-audio) | Inseir Áudio |
+| [14](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#alterar-papel-de-parede) | Alterar Papel de Parede |
+| [15](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#criar-novo-grupo) | Criar Novo Grupo |
+
 
 # Caso de Uso do WhatsApp em Geral
 ![](https://i.imgur.com/SdUn2LW.jpg)
