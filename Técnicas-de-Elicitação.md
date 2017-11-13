@@ -88,5 +88,5 @@ Documentos: Pesquisa na internet</p>
 
 # Prototipação
 
-### A funcionalidade de controle parental não existe no whatsapp, e por surgiu através de um brainstorming realizado pela equipe. Abaixo temos um protótipo de como essa funcionalidade poderia ser implementada.
+A funcionalidade de controle parental não existe no whatsapp, e por surgiu através de um brainstorming realizado pela equipe. Abaixo temos um protótipo de como essa funcionalidade poderia ser implementada.
 ![prototipo](https://i.imgur.com/TSBT3nJ.png)
