@@ -388,7 +388,7 @@ Exceção:
 
 **5**. Usuário1 escolhe [COMPARTILHAR ÁUDIO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-009)
 
-**6**. Usuário1 escolhe COMPARTILHAR CONTATO AGENDA
+**6**. Usuário1 escolhe [COMPARTILHAR CONTATO AGENDA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-013)
 
 **7**. Usuário1 escolhe [COMPARTILHAR ARQUIVOS DA GALERIA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-011)
 
