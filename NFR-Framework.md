@@ -7,9 +7,9 @@
 ## Sumário
 | **Nº** | **Descrição** |
 | :------: | :-----------: |
-| 01 | Requisitos do Modelo |
-| 02 | Primeira Versão NFR |
-| 03 | Versão Final NFR |
+| [01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/NFR-Framework#requisitos-do-modelo) | Requisitos do Modelo |
+| [02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/NFR-Framework#primeira-vers%C3%A3o-nfr) | Primeira Versão NFR |
+| [03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/NFR-Framework#vers%C3%A3o-final-nfr) | Versão Final NFR |
 
 
 ### Requisitos do Modelo
