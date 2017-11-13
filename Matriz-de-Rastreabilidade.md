@@ -41,7 +41,7 @@
 | Editar configurações de privacidade | [C23](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-023) | - | x | [PB](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Backlogs#backlog-subatividades---v20) | - | - |  
 | Criar Grupo | [C20](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-020) | [L16](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo) | - | [PB](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Backlogs#backlog-subatividades---v20) | x | - |  
 | Alterar ícone do grupo | - | - | - | [PB](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Backlogs#backlog-subatividades---v20) | x | - |  
-| Remover usuário do grupo | - | x | x | [PB](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Backlogs#backlog-subatividades---v20) | x | x |  
+| Remover usuário do grupo | - | - | x | [PB](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Backlogs#backlog-subatividades---v20) | x | x |  
 | Adicionar usuário ao grupo | - | - | - | [PB](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Backlogs#backlog-subatividades---v20) | x | - |  
 | Excluir grupo | - | - | - | [PB](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Backlogs#backlog-subatividades---v20) | x | x |  
 | Gravar e enviar áudio | [C06](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-006) | - | - | [PB](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Backlogs#backlog-subatividades---v20) | x | x | 
