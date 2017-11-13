@@ -58,7 +58,7 @@
 	
 **1**. Usuário abre o WhatsApp no seu Smartphone
 
-**2**. Usuário escolhe ENVIAR MENSAGEM
+**2**. Usuário escolhe [ENVIAR MENSAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002)
 
 **3**. Usuário escolhe FAZER VÍDEO-CHAMADA
 
