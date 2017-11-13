@@ -84,4 +84,4 @@
 | Pesquisar por palavras-chave | - | - | x |  
 | Realizar chamada | x | - | x | 
 | Realizar vídeo-chamada | x | - | x |  
-| Apagar mensagem enviada |  |  |  | 
+| Apagar mensagem enviada | - | - | x | 
