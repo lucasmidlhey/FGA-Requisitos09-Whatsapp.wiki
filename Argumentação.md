@@ -85,10 +85,36 @@ Contra argumento C2(i6,I1)
 *  **P2(p1,p6)** por voto entre a equipe ficou decido a criação do controle parental sendo como mais uma função do “WhatsApp” pois assim agregaria mais valor ao mesmo.
 *  **C4(P2,C3(p6,p1))**  Conflito surgido da preferencia 2, com intuito de anular o contra argumento C3
 
+---------------------------------------------------------------------------------------------------------------------------
+## Visualização de Mensagem
+
+![](https://i.imgur.com/bPucZRH.jpg)
+
+Dicionário da Argumentação
+* **i(p1)** - Aplicação de ferramenta que permita deixar o usuário visualizar quando que foi
+lida sua mensagem;
+* **i(p2)** - Podemos dessa mesma forma, listar em grupos as pessoas que visualizaram
+sua mensagem;
+* **I1(i(p1), i(p2))** - Argumentação de concordância entre p1 e p2;
+* **i(p3)** - Isso vai contra a privacidade individual, o usuário pode não desejar que
+identifiquem o horário da sua resposta;
+* **C1(i(p1), i(p3))** - Conflito de ideias entre p1 e p3.
+* **i(p4)** - Pode ser que tenha tido alguma “treta” entre os usuários e um deles resolve
+ignorar o outro, mas aí percebe que não é certo e depois de um tempo resolve
+responder, porém o outro já identificou que sua mensagem já foi lida e ignorada
+(dependendo se o tempo foi muito longo), o que causará um desentendimento mais
+crítico entre ambos. Claro, isso de um ponto de vista enquanto usuário.
+* **I2(i(p3), i(p4))** - Argumentação de concordância entre A3 e A4;
+* **P1(i(p1), i(p2))** - Temos o P1 como preferência, visto que chegado a um acordo, temos
+que, será implementado junto a esta ferramenta uma função de privacidade, em que o
+usuário poderá deixar suas mensagens apenas como enviadas, sem serem dadas
+como lidas, porém o mesmo também deixará de ver a leitura das mensagens dos seus
+contatos.
+* **C2(P1, C1(i(p1), i(p3)))** – A preferência conflita diretamente com o conflito gerado ente
+i(p1) e i(p3).
 
 
-
-
+**
 
 
 
