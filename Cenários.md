@@ -18,7 +18,7 @@
 | [C06](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-006) | Gravar e enviar áudio |
 | [C07](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007) | Fazer ligação |
 | [C08](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-008) | Adicionar anexo |
-| [C09](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-009) | Compartilhar áuido |
+| [C09](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-009) | Compartilhar áudio |
 | [C10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cenários#cen%C3%A1rio-010) | Compartilhar Documento |
 | [C11](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-011) | Compartilhar arquivo da galeria |
 | [C12](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-012) | Compartilhar localização |
@@ -386,7 +386,7 @@ Exceção:
 
 **4**. Usuário1 escolhe COMPARTILHAR LOCALIZAÇÃO
 
-**5**. Usuário1 escolhe COMPARTILHAR ÁUDIO
+**5**. Usuário1 escolhe [COMPARTILHAR ÁUDIO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-009)
 
 **6**. Usuário1 escolhe COMPARTILHAR CONTATO AGENDA
 
