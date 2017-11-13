@@ -1,4 +1,4 @@
-# Rich Pictures Individuais v1
+# Rich Pictures Individuais
 ## Versionamento
 | **Data** | **Descrição** | **Versao** |
 | :------: | :-----------: | :-----------: |
@@ -41,5 +41,5 @@
 # Rich Picture Conjunto
 <a href="http://pt-br.tinypic.com?ref=20gcuf5" target="_blank"><img src="http://i65.tinypic.com/20gcuf5.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
-## Rich Picture Final
+# Rich Picture Final
 ![](https://i.imgur.com/27rdXJi.jpg)
