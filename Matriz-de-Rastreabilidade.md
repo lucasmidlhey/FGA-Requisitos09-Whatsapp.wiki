@@ -2,8 +2,8 @@
 | **Data** | **Descrição** | **Versao** |
 | :------: | :-----------: | :-----------: |
 | 02/11/17 | Inicio da Matriz | 1.0 |
-| 04/11/17 | Forward-From adicionado | 2.0 |
-| 09/11/17 |  Backward-From adicionado | 1.1 |
+| 04/11/17 | Forward-From adicionado | 1.1 |
+| 09/11/17 |  Backward-From adicionado | 1.2 |
 
 ## Sumário 
 | **ID** | **Nome** |
