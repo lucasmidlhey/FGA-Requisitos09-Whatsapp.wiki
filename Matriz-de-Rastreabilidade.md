@@ -38,7 +38,7 @@
 | Editar status | [C19](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-019) | - | - | x | x | - |  
 | Alterar papel de parede | - | [L22](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#papel-de-parede) | - | x | - | - |  
 | Alterar número de telefone | [C25](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-025) | - | - | - | - | - |  
-| Editar configurações de privacidade | [C23](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-023) | x | x | x | - | - |  
+| Editar configurações de privacidade | [C23](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-023) | - | x | x | - | - |  
 | Criar Grupo | [C20](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-020) | [L16](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo) | - | x | x | - |  
 | Alterar ícone do grupo | - | - | - | x | x | - |  
 | Remover usuário do grupo | - | x | x | x | x | x |  
