@@ -108,7 +108,7 @@
 
 **2**. Usuário1 pega o celular e abre a aplicação
 
-**3**. Se houver conversa entre os usuários, então ABRIR CONVERSAS
+**3**. Se houver conversa entre os usuários, então [ABRIR CONVERSAS](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-003)
 
 **4**. Se não, ABRIR CONTATOS
 
