@@ -47,7 +47,7 @@
 | Gravar e enviar áudio | [C06](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-006) | - | - | x | x | x | 
 | Pesquisar por palavras-chave | - | - | - | x | - | - |  
 | Realizar chamada | [C07](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007) | x | x | x | - | - |  
-| Realizar vídeo-chamada | [C05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005) | [L30}(https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#v%C3%ADdeo-chamada) | - | x | - | - |  
+| Realizar vídeo-chamada | [C05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005) | [L30](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#v%C3%ADdeo-chamada) | - | x | - | - |  
 | Apagar mensagem enviada | - | x | - | x | x | x |  
 | Localização tempo real | - | x | x | x | x | x |   
 
