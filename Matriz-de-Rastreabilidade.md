@@ -26,7 +26,7 @@
 | Gerenciar grupo | - | [L16](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo) | x | x | x | - |
 | Inserir recado | - | [L3](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#inserir-recado) | - | x | x | x |  
 | Inserir status temporário | [C18](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-018) | [L26](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#status-tempor%C3%A1rio) | - | x | - | - |  
-| Enviar mensagens de texto | [C02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002) | x | - | x | x | - |  
+| Enviar mensagens de texto | [C02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002) | - | - | x | x | - |  
 | Enviar imagem, vídeo, áudio | [C11](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-011) | [L17](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem)  [L29](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#v%C3%ADdeo)  [L05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) | x | x | x | x |  
 | Enviar emojis | - | [L11](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#emoji) | x | x | x | x |  
 | Enviar contato | [C13](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-013) | [L08](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) | - | x | x | - |  
