@@ -153,7 +153,7 @@ Exceção:
 
 **2**. Usuário1 escolhe [ENVIAR MENSAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002)
 
-**3**. Usuário1 escolhe ADICIONAR ANEXO
+**3**. Usuário1 escolhe [ADICIONAR ANEXO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-008)
 
 **4**. Usuário1 escolhe [GRAVAR E ENVIAR ÁUDIO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-006)
 
@@ -201,7 +201,7 @@ Exceção:
 
 **4**. Usuário escolhe [ENVIAR MENSAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002)
 
-**5**. Usuário escolhe ADICIONAR ANEXO
+**5**. Usuário escolhe [ADICIONAR ANEXO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-008)
 
 **6**. Usuário escolhe [GRAVAR E ENVIAR ÁUDIO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-006)
 
@@ -1052,7 +1052,7 @@ Exceção:
 
 **6**. Usuário escolhe [ENVIAR MENSAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002)
 
-**7**. Usuário escolhe ADICIONAR ANEXO
+**7**. Usuário escolhe [ADICIONAR ANEXO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-008)
 
 **8**. Usuário escolhe [GRAVAR E ENVIAR ÁUDIO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-006)
 
