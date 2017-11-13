@@ -4,9 +4,15 @@
 | 12/10/17 | Inicio do Documento | 1.0 |
 | 10/11/17 | Correção de pontos chaves | 2.0 |
 
-## NFR Framework
+## Sumário
+| **Nº** | **Descrição** |
+| :------: | :-----------: |
+| 01 | Requisitos do Modelo |
+| 02 | Primeira Versão NFR |
+| 03 | Versão Final NFR |
 
-### O modelo exige que tenha:
+
+### Requisitos do Modelo
 
 * NFR softgoal
 
@@ -58,4 +64,10 @@
 
   * Conflict
 
+### Primeira versão NFR
 
+![](http://i64.tinypic.com/2yud8w2.jpg)
+
+### Versão Final NFR
+
+![](http://i66.tinypic.com/2iliw7r.jpg)
