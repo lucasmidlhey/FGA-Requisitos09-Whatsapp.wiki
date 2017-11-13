@@ -110,7 +110,7 @@
 
 **3**. Se houver conversa entre os usuários, então [ABRIR CONVERSAS](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-003)
 
-**4**. Se não, ABRIR CONTATOS
+**4**. Se não, [ABRIR CONTATOS](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-004)
 
 **5**. Usuário1 envia mensagem para o Usuário2
 
