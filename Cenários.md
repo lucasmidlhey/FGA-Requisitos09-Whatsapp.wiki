@@ -70,7 +70,7 @@
 
 **7**. Usuário escolhe [FAZER NOVA TRANSMISSÃO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-022)
 
-**8**. Usuário escolhe FAZER CONFIGURAÇÕES
+**8**. Usuário escolhe [MODIFICAR CONFIGURAÇÕES](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-023)
 
 
 **Restrição:**	
