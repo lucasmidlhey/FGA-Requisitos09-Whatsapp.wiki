@@ -27,7 +27,7 @@
 | Inserir recado | - | - | - | x | x | x |  
 | Inserir status temporário | [C18](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-018) | x | - | x | - | - |  
 | Enviar mensagens de texto | [C02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002) | x | - | x | x | - |  
-| Enviar imagem, vídeo, áudio | x | - | x | x | x | x |  
+| Enviar imagem, vídeo, áudio | [C11](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-011) | - | x | x | x | x |  
 | Enviar emojis | x | x | x | x | x | x |  
 | Enviar contato | x | x | - | x | x | - |  
 | Enviar documento | [C10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-010) | x | x | x | x | - |  
@@ -39,15 +39,15 @@
 | Alterar papel de parede | - | - | - | x | - | - |  
 | Alterar número de telefone | x | - | - | - | - | - |  
 | Editar configurações de privacidade | x | x | x | x | - | - |  
-| Criar Grupo | - | - | - | x | x | - |  
+| Criar Grupo | [C20](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-020) | - | - | x | x | - |  
 | Alterar ícone do grupo | - | - | - | x | x | - |  
 | Remover usuário do grupo | x | x | x | x | x | x |  
 | Adicionar usuário ao grupo | - | - | - | x | x | - |  
 | Excluir grupo | - | - | - | x | x | x |  
-| Gravar e enviar áudio | - | - | - | x | x | x | 
+| Gravar e enviar áudio | [C06](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-006) | - | - | x | x | x | 
 | Pesquisar por palavras-chave | - | - | - | x | - | - |  
-| Realizar chamada | x | x | x | x | - | - |  
-| Realizar vídeo-chamada | - | - | - | x | - | - |  
+| Realizar chamada | [C07](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007) | x | x | x | - | - |  
+| Realizar vídeo-chamada | [C05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005) | - | - | x | - | - |  
 | Apagar mensagem enviada | x | x | - | x | x | x |  
 | Localização tempo real | x | x | x | x | x | x |   
 
