@@ -14,7 +14,8 @@
 ## Sumário Versão 1.1
 | **ID** | **Nome** |
 | :------: | :-----------: |
-| [SD01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#modelo-de-depend%C3%AAncia-estrat%C3%A9gia-v11) | Modelo de Dependência Estratégia |
+| [SD01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#modelo-de-depend%C3%AAncia-estrat%C3%A9gia-v11) | Modelo de Dependência Estratégia  |
+| [SD02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#modelo-de-depend%C3%AAncia-estrat%C3%A9gia-v11) | Modelo de Dependência Estratégia 2 |
 | [SR01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#1-enviar-mensagem) | Enviar Mensagem |
 | [SR02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#2-chamada) | Chamada |
 | [SR03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#3-criar-grupo) | Criar Grupo |
@@ -33,6 +34,10 @@
 ## Modelo de Dependência Estratégia v.1.1
 
 ![](http://i65.tinypic.com/2drwc4n.png)
+
+## Modelo de Dependência Estratégica v.1.2
+
+![]( http://i67.tinypic.com/ji28b5.png)
 
 ## Modelo de Lógica de Estratégia v.1.1
 
