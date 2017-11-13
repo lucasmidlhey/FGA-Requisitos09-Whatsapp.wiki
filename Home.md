@@ -1,6 +1,8 @@
 
 Repositório destinado à disciplina de 'requisitos de software' da Universidade de Brasília. Os documentos contidos aqui foram desenvolvidos por alunos de graduação com o intuito de colocar em prática os conhecimentos obtidos em sala de aula. O aplicativo whatsapp foi o objeto de estudo.
 
+Drive referente ao grupo: https://drive.google.com/drive/folders/0B7DYV_1hhaV7dDNSM1NTWWtZWjg?usp=sharing
+
 # WhatsApp - Grupo 09
 
 | **Nome** | **Matrícula** | **Github** |
