@@ -672,7 +672,7 @@ Exceção:
 
 **5**. Se Usuário desejar alterar imagem antes de compartilhar, então [EDITAR IMAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-015)
 
-**6**. Se Usuário desejar alterar vídeo antes de compartilhar, então [EDITAR VÍDEO]
+**6**. Se Usuário desejar alterar vídeo antes de compartilhar, então [EDITAR VÍDEO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-016)
 
 **7**. Usuário compartilha imagem ou vídeo
 		
