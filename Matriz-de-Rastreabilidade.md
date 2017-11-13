@@ -19,7 +19,7 @@
 
 | **Requisito** |  **Cenário** | **Lexico** | **Caso de Uso** | **Product Backlog** | **I*** | **NFR** |
 | :------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
-| Conversar com outros contatos | ![C02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002) | - | x | x | x | x |
+| Conversar com outros contatos | [C02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002) | - | x | x | x | x |
 | Configurar perfil | x | x | x | x | - | x |
 | Enviar Mensagem Coletiva(lista de transmissão) | x | x | x | x | - | - |
 | Gerenciar conta | x | - | x | x | x |  |  |
