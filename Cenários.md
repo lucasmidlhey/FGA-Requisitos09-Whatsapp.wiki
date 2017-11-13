@@ -524,7 +524,7 @@ Exceção:
 
 **3**. Usuário escolhe imagem ou vídeo
 
-**4**. Se Usuário desejar modificar imagem, então EDITAR IMAGEM
+**4**. Se Usuário desejar modificar imagem, então [EDITAR IMAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-015)
 
 **5**. Se Usuário desejar modificar vídeo, então EDITAR VÍDEO 
 
@@ -670,7 +670,7 @@ Exceção:
 
 **4**. Usuário captura a imagem ou o vídeo
 
-**5**. Se Usuário desejar alterar imagem antes de compartilhar, então EDITAR IMAGEM
+**5**. Se Usuário desejar alterar imagem antes de compartilhar, então [EDITAR IMAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-015)
 
 **6**. Se Usuário desejar alterar vídeo antes de compartilhar, então EDITAR VÍDEO
 
