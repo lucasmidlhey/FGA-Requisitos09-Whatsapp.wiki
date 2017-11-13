@@ -30,7 +30,7 @@ Documentos: Pesquisa na internet</p>
 
 # Questionário
 
-À partir dessa técnica, pudemos retirar alguns dados relevantes para um melhor entendimento do público da aplicação e visualizar com mais clareza os requisitos "mais importantes".
+<p align="justify">À partir dessa técnica, pudemos retirar alguns dados relevantes para um melhor entendimento do público da aplicação e visualizar com mais clareza os requisitos "mais importantes".
 
 ### Questionário aplicado aos usuários.
 ![Q1](https://i.imgur.com/1WZsuNh.png)
@@ -88,5 +88,5 @@ Documentos: Pesquisa na internet</p>
 
 # Prototipação
 
-A funcionalidade de controle parental não existe no whatsapp, e por surgiu através de um brainstorming realizado pela equipe. Abaixo temos um protótipo de como essa funcionalidade poderia ser implementada.
+<p align="justify">A funcionalidade de controle parental não existe no whatsapp, e por surgiu através de um brainstorming realizado pela equipe. Abaixo temos um protótipo de como essa funcionalidade poderia ser implementada.
 ![prototipo](https://i.imgur.com/TSBT3nJ.png)
