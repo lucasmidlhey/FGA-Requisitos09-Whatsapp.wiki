@@ -390,7 +390,7 @@ Exceção:
 
 **6**. Usuário1 escolhe COMPARTILHAR CONTATO AGENDA
 
-**7**. Usuário1 escolhe COMPARTILHAR ARQUIVOS DA GALERIA
+**7**. Usuário1 escolhe [COMPARTILHAR ARQUIVOS DA GALERIA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-011)
 
 **8**. Usuário1 escolhe ABRIR CAMERA
 
@@ -860,7 +860,7 @@ Exceção:
 
 **1**. Usuário está na área de status
 
-**2**. Se Usuário clicar no ícone da câmera, então ABRIR C MERA ou COMPARTILHAR ARQUIVOS DA GALERIA
+**2**. Se Usuário clicar no ícone da câmera, então ABRIR C MERA ou [COMPARTILHAR ARQUIVOS DA GALERIA]
 
 **3**. Se Usuário clicar no ícone do lápis, então DIGITAR STATUS**4**. 
 
@@ -1142,7 +1142,7 @@ Exceção:
 
 **3**. Usuário clica na imagem de perfil
 
-**4**. Se Usuário desejar alterar imagem, então clicar ABRIR CÂMERA ou COMPARTILHAR ARQUIVOS DA GALERIA
+**4**. Se Usuário desejar alterar imagem, então clicar ABRIR CÂMERA ou [COMPARTILHAR ARQUIVOS DA GALERIA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-011)
 
 **5**. Se Usuário clicar em remover foto, então a foto será removida
 
