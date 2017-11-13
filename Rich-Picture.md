@@ -25,7 +25,7 @@
 ### Clinton Hudson
 <a href="http://pt-br.tinypic.com?ref=a5yqe" target="_blank"><img src="http://i68.tinypic.com/a5yqe.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
-### Daniel Boroni
+### Daniel Barboni
 <a href="http://pt-br.tinypic.com?ref=igez2s" target="_blank"><img src="http://i65.tinypic.com/igez2s.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 ### João Saliba
