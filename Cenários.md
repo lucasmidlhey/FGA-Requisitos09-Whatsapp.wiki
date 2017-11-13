@@ -860,7 +860,7 @@ Exceção:
 
 **1**. Usuário está na área de status
 
-**2**. Se Usuário clicar no ícone da câmera, então ABRIR C MERA ou [COMPARTILHAR ARQUIVOS DA GALERIA]
+**2**. Se Usuário clicar no ícone da câmera, então ABRIR C MERA ou [COMPARTILHAR ARQUIVOS DA GALERIA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-011)
 
 **3**. Se Usuário clicar no ícone do lápis, então DIGITAR STATUS**4**. 
 
