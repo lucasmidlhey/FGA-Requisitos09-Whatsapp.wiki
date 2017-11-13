@@ -358,9 +358,9 @@ Exceção:
 
 
 ## Cenário 008
-**Título:** 	Adicionar Anexo
+**Título:** 	Adicionar [Anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo)
 
-**Objetivo:** 	Descrever a forma de se enviar anexos na conversa
+**Objetivo:** 	Descrever a forma de se enviar [anexos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo) na conversa
 
 **Contexto:**
 * **Situação** - Necessidade de enviar arquivos para outro usuário
@@ -380,7 +380,7 @@ Exceção:
 
 **1**. Usuário1 está na área na conversa com o Usuário2
 
-**2**. Usuário1 seleciona a funcionalidade anexo
+**2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo)
 
 **3**. Usuário1 escolhe [COMPARTILHAR DOCUMENTO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cenários#cen%C3%A1rio-010)
 
@@ -394,7 +394,7 @@ Exceção:
 
 **8**. Usuário1 escolhe [ABRIR CAMERA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-014)
 
-**9**. Usuário1 envia o anexo
+**9**. Usuário1 envia o [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo)
 
 **14**. Usuário1 aguarda resposta do Usuário2
 		
@@ -406,7 +406,7 @@ Exceção:
 **Exceção:**	
 * Interrupção do fornecimento de Internet
 * Não possuir arquivos para anexar
-* Usuário1 desiste de enviar anexo ao Usuário2
+* Usuário1 desiste de enviar [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo) ao Usuário2
 * Usuário2 não responder a mensagem
 
 
@@ -434,7 +434,7 @@ Exceção:
 
 **1**. Usuário1 está na área na conversa com o Usuário2
 
-**2**. Usuário1 seleciona a funcionalidade anexo, opção áudio
+**2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção áudio
 
 **3**. Usuário1 acessa os arquivos de áudios no celular
 
@@ -476,11 +476,11 @@ Exceção:
 
 **1**. Usuário1 está na área na conversa com o Usuário2
 
-**2**. Usuário1 seleciona a funcionalidade anexo, opção documento
+**2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção documento
 
 **3**. Usuário1 acessa o acervo de documentos em seu celular
 
-**4**. Usuário1 escolhe e envia o anexo para o Usuário2
+**4**. Usuário1 escolhe e envia o [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo) para o Usuário2
 
 **5**. Usuário1 aguarda resposta do Usuário2
 		
@@ -568,7 +568,7 @@ Exceção:
 
 **1**. Usuário1 está na área na conversa com o Usuário2
 
-**2**. Usuário1 seleciona a funcionalidade anexo, opção localização
+**2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção localização
 
 **3**. A aplicação abre o Google Maps
 
@@ -617,7 +617,7 @@ Exceção:
 
 **1**. Usuário1 está na área na conversa com o Usuário2
 
-**2**. Usuário1 seleciona a funcionalidade anexo, opção contato agenda
+**2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção contato agenda
 
 **3**. Usuário1 tem acesso a sua agenda
 
