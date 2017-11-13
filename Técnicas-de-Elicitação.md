@@ -33,10 +33,15 @@ Documentos: Pesquisa na internet</p>
 À partir dessa técnica, pudemos retirar alguns dados relevantes para um melhor entendimento do público da aplicação e visualizar com mais clareza os requisitos "mais importantes".
 
 ### Questionário aplicado aos usuários.
-![Questionário]()
+![Q1](https://i.imgur.com/1WZsuNh.png)
+![Q2](https://i.imgur.com/BtgkOPp.png)
+![Q3](https://i.imgur.com/01xFTVN.png)
+![Q4](https://i.imgur.com/SDTo824.png)
+![Q5](https://i.imgur.com/31fBCV5.png)
 
 ### Gráfico da faixa etária dos usuários participantes da pesquisa.
-![Idade dos Usuários](https://i.imgur.com/tf8XmRK.jpg)
+![Idade d
+os Usuários](https://i.imgur.com/tf8XmRK.jpg)
 
 ### Gráfico da importancia da funciolidade: WhatsappWeb, de acordo com a pesquisa.
 ![WhatsappWeb](https://i.imgur.com/ivKN06Q.jpg)
