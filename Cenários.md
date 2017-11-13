@@ -155,7 +155,7 @@ Exceção:
 
 **3**. Usuário1 escolhe ADICIONAR ANEXO
 
-**4**. Usuário1 escolhe GRAVAR E ENVIAR ÁUDIO
+**4**. Usuário1 escolhe [GRAVAR E ENVIAR ÁUDIO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-006)
 
 **5**. Usuário1 escolhe [FAZER VÍDEO-CHAMADA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005)
 
@@ -203,7 +203,7 @@ Exceção:
 
 **5**. Usuário escolhe ADICIONAR ANEXO
 
-**6**. Usuário escolhe GRAVAR E ENVIAR ÁUDIO
+**6**. Usuário escolhe [GRAVAR E ENVIAR ÁUDIO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-006)
 
 **7**. Usuário escolhe [FAZER VÍDEO-CHAMADA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005)
 
@@ -289,7 +289,7 @@ Exceção:
 
 **2**. Usuário1 deseja comunicar-se enviando mensagem de áudio
 
-**3**. Usuário1 faz uso da funcionalidade GRAVAR E ENVIAR ÁUDIO
+**3**. Usuário1 faz uso da funcionalidade gravar áudio
 
 **4**. Usuário1 pressiona o microfone na conversa e grava o áudio desejado
 
@@ -1054,7 +1054,7 @@ Exceção:
 
 **7**. Usuário escolhe ADICIONAR ANEXO
 
-**8**. Usuário escolhe GRAVAR E ENVIAR ÁUDIO
+**8**. Usuário escolhe [GRAVAR E ENVIAR ÁUDIO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-006)
 
 **9**. Usuário envia o que desejava
 		
