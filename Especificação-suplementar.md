@@ -131,7 +131,7 @@ Para cada regra de negócio associa-se uma tabela que define seus parâmetros, s
 
 Passados os detalhes da construção da tabela de regra de negócios, são elencados abaixo as regras de negócio associadas a aplicação Whatsapp:
 
-### 5.1 <Conexão com a Internet>
+### 5.1 Conexão com a Internet
 <table>
 <tr>
     <td class="tg-yw4l">Identificador </td>
@@ -157,7 +157,7 @@ Algumas funcionalidades estarão dispostas apenas para visualização, sem qualq
 </tr>
 </table>
 
-### 5.2 <Possuir numero válido para a utilização da aplicação>
+### 5.2 Possuir numero válido para a utilização da aplicação
 
 <table>
 <tr>
