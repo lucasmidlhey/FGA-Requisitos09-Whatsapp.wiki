@@ -55,23 +55,23 @@ C4(P1,C3(p3,p4))  **Contra argumento  contra o conflito C3**
 
 ![](https://i.imgur.com/JYsYtE0.jpg)
 
-*  **Argumentação, possível implementação nova funcionalidade 
-*  **CONTROLE PARENTAL - restrição de palavras apresentadas dentro do app
-*  **I(p1) criar uma nova funcionalidade para controle parental (desenvolvedor 1)
-*  **I(p2) seriam interessantes, como possuímos um bom número de usuários que não chegaram ainda a maior idade (desenvolvedor 2)
-*  **|T1(i(p2), i(p1)) relação de interferência entre as proposições dois e um
-*  **I(p3) isso também seria viável para controle dos pais, onde nessa função seriam listadas pessoas e quais palavras de baixo calão foram utilizadas (desenvolvedor 2)
-*  **|T2(i(p3), i(p1)) relação de interferência entre as proposições três e um
-*  **I(p4) mas isso não seriam de controle dos pais? (Desenvolvedor 3)
-*  **Conflito C1(i4, i3)
-*  **P1(p3,p4) Preferencia1 por voto a ideia do desenvolvedor 3(i(p4) foi deixada de lado e continuamos a dar preferência a argumentação 3
-*  **C2(P1,C1(p3,p4)) Conflito surgido da preferencia 1, com intuito de anular  o contra argumentando C1
-*  **I(p5) apesar de culturas como a dos canadenses onde os pais acompanham a vida virtual de seus filhos de perto, existem países como o Brasil onde esse tipo de atitude não é feita. (Desenvolvedor 1)
-*  **|T(i(p5), i(p3)) relação de interferência entres as proposições cinco e três
-*  **I6 não seriam mais viável deixar essa opção de lado e sim criar outro app que se integraria com o “What’s app” para fazer esse controle? (Desenvolvedor 4)
+*  Argumentação, possível implementação nova funcionalidade 
+*  **CONTROLE PARENTAL** - restrição de palavras apresentadas dentro do app
+*  **I(p1)** criar uma nova funcionalidade para controle parental (desenvolvedor 1)
+*  **I(p2)** seriam interessantes, como possuímos um bom número de usuários que não chegaram ainda a maior idade (desenvolvedor 2)
+*  **|T1(i(p2), i(p1))** relação de interferência entre as proposições dois e um
+*  **I(p3)** isso também seria viável para controle dos pais, onde nessa função seriam listadas pessoas e quais palavras de baixo calão foram utilizadas (desenvolvedor 2)
+*  **|T2(i(p3), i(p1))** relação de interferência entre as proposições três e um
+*  **I(p4)** mas isso não seriam de controle dos pais? (Desenvolvedor 3)
+*  **Conflito C1(i4, i3)**
+*  **P1(p3,p4)** Preferencia1 por voto a ideia do desenvolvedor 3(i(p4) foi deixada de lado e continuamos a dar preferência a argumentação 3
+*  **C2(P1,C1(p3,p4))** Conflito surgido da preferencia 1, com intuito de anular  o contra argumentando C1
+*  **I(p5)** apesar de culturas como a dos canadenses onde os pais acompanham a vida virtual de seus filhos de perto, existem países como o Brasil onde esse tipo de atitude não é feita. (Desenvolvedor 1)
+*  **|T(i(p5), i(p3))** relação de interferência entres as proposições cinco e três
+*  **I6** não seriam mais viável deixar essa opção de lado e sim criar outro app que se integraria com o “What’s app” para fazer esse controle? (Desenvolvedor 4)
 Contra argumento C2(i6,I1)
-*  **P2(p1,p6) por voto entre a equipe ficou decido a criação do controle parental sendo como mais uma função do “WhatsApp” pois assim agregaria mais valor ao mesmo.
-*  **C4(P2,C3(p6,p1))  Conflito surgido da preferencia 2, com intuito de anular o contra argumento C3
+*  **P2(p1,p6)** por voto entre a equipe ficou decido a criação do controle parental sendo como mais uma função do “WhatsApp” pois assim agregaria mais valor ao mesmo.
+*  **C4(P2,C3(p6,p1))**  Conflito surgido da preferencia 2, com intuito de anular o contra argumento C3
 
 
 
