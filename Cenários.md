@@ -66,7 +66,7 @@
 
 **5**. Usuário escolhe [COMPARTILHAR  STATUS TEMPORÁRIO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-018)
 
-**6**. Usuário escolhe CRIAR NOVO GRUPO
+**6**. Usuário escolhe [CRIAR NOVO GRUPO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-020)
 
 **7**. Usuário escolhe FAZER TRANSMISSÃO
 
@@ -862,7 +862,7 @@ Exceção:
 
 **2**. Se Usuário clicar no ícone da câmera, então [ABRIR CÂMERA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-014) ou [COMPARTILHAR ARQUIVOS DA GALERIA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-011)
 
-**3**. Se Usuário clicar no ícone do lápis, então [DIGITAR STATUS](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-019)**4**. 
+**3**. Se Usuário clicar no ícone do lápis, então [DIGITAR STATUS](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-019) 
 
 		
 **Restrição:**
