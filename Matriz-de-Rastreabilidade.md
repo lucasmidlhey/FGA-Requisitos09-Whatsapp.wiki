@@ -2,8 +2,8 @@
 | **Data** | **Descrição** | **Versao** |
 | :------: | :-----------: | :-----------: |
 | 02/11/17 | Inicio da Matriz | 1.0 |
-| 04/11/17 | Forward-From adicionado | 2.0 |
-| 09/11/17 |  Backward-From adicionado | 1.1 |
+| 04/11/17 | Forward-From adicionado | 1.1 |
+| 09/11/17 |  Backward-From adicionado | 1.2 |
 
 ## Sumário 
 | **ID** | **Nome** |
@@ -32,7 +32,7 @@
 | Enviar contato | [C13](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-013) | x | - | x | x | - |  
 | Enviar documento | [C10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-010) | x | x | x | x | - |  
 | Enviar localização | [C12](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-012) | x | x | x | x | - |  
-| Controle parental | - | [L34(https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#controle-parental) | x | x | x | - |  
+| Controle parental | - | [L34](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#controle-parental) | x | x | x | - |  
 | Silenciar grupos por períodos determinados |  | x | x | x | x | - |  
 | Editar foto do perfil | [C24](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024)| x | - | x | - | - |  
 | Editar status | [C19](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-019) | - | - | x | x | - |  
