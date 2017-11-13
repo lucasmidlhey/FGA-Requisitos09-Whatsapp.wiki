@@ -23,7 +23,7 @@
 | [SR05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#5-gerenciar-conta) | Gerenciar Conta |
 | [SR06](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#6-administrador) | Administrador |
 
-## Modelo de Dependência Estratégia v.1.0
+## Modelo de Dependência de Estratégia v.1.0
 
 ![](http://i66.tinypic.com/4if0ue.png)
 
@@ -31,11 +31,11 @@
 
 ![](http://i66.tinypic.com/cqhj.png)
 
-## Modelo de Dependência Estratégia v.1.1
+## Modelo de Dependência de Estratégia v.1.1
 
 ![](http://i65.tinypic.com/2drwc4n.png)
 
-## Modelo de Dependência Estratégica v.1.2
+## Modelo de Dependência de Estratégia v.1.2
 
 ![]( http://i67.tinypic.com/ji28b5.png)
 
