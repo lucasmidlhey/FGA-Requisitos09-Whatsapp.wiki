@@ -15,7 +15,7 @@
 | **ID** | **Nome** |
 | :------: | :-----------: |
 | [SD01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#modelo-de-depend%C3%AAncia-estrat%C3%A9gia-v11) | Modelo de Dependência Estratégia  |
-| [SD02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#modelo-de-depend%C3%AAncia-estrat%C3%A9gia-v11) | Modelo de Dependência Estratégia 2 |
+| [SD02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#modelo-de-depend%C3%AAncia-estrat%C3%A9gica-v12) | Modelo de Dependência Estratégia 2 |
 | [SR01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#1-enviar-mensagem) | Enviar Mensagem |
 | [SR02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#2-chamada) | Chamada |
 | [SR03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/iStar#3-criar-grupo) | Criar Grupo |
