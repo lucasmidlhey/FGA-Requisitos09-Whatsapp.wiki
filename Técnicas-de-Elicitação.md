@@ -36,7 +36,7 @@ Documentos: Pesquisa na internet
 ![Questionário]()
 
 ###Gráfico da faixa etária dos usuários participantes da pesquisa.
-![Idade dos Usuários](https://i.imgur.com/nkDMcwO.jpg)
+![Idade dos Usuários](https://i.imgur.com/tf8XmRK.jpg)
 
 ###Gráfico da importancia da funciolidade: WhatsappWeb, de acordo com a pesquisa.
-![WhatsappWeb](https://i.imgur.com/aohjXDr.jpg)
+![WhatsappWeb](https://i.imgur.com/ivKN06Q.jpg)
