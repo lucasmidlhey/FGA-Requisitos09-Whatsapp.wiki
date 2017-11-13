@@ -1096,13 +1096,13 @@ Exceção:
 
 **3**. Usuário escolhe [CONFIGURAR PERFIL](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024)
 
-**4**. Usuário escolhe CONFIGURAR CONTA
+**4**. Usuário escolhe [CONFIGURAR CONTA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-025)
 
-**5**. Usuário escolhe CONFIGURAR CONVERSAS
+**5**. Usuário escolhe configurar conversas
 
-**6**. Usuário escolhe CONFIGURAR NOTIFICAÇÕES
+**6**. Usuário escolhe configurar notificações
 
-**7**. Usuário escolhe CONFIGURAR USO DE DADOS
+**7**. Usuário escolhe configurar uso de dados
 
 **8**. Usuário configura o que deseja
 		
