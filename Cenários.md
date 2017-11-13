@@ -1050,7 +1050,7 @@ Exceção:
 
 **5**. Usuário confirma e a transmissão é criada
 
-**6**. Usuário escolhe ENVIAR MENSAGEM
+**6**. Usuário escolhe [ENVIAR MENSAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002)
 
 **7**. Usuário escolhe ADICIONAR ANEXO
 
