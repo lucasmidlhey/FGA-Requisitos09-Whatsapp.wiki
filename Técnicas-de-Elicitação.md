@@ -39,9 +39,22 @@ Documentos: Pesquisa na internet</p>
 ![Q4](https://i.imgur.com/SDTo824.png)
 ![Q5](https://i.imgur.com/31fBCV5.png)
 
-### Gráfico da faixa etária dos usuários participantes da pesquisa.
-![Idade d
-os Usuários](https://i.imgur.com/tf8XmRK.jpg)
+# Dados Coletados
 
-### Gráfico da importancia da funciolidade: WhatsappWeb, de acordo com a pesquisa.
+### Gráfico da faixa etária dos usuários participantes da pesquisa.
+![Idade dos Usuários](https://i.imgur.com/tf8XmRK.jpg)
+
+### Gráfico referente aos usuários que utilizam o whatsapp para trabalho.
+![Idade dos Usuários](https://i.imgur.com/VHrl64U.png)
+
+### Gráfico - Funcionalidade: Silênciar Grupos
+![Idade dos Usuários](https://i.imgur.com/yDdP3wz.png)
+
+### Gráfico - Funcionalidade: Mensagens Simultâneas
+![Idade dos Usuários](https://i.imgur.com/ABte8TQ.png)
+
+### Gráfico - Funcionalidade: Realizar Chamada
+![Idade dos Usuários](https://i.imgur.com/v3mZlMw.png)
+
+### Gráfico - Funcionalidade: Whatsapp Web
 ![WhatsappWeb](https://i.imgur.com/ivKN06Q.jpg)
