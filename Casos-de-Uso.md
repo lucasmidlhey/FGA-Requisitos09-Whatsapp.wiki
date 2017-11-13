@@ -7,9 +7,9 @@
 ## Sumário 
 | **ID** | **Nome** |
 | :------: | :-----------: |
-| [01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso/#caso-de-uso-do-whatsapp-em-geral) | Caso de Uso Geral |
-| [02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso/#adicionar-arquivo-da-galeria) | Adicionar Arquivo da Galeria |
-| [03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso/#fazer-video-chamada) | Fazer Vídeo Chamada |
+| [01](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#caso-de-uso-do-whatsapp-em-geral) | Caso de Uso Geral |
+| [02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#adicionar-arquivo-da-galeria) | Adicionar Arquivo da Galeria |
+| [03](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Casos-de-Uso#fazer-video-chamada) | Fazer Vídeo Chamada |
 
 # Caso de Uso do WhatsApp em Geral
 ![](https://i.imgur.com/SdUn2LW.jpg)
