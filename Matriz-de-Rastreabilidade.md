@@ -2,8 +2,8 @@
 | **Data** | **Descrição** | **Versao** |
 | :------: | :-----------: | :-----------: |
 | 02/11/17 | Inicio da Matriz | 1.0 |
-| 04/11/17 | Forward-From adicionado | 1.1 |
-| 09/11/17 |  Backward-From adicionado | 1.2 |
+| 04/11/17 | Forward-From adicionado | 2.0 |
+| 09/11/17 |  Backward-From adicionado | 1.1 |
 
 ## Sumário 
 | **ID** | **Nome** |
@@ -20,19 +20,19 @@
 | **Requisito** |  **Cenário** | **Lexico** | **Caso de Uso** | **Product Backlog** | **I*** | **NFR** |
 | :------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
 | Conversar com outros contatos | [C02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002) | - | x | x | x | x |
-| Configurar perfil | [C24](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024) | x | x | x | - | x |
-| Enviar Mensagem Coletiva(lista de transmissão) | x | x | x | x | - | - |
+| Configurar perfil | [C24](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024) | [L10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#configurar-perfil) | x | x | - | x |
+| Enviar Mensagem Coletiva(lista de transmissão) | - | - | x | x | - | - |
 | Gerenciar conta | [C25](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-025) | - | x | x | x |  |  |
 | Gerenciar grupo | - | - | x | x | x | - |
-| Inserir recado | - | - | - | x | x | x |  
-| Inserir status temporário | [C18](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-018) | x | - | x | - | - |  
+| Inserir recado | - | [L3](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#inserir-recado) | - | x | x | x |  
+| Inserir status temporário | [C18](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-018) | [l26](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#status-tempor%C3%A1rio) | - | x | - | - |  
 | Enviar mensagens de texto | [C02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002) | x | - | x | x | - |  
 | Enviar imagem, vídeo, áudio | [C11](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-011) | - | x | x | x | x |  
-| Enviar emojis | - | x | x | x | x | x |  
+| Enviar emojis | - | [L11](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#emoji) | x | x | x | x |  
 | Enviar contato | [C13](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-013) | x | - | x | x | - |  
 | Enviar documento | [C10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-010) | x | x | x | x | - |  
 | Enviar localização | [C12](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-012) | x | x | x | x | - |  
-| Controle parental | - | - | x | x | x | - |  
+| Controle parental | - | [L34(https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#controle-parental) | x | x | x | - |  
 | Silenciar grupos por períodos determinados |  | x | x | x | x | - |  
 | Editar foto do perfil | [C24](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024)| x | - | x | - | - |  
 | Editar status | [C19](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-019) | - | - | x | x | - |  
@@ -47,7 +47,7 @@
 | Gravar e enviar áudio | [C06](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-006) | - | - | x | x | x | 
 | Pesquisar por palavras-chave | - | - | - | x | - | - |  
 | Realizar chamada | [C07](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007) | x | x | x | - | - |  
-| Realizar vídeo-chamada | [C05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005) | - | - | x | - | - |  
+| Realizar vídeo-chamada | [C05](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005) | [L30}(https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#v%C3%ADdeo-chamada) | - | x | - | - |  
 | Apagar mensagem enviada | - | x | - | x | x | x |  
 | Localização tempo real | - | x | x | x | x | x |   
 
