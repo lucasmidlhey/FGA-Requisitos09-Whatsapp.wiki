@@ -151,7 +151,7 @@ Exceção:
 
 **1**. Usuário1 está na área de conversas e entra na conversa com o Usuário2
 
-**2**. Usuário1 escolhe ENVIAR MENSAGEM
+**2**. Usuário1 escolhe [ENVIAR MENSAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002)
 
 **3**. Usuário1 escolhe ADICIONAR ANEXO
 
@@ -199,7 +199,7 @@ Exceção:
 
 **3**. Usuário seleciona e entra no contato
 
-**4**. Usuário escolhe ENVIAR MENSAGEM
+**4**. Usuário escolhe [ENVIAR MENSAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002)
 
 **5**. Usuário escolhe ADICIONAR ANEXO
 
