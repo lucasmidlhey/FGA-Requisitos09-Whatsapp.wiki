@@ -23,10 +23,10 @@ Coleta de fatos:
 * Priorização - MoSCoW
 
 ## Atores mais relevantes
-Introspecção, observação e brainstorming: equipe
-Questionário: colegas da FGA, amigos, familiares
-Entrevista: colegas com perfis selecionados
-Documentos: Pesquisa na internet
+Introspecção, observação e brainstorming: Equipe</p>
+Questionário: Colegas da FGA, Amigos, Familiares</p>
+Entrevista: Colegas com perfis selecionados</p>
+Documentos: Pesquisa na internet</p>
 
 # Questionário
 
