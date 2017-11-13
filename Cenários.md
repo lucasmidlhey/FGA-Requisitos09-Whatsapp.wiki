@@ -363,8 +363,8 @@ Exceção:
 **Objetivo:** 	Descrever a forma de se enviar [anexos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo) na conversa
 
 **Contexto:**
-* **Situação** - Necessidade de enviar arquivos para outro usuário
-* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, contato do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), arquivo para ser anexado
+* **Situação** - Necessidade de enviar [arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) para outro usuário
+* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, contato do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), [arquivo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) para ser anexado
 
 
 **Atores:** 	Usuário1 (emissor), Usuário2 (receptor)
@@ -374,7 +374,7 @@ Exceção:
 * Smartphone
 * [Aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada
 * Contato com receptor
-* Mídia
+* [Mídia](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo)
 
 **Episódios:**
 
@@ -401,11 +401,11 @@ Exceção:
 **Restrição:**	
 * Possuir internet.
 * Possuir [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada
-* Possuir arquivos
+* Possuir [arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo)
 
 **Exceção:**	
 * Interrupção do fornecimento de Internet
-* Não possuir arquivos para anexar
+* Não possuir [arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) para anexar
 * Usuário1 desiste de enviar [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo) ao Usuário2
 * Usuário2 não responder a mensagem
 
@@ -427,7 +427,7 @@ Exceção:
 * Smartphone
 * [Aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada
 * Contato do Receptor
-* Mídias de áudio
+* [Mídias](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) de áudio
 
 
 **Episódios:** 
@@ -436,7 +436,7 @@ Exceção:
 
 **2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção áudio
 
-**3**. Usuário1 acessa os arquivos de áudios no celular
+**3**. Usuário1 acessa os [arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) de áudios no celular
 
 **4**. Usuário1 escolhe e envia o áudio para o Usuário2
 
@@ -446,7 +446,7 @@ Exceção:
 **Restrição:**
 * Possuir internet.
 * Possuir [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada
-* Possuir arquivos de áudios
+* Possuir [arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) de áudios
 
 **Exceção:**
 * Interrupção do fornecimento de Internet
@@ -496,7 +496,7 @@ Exceção:
 * Usuário2 não responder a mensagem
 
 ## Cenário 011
-**Título:** Compartilhar Arquivos da Galeria
+**Título:** Compartilhar [Arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) da Galeria
 
 **Objetivo:** Descrever a forma de compartilhar imagens e vídeos da galeria do dispositivo	
 
@@ -512,7 +512,7 @@ Exceção:
 
 * Internet
 * Smartphone
-* Arquivos da galeria
+* [Arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) da galeria
 * [Aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) Instalada
 
 
