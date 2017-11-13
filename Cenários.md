@@ -60,7 +60,7 @@
 
 **2**. Usuário escolhe [ENVIAR MENSAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002)
 
-**3**. Usuário escolhe FAZER VÍDEO-CHAMADA
+**3**. Usuário escolhe [FAZER VÍDEO-CHAMADA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005)
 
 **4**. Usuário escolhe FAZER LIGAÇÃO
 
@@ -157,7 +157,7 @@ Exceção:
 
 **4**. Usuário1 escolhe GRAVAR E ENVIAR ÁUDIO
 
-**5**. Usuário1 escolhe FAZER VÍDEO-CHAMADA
+**5**. Usuário1 escolhe [FAZER VÍDEO-CHAMADA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005)
 
 **6**. Usuário1 escolhe FAZER LIGAÇÃO
 
@@ -205,7 +205,7 @@ Exceção:
 
 **6**. Usuário escolhe GRAVAR E ENVIAR ÁUDIO
 
-**7**. Usuário escolhe FAZER VÍDEO-CHAMADA
+**7**. Usuário escolhe [FAZER VÍDEO-CHAMADA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005)
 
 **8**. Usuário escolhe FAZER LIGAÇÃO
 
