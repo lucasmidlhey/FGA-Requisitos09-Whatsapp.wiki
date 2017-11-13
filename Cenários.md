@@ -1094,7 +1094,7 @@ Exceção:
 
 **2**. Usuário clica em configurações
 
-**3**. Usuário escolhe CONFIGURAR PERFIL
+**3**. Usuário escolhe [CONFIGURAR PERFIL](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024)
 
 **4**. Usuário escolhe CONFIGURAR CONTA
 
