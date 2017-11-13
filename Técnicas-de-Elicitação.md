@@ -28,3 +28,15 @@ Questionário: colegas da FGA, amigos, familiares
 Entrevista: colegas com perfis selecionados
 Documentos: Pesquisa na internet
 
+#Questionário
+
+À partir dessa técnica, pudemos retirar alguns dados relevantes para um melhor entendimento do público da aplicação e visualizar com mais clareza os requisitos "mais importantes".
+
+###Questionário aplicado aos usuários.
+![Questionário]()
+
+###Gráfico da faixa etária dos usuários participantes da pesquisa.
+![Idade dos Usuários](https://i.imgur.com/nkDMcwO.jpg)
+
+###Gráfico da importancia da funciolidade: WhatsappWeb, de acordo com a pesquisa.
+![WhatsappWeb](https://i.imgur.com/aohjXDr.jpg)
