@@ -382,7 +382,7 @@ Exceção:
 
 **2**. Usuário1 seleciona a funcionalidade anexo
 
-**3**. Usuário1 escolhe COMPARTILHAR DOCUMENTO
+**3**. Usuário1 escolhe [COMPARTILHAR DOCUMENTO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cenários#cen%C3%A1rio-010)
 
 **4**. Usuário1 escolhe COMPARTILHAR LOCALIZAÇÃO
 
