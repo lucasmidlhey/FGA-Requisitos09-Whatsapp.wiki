@@ -62,7 +62,7 @@
 
 **3**. Usuário escolhe [FAZER VÍDEO-CHAMADA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005)
 
-**4**. Usuário escolhe FAZER LIGAÇÃO
+**4**. Usuário escolhe [FAZER LIGAÇÃO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007)
 
 **5**. Usuário escolhe INSERIR  STATUS TEMPORÁRIO
 
@@ -159,7 +159,7 @@ Exceção:
 
 **5**. Usuário1 escolhe [FAZER VÍDEO-CHAMADA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005)
 
-**6**. Usuário1 escolhe FAZER LIGAÇÃO
+**6**. Usuário1 escolhe [FAZER LIGAÇÃO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007)
 
 **7**. Usuário1 faz a ação desejada e espera resposta do usuário2
 
@@ -207,7 +207,7 @@ Exceção:
 
 **7**. Usuário escolhe [FAZER VÍDEO-CHAMADA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005)
 
-**8**. Usuário escolhe FAZER LIGAÇÃO
+**8**. Usuário escolhe [FAZER LIGAÇÃO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007)
 
 **9**. Usuário faz a ação desejada
 
