@@ -64,7 +64,7 @@
 
 **4**. Usuário escolhe [FAZER LIGAÇÃO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007)
 
-**5**. Usuário escolhe INSERIR  STATUS TEMPORÁRIO
+**5**. Usuário escolhe [COMPARTILHAR  STATUS TEMPORÁRIO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-018)
 
 **6**. Usuário escolhe CRIAR NOVO GRUPO
 
