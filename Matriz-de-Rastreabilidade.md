@@ -20,18 +20,18 @@
 | **Requisito** |  **Cenário** | **Lexico** | **Caso de Uso** | **Product Backlog** | **I*** | **NFR** |
 | :------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
 | Conversar com outros contatos | [C02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002) | - | x | x | x | x |
-| Configurar perfil | x | x | x | x | - | x |
+| Configurar perfil | [C24](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-024) | x | x | x | - | x |
 | Enviar Mensagem Coletiva(lista de transmissão) | x | x | x | x | - | - |
-| Gerenciar conta | x | - | x | x | x |  |  |
+| Gerenciar conta | [C25}(https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-025) | - | x | x | x |  |  |
 | Gerenciar grupo | x | - | x | x | x | - |
 | Inserir recado | - | - | - | x | x | x |  
-| Inserir status temporário | - | x | - | x | - | - |  
-| Enviar mensagens de texto | x | x | - | x | x | - |  
+| Inserir status temporário | [C18](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-018) | x | - | x | - | - |  
+| Enviar mensagens de texto | [C02](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002) | x | - | x | x | - |  
 | Enviar imagem, vídeo, áudio | x | - | x | x | x | x |  
 | Enviar emojis | x | x | x | x | x | x |  
 | Enviar contato | x | x | - | x | x | - |  
-| Enviar documento | x | x | x | x | x | - |  
-| Enviar localização | x | x | x | x | x | - |  
+| Enviar documento | [C10](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-010) | x | x | x | x | - |  
+| Enviar localização | [C12}(https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-012) | x | x | x | x | - |  
 | Controle parental | x | - | x | x | x | - |  
 | Silenciar grupos por períodos determinados | x | x | x | x | x | - |  
 | Editar foto do perfil | - | x | - | x | - | - |  
