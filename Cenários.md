@@ -838,13 +838,13 @@ Exceção:
 
 ## Cenário 018
 
-**Título:** Compartilhar Status Temporário
+**Título:** Compartilhar [Status Temporário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#status-tempor%C3%A1rio)
 
-**Objetivo:** Descrever como é feito o compartilhamento de Status Temporário
+**Objetivo:** Descrever como é feito o compartilhamento de [Status Temporário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#status-tempor%C3%A1rio)
 
 **Contexto:** 
 
-* **Situação** - Usuário deseja compartilhar status temporário
+* **Situação** - Usuário deseja compartilhar [status temporário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#status-tempor%C3%A1rio)
 
 * **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) e internet
 
@@ -873,17 +873,17 @@ Exceção:
 **Exceção:**
 
 * Interrupção do fornecimento de Internet
-* Usuário desistir de compartilhar status temporário
+* Usuário desistir de compartilhar [status temporário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#status-tempor%C3%A1rio)
 
 ## Cenário 019
 
 **Título:** Digitar Status
 
-**Objetivo:** Descrever como é feito o compartilhamento de Status Temporário escrito
+**Objetivo:** Descrever como é feito o compartilhamento de [Status Temporário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#status-tempor%C3%A1rio) escrito
 
 **Contexto:** 
 
-* **Situação** - Usuário deseja compartilhar status temporário escrito
+* **Situação** - Usuário deseja compartilhar [status temporário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#status-tempor%C3%A1rio) escrito
 * **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) e internet
 
 **Atores:** Usuários
@@ -897,7 +897,7 @@ Exceção:
 
 **Episódios:**
 
-**1**. Usuário está na área de status temporário escrito
+**1**. Usuário está na área de [status temporário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#status-tempor%C3%A1rio) escrito
 
 **2**. Usuário digita o que deseja
 
@@ -907,7 +907,7 @@ Exceção:
 
 **5**. Usuário escolhe inserir [emoji](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#emoji) ao status
 
-**6**. Usuário compartilha o status temporário escrito
+**6**. Usuário compartilha o [status temporário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#status-tempor%C3%A1rio) escrito
 		
 **Restrição:**
 
@@ -917,7 +917,7 @@ Exceção:
 **Exceção:**
 
 * Interrupção do fornecimento de Internet
-* Usuário desistir de compartilhar status temporário escrito
+* Usuário desistir de compartilhar [status temporário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#status-tempor%C3%A1rio) escrito
 
 ## Cenário 020
 
@@ -927,7 +927,7 @@ Exceção:
 
 **Contexto:** 
 
-* **Situação** - Usuário deseja compartilhar status temporário escrito
+* **Situação** - Usuário deseja compartilhar [status temporário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#status-tempor%C3%A1rio) escrito
 * **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet e [contatos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos)
 
 **Atores:** Usuários	
