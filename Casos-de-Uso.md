@@ -39,6 +39,7 @@
 ![Gravar e Enviar Áudio](https://i.imgur.com/rTVCYRC.jpg)
 
 ### [Abrir Contatos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Abrir-Contatos)
+![Abrir Contatos](https://imgur.com/1CfkdOB)
 
 ### [Abrir Conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Abri-Conversa)
 
