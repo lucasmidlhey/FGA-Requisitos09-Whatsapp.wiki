@@ -124,7 +124,7 @@
 Exceção:        
 * Interrupção do fornecimento de internet
 * [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) decidir não [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) mais a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
-* Usuário2 não responder a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
+* [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) não responder a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
 
 ## Cenário 03
 
@@ -134,7 +134,7 @@ Exceção:
 
 **Contexto:** 
 * **Situação** - retornar à uma [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) já efetuada anteriormente
-* **Pré-condição** -Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), Já ter tido uma [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2 pela [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
+* **Pré-condição** -Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), Já ter tido uma [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) pela [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
 
 
 **Atores:** [Usuários](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
@@ -149,7 +149,7 @@ Exceção:
 
 **Episódios:**	
 
-**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área de [conversas](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) e entra na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
+**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área de [conversas](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) e entra na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
 **2**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe [ENVIAR MENSAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002)
 
@@ -161,7 +161,7 @@ Exceção:
 
 **6**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe [FAZER LIGAÇÃO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007)
 
-**7**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) faz a ação desejada e espera resposta do usuário2
+**7**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) faz a ação desejada e espera resposta do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
 
 **Restrições:**	
@@ -170,7 +170,7 @@ Exceção:
 
 **Exceção:**	
 * Não possuir [conversas](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o outro usuário
-* Usuário2 não responder a [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
+* [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) não responder a [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 
 ## Cenário 004
 
@@ -228,10 +228,10 @@ Exceção:
 **Objetivo:** Descrever o uso da vídeo-chamada pela [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
  
 **Contexto:** 
-* **Situação** - [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) deseja falar e ver o Usuário2
-* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), câmera funcionando
+* **Situação** - [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) deseja falar e ver o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
+* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), câmera funcionando
 
-**Atores:** [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) (emissor) Usuário2 (recpetor)
+**Atores:** [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) (emissor) [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) (recpetor)
  
 **Recursos:**	
 * Internet
@@ -242,26 +242,26 @@ Exceção:
  
 **Episódios:**	
 
-**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) acessa o [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 para fazer vídeo-chamada
+**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) acessa o [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) para fazer vídeo-chamada
 
 **2**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) clica no ícone câmera de vídeo
 
-**3**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) entra no [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2
+**3**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) entra no [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
-**4**. Usuário2 aceita [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas) em vídeo
+**4**. [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) aceita [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas) em vídeo
 
 **5**. [Usuários](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) [conversam](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) visualmente
 
 **Restrição:**	
 * Possuir internet
 * Possuir [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
-* Usuário2 deve aceitar [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas) em vídeo do [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
+* [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) deve aceitar [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas) em vídeo do [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 * [Usuários](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) devem possuir câmera em seus aparelhos
 * [Usuários](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) devem estar conectados à internet
  
 **Exceção:**
 * Sinal de internet ruim
-* Usuário2 nega [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas) em video de [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
+* [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) nega [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas) em video de [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 * [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) desistir de fazer a vídeo-chamada
 
 ## Cenário 006
@@ -271,10 +271,10 @@ Exceção:
 
 **Contexto:**
 * **Situação** - Necessidade de interação de forma rápida
-* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), microfone funcionando.
+* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), microfone funcionando.
 
 
-**Atores:**  Emissor ([Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)) e Receptor (Usuário2)
+**Atores:**  Emissor ([Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)) e Receptor ([Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio))
 
 **Recursos:**
 * Internet
@@ -285,7 +285,7 @@ Exceção:
 
 **Episódios:**	
 
-**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
+**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
 **2**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) deseja comunicar-se enviando [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem) de [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
@@ -293,9 +293,9 @@ Exceção:
 
 **4**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) pressiona o microfone na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) e grava o [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) desejado
 
-**5**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) solta o microfone e o [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) é enviado para o Usuário2
+**5**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) solta o microfone e o [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) é enviado para o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
-**6**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) fez o que desejava e aguarda resposta do Usuário2
+**6**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) fez o que desejava e aguarda resposta do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 		
 **Restrição:**	
 * Possuir internet.
@@ -306,7 +306,7 @@ Exceção:
 * Interrupção do fornecimento de Internet
 * Microfone com defeito (levando baixa qualidade do [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio))
 * [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) arrastar [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para a lixeira e não [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar)
-* Usuário2 não responder a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem) de [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
+* [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) não responder a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem) de [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
 
 ## Cenário 007
@@ -315,10 +315,10 @@ Exceção:
 **Objetivo:**	Descrever a forma de se fazer [ligações](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas) pelo [aplicativo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
 
 **Contexto:**
-* **Situação** - [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) deseja falar com o Usuário2
-* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), microfone funcionando
+* **Situação** - [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) deseja falar com o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
+* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), microfone funcionando
 
-**Atores:** [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) (emissor), Usuario2 (receptor)
+**Atores:** [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) (emissor), [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) (receptor)
 
 **Recursos:**	
 
@@ -330,20 +330,20 @@ Exceção:
 
 **Episódios:**
 
-**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) acessa o [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 para fazer [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
+**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) acessa o [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) para fazer [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
 
 **2**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) clica no ícone do telefone
 
-**3**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) entra no [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2
+**3**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) entra no [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
-**4**. Usuário2 aceita a [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
+**4**. [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) aceita a [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
 
 **5**. [Usuários](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) [conversam](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 		
 **Restrição:**	
 * Possuir internet.
 * Possuir [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada
-* Usuário2 aceitar a [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
+* [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) aceitar a [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
 * Aparelhos celular possuir microfone em bom funcionamento
 
 **Exceção:**	
@@ -351,7 +351,7 @@ Exceção:
 * Sinal ruim da internet
 * Microfone com defeito (levando baixa qualidade do [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio))
 * [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) desistir de fazer a [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
-* Usuário2 não atender a [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
+* [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) não atender a [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
 
 
 
@@ -364,10 +364,10 @@ Exceção:
 
 **Contexto:**
 * **Situação** - Necessidade de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) para outro usuário
-* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), [arquivo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) para ser anexado
+* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), [arquivo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) para ser anexado
 
 
-**Atores:** 	[Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) (emissor), Usuário2 (receptor)
+**Atores:** 	[Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) (emissor), [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) (receptor)
 
 **Recursos:**
 * Internet
@@ -378,7 +378,7 @@ Exceção:
 
 **Episódios:**
 
-**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
+**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
 **2**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo)
 
@@ -396,7 +396,7 @@ Exceção:
 
 **9**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) envia o [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo)
 
-**14**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) aguarda resposta do Usuário2
+**14**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) aguarda resposta do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 		
 **Restrição:**	
 * Possuir internet.
@@ -406,8 +406,8 @@ Exceção:
 **Exceção:**	
 * Interrupção do fornecimento de Internet
 * Não possuir [arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) para anexar
-* [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) desiste de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo) ao Usuário2
-* Usuário2 não responder a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
+* [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) desiste de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo) ao [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
+* [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) não responder a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
 
 
 ## Cenário 009
@@ -417,10 +417,10 @@ Exceção:
 
 **Contexto:**
 * **Situação** - [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) deseja [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) por [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem) via a galeria do próprio aparelho
-* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para ser anexado
+* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para ser anexado
 
 
-**Atores:** 	[Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) (emissor) e Usuário2 (receptor)
+**Atores:** 	[Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) (emissor) e [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) (receptor)
 
 **Recursos:**
 * Internet
@@ -432,15 +432,15 @@ Exceção:
 
 **Episódios:** 
 
-**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
+**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
 **2**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
 **3**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) acessa os [arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) de [áudios](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) no celular
 
-**4**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe e envia o [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para o Usuário2
+**4**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe e envia o [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
-**5**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) aguarda resposta do Usuário2
+**5**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) aguarda resposta do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
 		
 **Restrição:**
@@ -451,8 +451,8 @@ Exceção:
 **Exceção:**
 * Interrupção do fornecimento de Internet
 * Não possuir [áudios](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para anexar na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
-* [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para o Usuário2
-* Usuário2 não responder [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
+* [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
+* [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) não responder [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
 
 
 ## Cenário 010
@@ -462,9 +462,9 @@ Exceção:
 
 **Contexto:** 
 * **Situação** - Envio de documentação em formato doc, txt, pdf, xls e ppt.
-* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) e documento para ser anexado
+* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) e documento para ser anexado
 
-**Atores:** 	Emissor ([Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)) e Receptor (Usuário2)
+**Atores:** 	Emissor ([Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)) e Receptor ([Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio))
 **Recursos:**
 * Smartphone
 * [Aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada
@@ -474,15 +474,15 @@ Exceção:
 
 **Episódios:**
 
-**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
+**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
 **2**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção documento
 
 **3**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) acessa o acervo de documentos em seu celular
 
-**4**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe e envia o [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo) para o Usuário2
+**4**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe e envia o [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo) para o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
-**5**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) aguarda resposta do Usuário2
+**5**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) aguarda resposta do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 		
 **Restrição:**
 * Possuir internet.
@@ -492,8 +492,8 @@ Exceção:
 **Exceção:**
 * Interrupção do fornecimento de Internet
 * Não possuir documentos para anexar
-* [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) documentos para o Usuário2
-* Usuário2 não responder a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
+* [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) documentos para o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
+* [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) não responder a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
 
 ## Cenário 011
 **Título:** Compartilhar [Arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) da Galeria
@@ -541,7 +541,7 @@ Exceção:
 
 * Interrupção do fornecimento de Internet
 * Não possuir as [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou vídeos para anexar na [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
-* Usuário desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou vídeos para o Usuário2
+* Usuário desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou vídeos para o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
 ## Cenário 012
 **Título:** Compartilhar [Localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o)
@@ -550,11 +550,11 @@ Exceção:
 
 **Contexto:** 
 
-* **Situação** - [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) deseja [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) sua [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) para o Usuário2.
+* **Situação** - [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) deseja [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) sua [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) para o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio).
 
-* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), Aparelho possuir com GPS e estar com GPS ligado
+* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), Aparelho possuir com GPS e estar com GPS ligado
 
-**Atores:** Emissor ([Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)) e Receptor (Usuário2) 	
+**Atores:** Emissor ([Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)) e Receptor ([Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)) 	
 
 **Recursos:**
 * Internet
@@ -566,15 +566,15 @@ Exceção:
 
 **Episódios:**
 
-**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
+**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
 **2**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o)
 
 **3**. A [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) abre o Google Maps
 
-**4**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe e [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) sua [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) para o Usuário2
+**4**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe e [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) sua [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) para o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
-**5**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) aguarda resposta do Usuário2
+**5**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) aguarda resposta do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
 		
 **Restrição:**
@@ -588,8 +588,8 @@ Exceção:
 * Interrupção do fornecimento de Internet
 * O GPS está desativado
 * O GPS não conseguir uma [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) precisa
-* [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) sua [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) para o Usuário2
-* Usuário2 não responder a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
+* [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) sua [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) para o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
+* [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) não responder a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
 
 ## Cenário 013
 
@@ -599,11 +599,11 @@ Exceção:
 
 **Contexto:** 
 
-* **Situação** - [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) deseja [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) da sua agenda para Usuário2
+* **Situação** - [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) deseja [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) da sua agenda para [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
-* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), [contatos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) na agenda para ser anexado
+* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), [contatos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) na agenda para ser anexado
 
-**Atores:** Emissor ([Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)) e Receptor (Usuário2)
+**Atores:** Emissor ([Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)) e Receptor ([Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio))
 
 **Recursos:**
 * Internet
@@ -615,15 +615,15 @@ Exceção:
 
 **Episódios:**
 
-**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
+**1**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
 **2**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) agenda
 
 **3**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) tem acesso a sua agenda
 
-**4**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe e envia o [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) para o Usuário2
+**4**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe e envia o [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) para o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
-**5**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) aguarda resposta do Usuário2
+**5**. [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) aguarda resposta do [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
 		
 **Restrição:**
@@ -636,8 +636,8 @@ Exceção:
 
 * Interrupção do fornecimento de Internet
 * Não possuir [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) na agenda
-* [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) para o Usuário2
-* Usuário2 não responder a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
+* [Usuário1](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) para o [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
+* [Usuário2](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) não responder a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
 
 ## Cenário 014
 
