@@ -265,7 +265,7 @@ Exceção:
 * Usuário1 desistir de fazer a vídeo-chamada
 
 ## Cenário 006
-**Título:** 	Gravar e [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
+**Título:** 	[Gravar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#gravar) e [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
 **Objetivo:** 	Descrever a forma de se [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) uma mensagem de [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
@@ -289,7 +289,7 @@ Exceção:
 
 **2**. Usuário1 deseja comunicar-se enviando mensagem de [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
-**3**. Usuário1 faz uso da funcionalidade gravar [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
+**3**. Usuário1 faz uso da funcionalidade [gravar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#gravar) [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
 **4**. Usuário1 pressiona o microfone na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) e grava o [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) desejado
 
@@ -413,7 +413,7 @@ Exceção:
 ## Cenário 009
 **Título:** 	Compartilhar [Áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
-**Objetivo:**	Descrever a forma de se [enviar] [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
+**Objetivo:**	Descrever a forma de se [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 
 **Contexto:**
 * **Situação** - Usuário1 deseja [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) por mensagem via a galeria do próprio aparelho
@@ -774,7 +774,7 @@ Exceção:
 
 **7**. Usuário escolhe adicionar filtros no vídeo
 
-**8**. Usuário escolhe transformar vídeo em gif
+**8**. Usuário escolhe transformar vídeo em [gif](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#gif)
 
 **9**. Com as alterações feitas, Usuário compartilha o vídeo
 		
@@ -921,9 +921,9 @@ Exceção:
 
 ## Cenário 020
 
-**Título:** Criar novo grupo
+**Título:** Criar novo [grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo)
 
-**Objetivo:** Descrever como é feito a criação de um grupo
+**Objetivo:** Descrever como é feito a criação de um [grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo)
 
 **Contexto:** 
 
@@ -941,19 +941,19 @@ Exceção:
 
 **Episódios:**
 
-**1**. Usuário deseja criar um novo grupo
+**1**. Usuário deseja criar um novo [grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo)
 
 **2**. Usuário clica em ajustes
 
-**3**. Usuário escolhe a opção novo grupo
+**3**. Usuário escolhe a opção novo [grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo)
 
-**4**. Usuário seleciona os [contatos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) que farão parte do novo grupo
+**4**. Usuário seleciona os [contatos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) que farão parte do novo [grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo)
 
-**5**. Usuário digita o nome do grupo
+**5**. Usuário digita o nome do [grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo)
 
-**6**. Usuário adiciona imagem para ícone do grupo
+**6**. Usuário adiciona imagem para ícone do [grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo)
 
-**7**. Usuário confirma e o grupo é criado.
+**7**. Usuário confirma e o [grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo) é criado.
 		
 **Restrição:**
 
@@ -964,7 +964,7 @@ Exceção:
 **Exceção:**
 
 * Interrupção do fornecimento de Internet
-* Usuário desistir da criação do grupo
+* Usuário desistir da criação do [grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo)
 
 ## Cenário 021
 
