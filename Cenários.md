@@ -312,7 +312,7 @@ Exceção:
 ## Cenário 007
 **Título:** 	Fazer [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
 
-**Objetivo:**	Descrever a forma de se fazer ligações pelo [aplicativo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
+**Objetivo:**	Descrever a forma de se fazer [ligações](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas) pelo [aplicativo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
 
 **Contexto:**
 * **Situação** - Usuário1 deseja falar com o Usuário2
