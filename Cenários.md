@@ -968,13 +968,13 @@ Exceção:
 
 ## Cenário 021
 
-**Título:** Alterar papel de parede
+**Título:** Alterar [papel de parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#papel-de-parede)
 
-**Objetivo:** Descrever a forma de mudar alterar o papel de parede do [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
+**Objetivo:** Descrever a forma de mudar alterar o [papel de parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#papel-de-parede) do [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
 
 **Contexto:** 
 
-* **Situação** - Usuário deseja alterar papel de parede do [aplicativo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
+* **Situação** - Usuário deseja alterar [papel de parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#papel-de-parede) do [aplicativo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
 * **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet e [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) na galeria
 
 **Atores:** Usuários
@@ -990,7 +990,7 @@ Exceção:
 
 **1**. Usuário abre o WhatsApp no seu Smartphone
 
-**2**. Usuário deseja alterar papel de parede
+**2**. Usuário deseja alterar [papel de parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#papel-de-parede)
 
 **3**. Usuário clica em ajustes
 
@@ -998,15 +998,15 @@ Exceção:
 
 **5**. Usuário clica em [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de fundo
 
-**6**. Se Usuário clicar em biblioteca, então escolhe [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de papel de parede já existentes no [aplicativo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
+**6**. Se Usuário clicar em biblioteca, então escolhe [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de [papel de parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#papel-de-parede) já existentes no [aplicativo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
 
-**7**. Se Usuário clicar em cores sólidas, então seleciona alguma cor sólida para seu papel de parede
+**7**. Se Usuário clicar em cores sólidas, então seleciona alguma cor sólida para seu [papel de parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#papel-de-parede)
 
 **8**. Se Usuário clicar em [fotos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem), então Usuário seleciona [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) da galeria do seu dispositivo
 
-**9**. Se Usuário clicar em redefinir [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de fundo, então o papel de parede volta a ser o padrão
+**9**. Se Usuário clicar em redefinir [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de fundo, então o [papel de parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#papel-de-parede) volta a ser o padrão
 
-**10**. Após, escolher uma opção, Usuário vê seu novo papel de parede nos seus [chats](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
+**10**. Após, escolher uma opção, Usuário vê seu novo [papel de parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#papel-de-parede) nos seus [chats](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 		
 **Restrição:**
 
@@ -1016,7 +1016,7 @@ Exceção:
 **Exceção:**
 
 * Interrupção do fornecimento de Internet
-* Usuário desistir de alterar papel de parede
+* Usuário desistir de alterar [papel de parede](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#papel-de-parede)
 
 
 ## Cenário 022
@@ -1100,7 +1100,7 @@ Exceção:
 
 **5**. Usuário escolhe configurar [conversas](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 
-**6**. Usuário escolhe configurar notificações
+**6**. Usuário escolhe configurar [notificações](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#notifica%C3%A7%C3%B5es)
 
 **7**. Usuário escolhe configurar uso de dados
 
@@ -1120,11 +1120,11 @@ Exceção:
 
 **Título:**  [Configurar perfil](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#configurar-perfil)
 
-**Objetivo:** 	Descrever a forma de configurar o perfil do Usuário
+**Objetivo:** 	Descrever a forma de configurar o [perfil](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#perfil) do Usuário
 
 **Contexto:** 	
 
-* **Situação** - Usuário deseja fazer configurar o seu perfil
+* **Situação** - Usuário deseja fazer configurar o seu [perfil](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#perfil)
 * **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) e internet
 
 **Atores:** 	Usuários
@@ -1138,9 +1138,9 @@ Exceção:
 	
 **1**. Usuário abre as configurações do WhatsApp
 
-**2**. Usuário clica em perfil
+**2**. Usuário clica em [perfil](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#perfil)
 
-**3**. Usuário clica na [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de perfil
+**3**. Usuário clica na [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de [perfil](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#perfil)
 
 **4**. Se Usuário desejar alterar [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem), então clicar [ABRIR CÂMERA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-014) ou [COMPARTILHAR ARQUIVOS DA GALERIA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-011)
 
@@ -1148,7 +1148,7 @@ Exceção:
 
 **6**. Se Usuário clicar em nome, então o mesmo pode ser alterado
 
-**7**. Se Usuário clicar em Recado, então ele poderá alterar o recado do seu perfil
+**7**. Se Usuário clicar em Recado, então ele poderá alterar o recado do seu [perfil](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#perfil)
 
 **8**. Se Usuário clicar em número de telefone, então poderá mudar o número da sua conta
 
@@ -1192,7 +1192,7 @@ Exceção:
 
 **4**. Se Usuário clicar em visto por último, então escolherá quem pode ver o seu último visto
 
-**5**. Se Usuário clicar em [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de perfil, então escolher quem pode ver a sua [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de perfil
+**5**. Se Usuário clicar em [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de [perfil](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#perfil), então escolher quem pode ver a sua [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de [perfil](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#perfil)
 
 **6**. Se Usuário clicar em recado, então escolher quem pode ver o seu recado
 
