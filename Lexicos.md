@@ -28,7 +28,7 @@
 | [L17](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) | Imagem |
 | [L18](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#limpar-conversa) | Limpar Conversa |
 | [L19](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) | Localização |
-| [L20](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem-enviada) | Mensagem |
+| [L20](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem) | Mensagem |
 | [L21](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#notifica%C3%A7%C3%B5es) | Notificações |
 | [L22](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#papel-de-parede) | Papel de parede |
 | [L23](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#perfil) | Perfil |
