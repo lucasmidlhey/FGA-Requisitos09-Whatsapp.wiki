@@ -1192,7 +1192,7 @@ Exceção:
 
 **4**. Se Usuário clicar em visto por último, então escolherá quem pode ver o seu último visto
 
-**5**. Se Usuário clicar em [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de perfil, então escolher quem pode ver a sua [foto] de perfil
+**5**. Se Usuário clicar em [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de perfil, então escolher quem pode ver a sua [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de perfil
 
 **6**. Se Usuário clicar em recado, então escolher quem pode ver o seu recado
 
