@@ -82,15 +82,15 @@
 
 ## Cenário 002
 
-**Título:** 	[Enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) Mensagem
+**Título:** 	[Enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [Mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
  
-**Objetivo:**	Descrever o processo de envio de mensagem
+**Objetivo:**	Descrever o processo de envio de [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
  
 **Contexto:**
 * **Situação** - usuário precisa interagir com outro usuário ([conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas), propaganda, trabalho,...)
 * **Pré-condição** - usuário possuir celular, a [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada, internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
  
-**Atores:** 	Emissor (usuário1) e Receptor (usuário2) da mensagem
+**Atores:** 	Emissor (usuário1) e Receptor (usuário2) da [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
  
 **Recursos:**
 
@@ -112,7 +112,7 @@
 
 **4**. Se não, [ABRIR CONTATOS](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-004)
 
-**5**. Usuário1 envia mensagem para o Usuário2
+**5**. Usuário1 envia [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem) para o Usuário2
 
 **6**. Usuário1 faz a ação desejada e aguarda resposta do Usuário2
  
@@ -123,8 +123,8 @@
  
 Exceção:        
 * Interrupção do fornecimento de internet
-* Usuário1 decidir não [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) mais a mensagem
-* Usuário2 não responder a mensagem
+* Usuário1 decidir não [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) mais a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
+* Usuário2 não responder a [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
 
 ## Cenário 03
 
