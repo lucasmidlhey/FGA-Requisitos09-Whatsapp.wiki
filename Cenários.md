@@ -248,26 +248,26 @@ Exceção:
 
 **3**. Usuário1 entra no contato do Usuário2
 
-**4**. Usuário2 aceita chamada em vídeo
+**4**. Usuário2 aceita [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas) em vídeo
 
 **5**. Usuários conversam visualmente
 
 **Restrição:**	
 * Possuir internet
 * Possuir [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
-* Usuário2 deve aceitar chamada em vídeo do Usuário1
+* Usuário2 deve aceitar [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas) em vídeo do Usuário1
 * Usuários devem possuir câmera em seus aparelhos
 * Usuários devem estar conectados à internet
  
 **Exceção:**
 * Sinal de internet ruim
-* Usuário2 nega chamada em video de Usuário1
+* Usuário2 nega [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas) em video de Usuário1
 * Usuário1 desistir de fazer a vídeo-chamada
 
 ## Cenário 006
-**Título:** 	Gravar e enviar áudio
+**Título:** 	Gravar e enviar [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
-**Objetivo:** 	Descrever a forma de se enviar uma mensagem de áudio
+**Objetivo:** 	Descrever a forma de se enviar uma mensagem de [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
 **Contexto:**
 * **Situação** - Necessidade de interação de forma rápida
@@ -287,13 +287,13 @@ Exceção:
 
 **1**. Usuário1 está na área na conversa com o Usuário2
 
-**2**. Usuário1 deseja comunicar-se enviando mensagem de áudio
+**2**. Usuário1 deseja comunicar-se enviando mensagem de [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
-**3**. Usuário1 faz uso da funcionalidade gravar áudio
+**3**. Usuário1 faz uso da funcionalidade gravar [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
-**4**. Usuário1 pressiona o microfone na conversa e grava o áudio desejado
+**4**. Usuário1 pressiona o microfone na conversa e grava o [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) desejado
 
-**5**. Usuário1 solta o microfone e o áudio é enviado para o Usuário2
+**5**. Usuário1 solta o microfone e o [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) é enviado para o Usuário2
 
 **6**. Usuário1 fez o que desejava e aguarda resposta do Usuário2
 		
@@ -304,13 +304,13 @@ Exceção:
 
 **Exceção:**	
 * Interrupção do fornecimento de Internet
-* Microfone com defeito (levando baixa qualidade do áudio)
-* Usuário1 arrastar áudio para a lixeira e não enviar
-* Usuário2 não responder a mensagem de áudio
+* Microfone com defeito (levando baixa qualidade do [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio))
+* Usuário1 arrastar [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para a lixeira e não enviar
+* Usuário2 não responder a mensagem de [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
 
 ## Cenário 007
-**Título:** 	Fazer Ligação
+**Título:** 	Fazer [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
 
 **Objetivo:**	Descrever a forma de se fazer ligações pelo [aplicativo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
 
@@ -330,28 +330,28 @@ Exceção:
 
 **Episódios:**
 
-**1**. Usuário1 acessa o contato do Usuário2 para fazer chamada
+**1**. Usuário1 acessa o contato do Usuário2 para fazer [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
 
 **2**. Usuário1 clica no ícone do telefone
 
 **3**. Usuário1 entra no contato do Usuário2
 
-**4**. Usuário2 aceita a chamada
+**4**. Usuário2 aceita a [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
 
 **5**. Usuários conversam
 		
 **Restrição:**	
 * Possuir internet.
 * Possuir [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada
-* Usuário2 aceitar a ligação
+* Usuário2 aceitar a [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
 * Aparelhos celular possuir microfone em bom funcionamento
 
 **Exceção:**	
 * Interrupção do fornecimento de Internet
 * Sinal ruim da internet
-* Microfone com defeito (levando baixa qualidade do áudio)
-* Usuário1 desistir de fazer a ligação
-* Usuário2 não atender a ligação
+* Microfone com defeito (levando baixa qualidade do [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio))
+* Usuário1 desistir de fazer a [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
+* Usuário2 não atender a [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
 
 
 
@@ -411,13 +411,13 @@ Exceção:
 
 
 ## Cenário 009
-**Título:** 	Compartilhar Áudio
+**Título:** 	Compartilhar [Áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
-**Objetivo:**	Descrever a forma de se enviar áudio na conversa
+**Objetivo:**	Descrever a forma de se enviar [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) na conversa
 
 **Contexto:**
-* **Situação** - Usuário1 deseja enviar áudio por mensagem via a galeria do próprio aparelho
-* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, contato do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), áudio para ser anexado
+* **Situação** - Usuário1 deseja enviar [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) por mensagem via a galeria do próprio aparelho
+* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, contato do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para ser anexado
 
 
 **Atores:** 	Usuário1 (emissor) e Usuário2 (receptor)
@@ -427,18 +427,18 @@ Exceção:
 * Smartphone
 * [Aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada
 * Contato do Receptor
-* [Mídias](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) de áudio
+* [Mídias](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) de [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
 
 **Episódios:** 
 
 **1**. Usuário1 está na área na conversa com o Usuário2
 
-**2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção áudio
+**2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
-**3**. Usuário1 acessa os [arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) de áudios no celular
+**3**. Usuário1 acessa os [arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) de [áudios](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) no celular
 
-**4**. Usuário1 escolhe e envia o áudio para o Usuário2
+**4**. Usuário1 escolhe e envia o [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para o Usuário2
 
 **5**. Usuário1 aguarda resposta do Usuário2
 
@@ -446,12 +446,12 @@ Exceção:
 **Restrição:**
 * Possuir internet.
 * Possuir [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada
-* Possuir [arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) de áudios
+* Possuir [arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) de [áudios](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
 **Exceção:**
 * Interrupção do fornecimento de Internet
-* Não possuir áudios para anexar na conversa
-* Usuário1 desistir de enviar áudio para o Usuário2
+* Não possuir [áudios](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para anexar na conversa
+* Usuário1 desistir de enviar [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para o Usuário2
 * Usuário2 não responder mensagem
 
 
