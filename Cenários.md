@@ -87,7 +87,7 @@
 **Objetivo:**	Descrever o processo de envio de mensagem
  
 **Contexto:**
-* **Situação** - usuário precisa interagir com outro usuário (conversa, propaganda, trabalho,...)
+* **Situação** - usuário precisa interagir com outro usuário ([conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas), propaganda, trabalho,...)
 * **Pré-condição** - usuário possuir celular, a [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada, internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
  
 **Atores:** 	Emissor (usuário1) e Receptor (usuário2) da mensagem
@@ -108,7 +108,7 @@
 
 **2**. Usuário1 pega o celular e abre a [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
 
-**3**. Se houver conversa entre os usuários, então [ABRIR CONVERSAS](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-003)
+**3**. Se houver [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) entre os usuários, então [ABRIR CONVERSAS](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-003)
 
 **4**. Se não, [ABRIR CONTATOS](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-004)
 
@@ -128,13 +128,13 @@ Exceção:
 
 ## Cenário 03
 
-**Título:** Abrir Conversas
+**Título:** Abrir [Conversas](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 
-**Objetivo:** Descrever como funciona o histórico de conversas do usuário
+**Objetivo:** Descrever como funciona o histórico de [conversas](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) do usuário
 
 **Contexto:** 
-* **Situação** - retornar à uma conversa já efetuada anteriormente
-* **Pré-condição** -Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), Já ter tido uma conversa com o Usuário2 pela [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
+* **Situação** - retornar à uma [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) já efetuada anteriormente
+* **Pré-condição** -Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), Já ter tido uma [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2 pela [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
 
 
 **Atores:** Usuários
@@ -144,12 +144,12 @@ Exceção:
 * Smartphone
 * [Aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada
 * [Contatos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
-* Conversa entre os usuários
+* [Conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) entre os usuários
 
 
 **Episódios:**	
 
-**1**. Usuário1 está na área de conversas e entra na conversa com o Usuário2
+**1**. Usuário1 está na área de [conversas](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) e entra na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
 
 **2**. Usuário1 escolhe [ENVIAR MENSAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002)
 
@@ -169,8 +169,8 @@ Exceção:
 * Possuir [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada.
 
 **Exceção:**	
-* Não possuir conversas com o outro usuário
-* Usuário2 não responder a conversa
+* Não possuir [conversas](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o outro usuário
+* Usuário2 não responder a [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 
 ## Cenário 004
 
@@ -250,7 +250,7 @@ Exceção:
 
 **4**. Usuário2 aceita [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas) em vídeo
 
-**5**. Usuários conversam visualmente
+**5**. Usuários [conversam](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) visualmente
 
 **Restrição:**	
 * Possuir internet
@@ -285,13 +285,13 @@ Exceção:
 
 **Episódios:**	
 
-**1**. Usuário1 está na área na conversa com o Usuário2
+**1**. Usuário1 está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
 
 **2**. Usuário1 deseja comunicar-se enviando mensagem de [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
 **3**. Usuário1 faz uso da funcionalidade gravar [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
-**4**. Usuário1 pressiona o microfone na conversa e grava o [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) desejado
+**4**. Usuário1 pressiona o microfone na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) e grava o [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) desejado
 
 **5**. Usuário1 solta o microfone e o [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) é enviado para o Usuário2
 
@@ -338,7 +338,7 @@ Exceção:
 
 **4**. Usuário2 aceita a [chamada](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#chamadas)
 
-**5**. Usuários conversam
+**5**. Usuários [conversam](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 		
 **Restrição:**	
 * Possuir internet.
@@ -360,7 +360,7 @@ Exceção:
 ## Cenário 008
 **Título:** 	Adicionar [Anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo)
 
-**Objetivo:** 	Descrever a forma de se enviar [anexos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo) na conversa
+**Objetivo:** 	Descrever a forma de se enviar [anexos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo) na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 
 **Contexto:**
 * **Situação** - Necessidade de enviar [arquivos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#arquivo) para outro usuário
@@ -378,7 +378,7 @@ Exceção:
 
 **Episódios:**
 
-**1**. Usuário1 está na área na conversa com o Usuário2
+**1**. Usuário1 está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
 
 **2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo)
 
@@ -413,7 +413,7 @@ Exceção:
 ## Cenário 009
 **Título:** 	Compartilhar [Áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
-**Objetivo:**	Descrever a forma de se enviar [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) na conversa
+**Objetivo:**	Descrever a forma de se enviar [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 
 **Contexto:**
 * **Situação** - Usuário1 deseja enviar [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) por mensagem via a galeria do próprio aparelho
@@ -432,7 +432,7 @@ Exceção:
 
 **Episódios:** 
 
-**1**. Usuário1 está na área na conversa com o Usuário2
+**1**. Usuário1 está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
 
 **2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio)
 
@@ -450,7 +450,7 @@ Exceção:
 
 **Exceção:**
 * Interrupção do fornecimento de Internet
-* Não possuir [áudios](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para anexar na conversa
+* Não possuir [áudios](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para anexar na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 * Usuário1 desistir de enviar [áudio](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#%C3%81udio) para o Usuário2
 * Usuário2 não responder mensagem
 
@@ -474,7 +474,7 @@ Exceção:
 
 **Episódios:**
 
-**1**. Usuário1 está na área na conversa com o Usuário2
+**1**. Usuário1 está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
 
 **2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção documento
 
@@ -546,7 +546,7 @@ Exceção:
 ## Cenário 012
 **Título:** Compartilhar Localização
 
-**Objetivo:** Descrever a forma de se enviar a localização em uma conversa
+**Objetivo:** Descrever a forma de se enviar a localização em uma [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 
 **Contexto:** 
 
@@ -566,7 +566,7 @@ Exceção:
 
 **Episódios:**
 
-**1**. Usuário1 está na área na conversa com o Usuário2
+**1**. Usuário1 está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
 
 **2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção localização
 
@@ -615,7 +615,7 @@ Exceção:
 
 **Episódios:**
 
-**1**. Usuário1 está na área na conversa com o Usuário2
+**1**. Usuário1 está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
 
 **2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) agenda
 
@@ -994,7 +994,7 @@ Exceção:
 
 **3**. Usuário clica em ajustes
 
-**4**. Usuário clica em conversas
+**4**. Usuário clica em [conversas](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 
 **5**. Usuário clica em imagem de fundo
 
@@ -1006,7 +1006,7 @@ Exceção:
 
 **9**. Se Usuário clicar em redefinir imagem de fundo, então o papel de parede volta a ser o padrão
 
-**10**. Após, escolher uma opção, Usuário vê seu novo papel de parede nos seus chats
+**10**. Após, escolher uma opção, Usuário vê seu novo papel de parede nos seus [chats](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 		
 **Restrição:**
 
@@ -1098,7 +1098,7 @@ Exceção:
 
 **4**. Usuário escolhe [CONFIGURAR CONTA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-025)
 
-**5**. Usuário escolhe configurar conversas
+**5**. Usuário escolhe configurar [conversas](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 
 **6**. Usuário escolhe configurar notificações
 
