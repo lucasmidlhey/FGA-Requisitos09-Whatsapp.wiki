@@ -88,8 +88,8 @@
  
 **Contexto:**
 * **Situação** - usuário precisa interagir com outro usuário (conversa, propaganda, trabalho,...)
-* **Pré-condição** - usuário possuir celular, a [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada, internet, [contato] do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
- (https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos)
+* **Pré-condição** - usuário possuir celular, a [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada, internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
+ 
 **Atores:** 	Emissor (usuário1) e Receptor (usuário2) da mensagem
  
 **Recursos:**
@@ -174,7 +174,7 @@ Exceção:
 
 ## Cenário 004
 
-**Título:** Abrir [Contatos(https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos)
+**Título:** Abrir [Contatos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos)
 
 **Objetivo:** Descrever os aspectos que rodeiam os [Contatos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos)
 
