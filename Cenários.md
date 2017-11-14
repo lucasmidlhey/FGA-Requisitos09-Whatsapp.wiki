@@ -1021,13 +1021,13 @@ Exceção:
 
 ## Cenário 022
 
-**Título:** Fazer nova transmissão
+**Título:** Fazer nova [transmissão](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#transmiss%C3%A3o)
 
-**Objetivo:** Descrever a forma de se fazer uma transmissão	
+**Objetivo:** Descrever a forma de se fazer uma [transmissão](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#transmiss%C3%A3o)	
 
 **Contexto:** 
 
-* **Situação** - Usuário deseja fazer uma transmissão 
+* **Situação** - Usuário deseja fazer uma [transmissão](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#transmiss%C3%A3o) 
 * **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet e [contatos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos)
 
 **Atores:** Usuários
@@ -1042,13 +1042,13 @@ Exceção:
 
 **1**. Usuário abre o WhatsApp no seu Smartphone
 
-**2**. Usuário deseja fazer uma transmissão
+**2**. Usuário deseja fazer uma [transmissão](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#transmiss%C3%A3o)
 
-**3**. Usuário clica nova transmissão
+**3**. Usuário clica nova [transmissão](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#transmiss%C3%A3o)
 
-**4**. Usuário seleciona [contatos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) para fazer a transmissão
+**4**. Usuário seleciona [contatos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) para fazer a [transmissão](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#transmiss%C3%A3o)
 
-**5**. Usuário confirma e a transmissão é criada
+**5**. Usuário confirma e a [transmissão](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#transmiss%C3%A3o) é criada
 
 **6**. Usuário escolhe [ENVIAR MENSAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002)
 
@@ -1067,7 +1067,7 @@ Exceção:
 **Exceção:**
 
 * Interrupção do fornecimento de Internet
-* Usuário desistir de fazer a transmissão
+* Usuário desistir de fazer a [transmissão](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#transmiss%C3%A3o)
 
 ## Cenário 023
 
