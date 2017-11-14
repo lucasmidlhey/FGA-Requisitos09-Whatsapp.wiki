@@ -70,4 +70,4 @@
 
 ### Versão Final NFR
 
-![](http://i66.tinypic.com/2iliw7r.jpg)
+![](https://i.imgur.com/FlYA4l8.jpg)
