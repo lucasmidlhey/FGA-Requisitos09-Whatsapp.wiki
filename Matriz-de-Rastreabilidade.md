@@ -55,33 +55,33 @@
 
 | **Requisito** |  **Rich Picture** | **Argumentação** | **Elicitação** |
 | :------: | :-----------: | :-----------: | :-----------: | 
-| Conversar com outros contatos | x | - | - |
+| Conversar com outros contatos | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | - |
 | Configurar perfil | - | - | - |
 | Enviar Mensagem Coletiva(lista de transmissão) | - | - | x |
-| Gerenciar conta | x | - | - |
+| Gerenciar conta | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | - |
 | Gerenciar grupo | - | - | x |
-| Inserir recado | x | - | - |
-| Inserir status temporário | x | - | - |  
-| Enviar mensagens de texto | x | - | - |  
-| Enviar imagem, vídeo, áudio | x | - | - | 
-| Enviar emojis | x | - | - |  
-| Enviar contato | x | - | - |
-| Enviar documento | x | - | - |  
-| Enviar localização | x | - | - | 
+| Inserir recado | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | - |
+| Inserir status temporário | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | - |  
+| Enviar mensagens de texto | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | - |  
+| Enviar imagem, vídeo, áudio | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | - | 
+| Enviar emojis | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | - |  
+| Enviar contato | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | - |
+| Enviar documento | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | - |  
+| Enviar localização | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | - | 
 | Controle parental | - | - | x |  
-| Silenciar grupos por períodos determinados | x | - | - |  
-| Editar foto do perfil | x | - | - |  
+| Silenciar grupos por períodos determinados | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | - |  
+| Editar foto do perfil | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | - |  
 | Editar status | - | - | - |  
 | Alterar papel de parede | - | - | x |  
 | Alterar número de telefone | - | - | - | 
 | Editar configurações de privacidade | - | - | - | 
-| Criar Grupo | x | - | - |
+| Criar Grupo | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | - |
 | Alterar ícone do grupo | - | - | x |  
 | Remover usuário do grupo | - | - | x |  
 | Adicionar usuário ao grupo | - | - | x |  
 | Excluir grupo | - | - | - |
-| Gravar e enviar áudio | x | - | x |
+| Gravar e enviar áudio | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | x |
 | Pesquisar por palavras-chave | - | - | x |  
-| Realizar chamada | x | - | x | 
-| Realizar vídeo-chamada | x | - | x |  
+| Realizar chamada | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | x | 
+| Realizar vídeo-chamada | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | x |  
 | Apagar mensagem enviada | - | - | x | 
