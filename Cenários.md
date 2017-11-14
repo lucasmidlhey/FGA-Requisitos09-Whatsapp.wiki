@@ -47,7 +47,7 @@
 * **Situação** - interação entre pessoas
 * **Pré-condição** - possuir celular,  [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) e internet
 
-**Atores:** 	Usuários
+**Atores:** 	[Usuários](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio)
 
 **Recursos:**
 * Internet              
@@ -56,21 +56,21 @@
 
 **Episódios:**
 	
-**1**. Usuário abre o WhatsApp no seu Smartphone
+**1**. [Usuário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) abre o WhatsApp no seu Smartphone
 
-**2**. Usuário escolhe [ENVIAR MENSAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002)
+**2**. [Usuário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe [ENVIAR MENSAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-002)
 
-**3**. Usuário escolhe [FAZER VÍDEO-CHAMADA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005)
+**3**. [Usuário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe [FAZER VÍDEO-CHAMADA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-005)
 
-**4**. Usuário escolhe [FAZER LIGAÇÃO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007)
+**4**. [Usuário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe [FAZER LIGAÇÃO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-007)
 
-**5**. Usuário escolhe [COMPARTILHAR  STATUS TEMPORÁRIO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-018)
+**5**. [Usuário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe [COMPARTILHAR  STATUS TEMPORÁRIO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-018)
 
-**6**. Usuário escolhe [CRIAR NOVO GRUPO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-020)
+**6**. [Usuário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe [CRIAR NOVO GRUPO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-020)
 
-**7**. Usuário escolhe [FAZER NOVA TRANSMISSÃO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-022)
+**7**. [Usuário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe [FAZER NOVA TRANSMISSÃO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-022)
 
-**8**. Usuário escolhe [MODIFICAR CONFIGURAÇÕES](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-023)
+**8**. [Usuário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) escolhe [MODIFICAR CONFIGURAÇÕES](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-023)
 
 
 **Restrição:**	
@@ -87,8 +87,8 @@
 **Objetivo:**	Descrever o processo de envio de [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
  
 **Contexto:**
-* **Situação** - usuário precisa interagir com outro usuário ([conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas), propaganda, trabalho,...)
-* **Pré-condição** - usuário possuir celular, a [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada, internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
+* **Situação** - [usuário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) precisa interagir com outro [usuário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) ([conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas), propaganda, trabalho,...)
+* **Pré-condição** - [usuário](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#usu%C3%A1rio) possuir celular, a [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada, internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
  
 **Atores:** 	Emissor (usuário1) e Receptor (usuário2) da [mensagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem)
  
