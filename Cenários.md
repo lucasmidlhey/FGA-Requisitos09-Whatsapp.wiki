@@ -1118,7 +1118,7 @@ Exceção:
 
 ## Cenário 024
 
-**Título:** 	Configurar perfil
+**Título:**  [Configurar perfil](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#configurar-perfil)
 
 **Objetivo:** 	Descrever a forma de configurar o perfil do Usuário
 
