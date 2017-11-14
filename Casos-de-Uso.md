@@ -42,6 +42,7 @@
 ![Abrir Contatos](https://imgur.com/1CfkdOB.jpg)
 
 ### [Abrir Conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Abri-Conversa)
+![Abrir Conversa](https://imgur.com/a/mqoYu.jpg)
 
 ### [Abrir Câmera](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Abrir-Camera)
 ![Abrir Câmera](https://i.imgur.com/bCVKHr1.jpg)
