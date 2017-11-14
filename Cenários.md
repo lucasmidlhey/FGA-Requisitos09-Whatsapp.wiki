@@ -544,13 +544,13 @@ Exceção:
 * Usuário desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou vídeos para o Usuário2
 
 ## Cenário 012
-**Título:** Compartilhar Localização
+**Título:** Compartilhar [Localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o)
 
-**Objetivo:** Descrever a forma de se [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) a localização em uma [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
+**Objetivo:** Descrever a forma de se [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) a [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) em uma [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 
 **Contexto:** 
 
-* **Situação** - Usuário1 deseja [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) sua localização para o Usuário2.
+* **Situação** - Usuário1 deseja [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) sua [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) para o Usuário2.
 
 * **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [contato](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#contatos) do Usuário2 na [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), Aparelho possuir com GPS e estar com GPS ligado
 
@@ -568,11 +568,11 @@ Exceção:
 
 **1**. Usuário1 está na área na [conversa](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas) com o Usuário2
 
-**2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção localização
+**2**. Usuário1 seleciona a funcionalidade [anexo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#anexo), opção [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o)
 
 **3**. A [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) abre o Google Maps
 
-**4**. Usuário1 escolhe e [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) sua localização para o Usuário2
+**4**. Usuário1 escolhe e [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) sua [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) para o Usuário2
 
 **5**. Usuário1 aguarda resposta do Usuário2
 
@@ -587,8 +587,8 @@ Exceção:
 
 * Interrupção do fornecimento de Internet
 * O GPS está desativado
-* O GPS não conseguir uma localização precisa
-* Usuário1 desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) sua localização para o Usuário2
+* O GPS não conseguir uma [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) precisa
+* Usuário1 desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) sua [localização](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) para o Usuário2
 * Usuário2 não responder a mensagem
 
 ## Cenário 013
