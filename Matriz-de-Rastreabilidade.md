@@ -85,5 +85,5 @@
 | Gravar e enviar áudio | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | [EL](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/T%C3%A9cnicas-de-Elicita%C3%A7%C3%A3o) |
 | Pesquisar por palavras-chave | - | - | [EL](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/T%C3%A9cnicas-de-Elicita%C3%A7%C3%A3o) |  
 | Realizar chamada | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | [EL](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/T%C3%A9cnicas-de-Elicita%C3%A7%C3%A3o) | 
-| Realizar vídeo-chamada | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | [EL](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/T%C3%A9cnicas-de-Elicita%C3%A7%C3%A3o) |  
+| Realizar vídeo-chamada | [RP](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Rich-Picture#rich-picture-final) | - | [EL](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/T%C3%A9cnicas-de-Elicita%C3%A7%C3%A3o) |   
 | Apagar mensagem enviada | - | - | [EL](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/T%C3%A9cnicas-de-Elicita%C3%A7%C3%A3o) | 
