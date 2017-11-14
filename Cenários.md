@@ -504,7 +504,7 @@ Exceção:
 
 * **Situação** - Usuário1 deseja [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) de imagens e vídeos 
 
-* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, imagem ou vídeo para ser anexado
+* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou vídeo para ser anexado
 
 **Atores:** Usuarios
 
@@ -520,28 +520,28 @@ Exceção:
 
 **1**. Usuário deseja compartilhar imagem ou vídeo
 
-**2**. Usuário acessa o acervo de imagens e vídeos do galeria do dispositivo
+**2**. Usuário acessa o acervo de [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) e vídeos do galeria do dispositivo
 
-**3**. Usuário escolhe imagem ou vídeo
+**3**. Usuário escolhe [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou vídeo
 
-**4**. Se Usuário desejar modificar imagem, então [EDITAR IMAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-015)
+**4**. Se Usuário desejar modificar [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem), então [EDITAR IMAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-015)
 
 **5**. Se Usuário desejar modificar vídeo, então [EDITAR VÍDEO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-016)
 
-**6**. Usuário compartilha imagem ou vídeo
+**6**. Usuário compartilha [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou vídeo
 
 		
 **Restrição:**
 
 * Possuir internet.
 * Possuir [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada
-* Possuir imagens e vídeos no dispositivo 
+* Possuir [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) e vídeos no dispositivo 
 
 **Exceção:**
 
 * Interrupção do fornecimento de Internet
-* Não possuir as imagens ou vídeos para anexar na mensagem
-* Usuário desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) imagens ou vídeos para o Usuário2
+* Não possuir as [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou vídeos para anexar na mensagem
+* Usuário desistir de [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou vídeos para o Usuário2
 
 ## Cenário 012
 **Título:** Compartilhar Localização
@@ -643,11 +643,11 @@ Exceção:
 
 **Título:** Abrir Câmera
 
-**Objetivo:** Descrever a forma de tirar foto ou fazer vídeos
+**Objetivo:** Descrever a forma de tirar [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou fazer vídeos
 
 **Contexto:** 
 
-* **Situação** - Usuário deseja fazer foto ou vídeo instantâneos
+* **Situação** - Usuário deseja fazer [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou vídeo instantâneos
 
 * **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet, câmera no aparelho
 
@@ -664,17 +664,17 @@ Exceção:
 
 **1**. Usuário abre câmera
 
-**2**. Se Usuário deseja tirar foto, então pressionar uma vez no círculo branco na tela
+**2**. Se Usuário deseja tirar [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem), então pressionar uma vez no círculo branco na tela
 
 **3**. Se Usuário deseja fazer vídeo, então ficar pressionando o círculo branco na tela
 
-**4**. Usuário captura a imagem ou o vídeo
+**4**. Usuário captura a [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou o vídeo
 
-**5**. Se Usuário desejar alterar imagem antes de compartilhar, então [EDITAR IMAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-015)
+**5**. Se Usuário desejar alterar [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) antes de compartilhar, então [EDITAR IMAGEM](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-015)
 
 **6**. Se Usuário desejar alterar vídeo antes de compartilhar, então [EDITAR VÍDEO](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-016)
 
-**7**. Usuário compartilha imagem ou vídeo
+**7**. Usuário compartilha [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou vídeo
 		
 **Restrição:**
 
@@ -686,19 +686,19 @@ Exceção:
 
 * Interrupção do fornecimento de Internet
 * Câmera do dispositivo não estiver funcionando
-* Usuário desistir de capturar e [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) imagem ou vídeos para compartilhar
+* Usuário desistir de capturar e [enviar](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#enviar) [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) ou vídeos para compartilhar
 
 ## Cenário 015
 
-**Título:** Editar imagem	
+**Título:** Editar [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem)	
 
-**Objetivo:** Descrever como é feita a edição de imagens no WhatsApp	
+**Objetivo:** Descrever como é feita a edição de [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) no WhatsApp	
 
 **Contexto:** 
 
-* **Situação** - Usuário deseja editar imagem antes de compartilhar
+* **Situação** - Usuário deseja editar [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) antes de compartilhar
 
-* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet e imagem
+* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet e [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem)
 
 **Atores:** Usuários	
 **Recursos:**
@@ -706,36 +706,36 @@ Exceção:
 * Internet
 * Smartphone
 * [Aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada
-* Imagem
+* [Imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem)
 
 **Episódios:**
 
-**1**. Usuário escolhe a imagem
+**1**. Usuário escolhe a [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem)
 
-**2**. Usuário escolhe cortar imagem
+**2**. Usuário escolhe cortar [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem)
 
-**3**. Usuário escolhe inserir [emoji](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#emoji) na imagem
+**3**. Usuário escolhe inserir [emoji](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#emoji) na [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem)
 
-**4**. Usuário escolhe adicionar texto na imagem
+**4**. Usuário escolhe adicionar texto na [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem)
 
-**5**. Usuário escolhe escrever com o lápis na imagem
+**5**. Usuário escolhe escrever com o lápis na [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem)
 
 **6**. Usuário escolhe a cor do texto ou do lápis
 
-**7**. Usuário escolhe adicionar filtros a imagem
+**7**. Usuário escolhe adicionar filtros a [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem)
 
-**8**. Com as alterações feitas, Usuário compartilha a imagem
+**8**. Com as alterações feitas, Usuário compartilha a [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem)
 		
 **Restrição:**
 
 * Possuir internet
 * Possuir [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) instalada
-* Possuir imagem
+* Possuir [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem)
 
 **Exceção:**
 
 * Interrupção do fornecimento de Internet
-* Usuário desistir de editar a imagem
+* Usuário desistir de editar a [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem)
 
 ## Cenário 016
 
@@ -820,7 +820,7 @@ Exceção:
 
 **4**. Usuário abre ferramenta WhatsApp Web pelo [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o) no Smartphone
 
-**5**. Usuário tira uma foto pelo Smartphone do QRcode da tela do computador
+**5**. Usuário tira uma [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) pelo Smartphone do QRcode da tela do computador
 
 **6**. WhatsApp Web está liberado para ser usado
 		
@@ -951,7 +951,7 @@ Exceção:
 
 **5**. Usuário digita o nome do [grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo)
 
-**6**. Usuário adiciona imagem para ícone do [grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo)
+**6**. Usuário adiciona [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) para ícone do [grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo)
 
 **7**. Usuário confirma e o [grupo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#grupo) é criado.
 		
@@ -975,7 +975,7 @@ Exceção:
 **Contexto:** 
 
 * **Situação** - Usuário deseja alterar papel de parede do [aplicativo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
-* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet e imagem na galeria
+* **Pré-condição** - Possuir celular, [aplicação](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o), internet e [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) na galeria
 
 **Atores:** Usuários
 
@@ -996,15 +996,15 @@ Exceção:
 
 **4**. Usuário clica em [conversas](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 
-**5**. Usuário clica em imagem de fundo
+**5**. Usuário clica em [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de fundo
 
-**6**. Se Usuário clicar em biblioteca, então escolhe imagens de papel de parede já existentes no [aplicativo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
+**6**. Se Usuário clicar em biblioteca, então escolhe [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de papel de parede já existentes no [aplicativo](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#aplica%C3%A7%C3%A3o)
 
 **7**. Se Usuário clicar em cores sólidas, então seleciona alguma cor sólida para seu papel de parede
 
-**8**. Se Usuário clicar em fotos, então Usuário seleciona imagens da galeria do seu dispositivo
+**8**. Se Usuário clicar em [fotos](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem), então Usuário seleciona [imagens](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) da galeria do seu dispositivo
 
-**9**. Se Usuário clicar em redefinir imagem de fundo, então o papel de parede volta a ser o padrão
+**9**. Se Usuário clicar em redefinir [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de fundo, então o papel de parede volta a ser o padrão
 
 **10**. Após, escolher uma opção, Usuário vê seu novo papel de parede nos seus [chats](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#conversas)
 		
@@ -1140,11 +1140,11 @@ Exceção:
 
 **2**. Usuário clica em perfil
 
-**3**. Usuário clica na imagem de perfil
+**3**. Usuário clica na [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de perfil
 
-**4**. Se Usuário desejar alterar imagem, então clicar [ABRIR CÂMERA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-014) ou [COMPARTILHAR ARQUIVOS DA GALERIA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-011)
+**4**. Se Usuário desejar alterar [imagem](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem), então clicar [ABRIR CÂMERA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-014) ou [COMPARTILHAR ARQUIVOS DA GALERIA](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Cen%C3%A1rios#cen%C3%A1rio-011)
 
-**5**. Se Usuário clicar em remover foto, então a foto será removida
+**5**. Se Usuário clicar em remover [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem), então a [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) será removida
 
 **6**. Se Usuário clicar em nome, então o mesmo pode ser alterado
 
@@ -1192,7 +1192,7 @@ Exceção:
 
 **4**. Se Usuário clicar em visto por último, então escolherá quem pode ver o seu último visto
 
-**5**. Se Usuário clicar em foto de perfil, então escolher quem pode ver a sua foto de perfil
+**5**. Se Usuário clicar em [foto](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) de perfil, então escolher quem pode ver a sua [foto] de perfil
 
 **6**. Se Usuário clicar em recado, então escolher quem pode ver o seu recado
 
