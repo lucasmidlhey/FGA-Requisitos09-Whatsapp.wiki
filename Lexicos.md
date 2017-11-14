@@ -28,7 +28,7 @@
 | [L17](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#imagem) | Imagem |
 | [L18](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#limpar-conversa) | Limpar Conversa |
 | [L19](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#localiza%C3%A7%C3%A3o) | Localização |
-| [L20](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem-enviada) | Mensagem Enviada |
+| [L20](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#mensagem-enviada) | Mensagem |
 | [L21](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#notifica%C3%A7%C3%B5es) | Notificações |
 | [L22](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#papel-de-parede) | Papel de parede |
 | [L23](https://github.com/lucasmidlhey/FGA-Requisitos09-Whatsapp/wiki/Lexicos#perfil) | Perfil |
@@ -192,7 +192,7 @@
 
 * Usuário2 aceita a chamada
 
-**Sinônimos:** ligação, chamada
+**Sinônimos:** ligação, chamada, ligações
 
 ## Contatos
 
@@ -440,19 +440,23 @@
 
 **Sinônimos:**
 
-## Mensagem enviada
+## Mensagem
 
 **Noção:** 
 
-* Notificação de que a mensagem foi enviada com sucesso
+* Conteúdo enviado para outra pessoa
 
-* Ocorre quando o usuário deseja enviar mensagem para outro usuário
+* Meio de se comunicar
 
-**Classificação:** Estado
+**Classificação:** Objeto
 
 **Impacto:** 
 
-* Usuário (receptor) recebe a mensagem do usuário (emissor)
+* Usuário envia mensagem
+
+* Usuário responde a mensagem recebida
+
+* Usuário reenvia mensagem
 
 **Sinônimos:**  mensagem encaminhada, mensagem entregue
 
